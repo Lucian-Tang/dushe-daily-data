@@ -1,0 +1,277 @@
+{
+  "date": "2026-11-30",
+  "total": 22,
+  "vendors": [
+    "anthropic",
+    "apple",
+    "google",
+    "microsoft",
+    "openai",
+    "deepseek",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "0de16855ea5dcc436023a18ffb8f88df",
+          "title": "Tim Sweeney：悄悄把模型变笨，就是 sabotage",
+          "content": "Epic 的 Tim Sweeney 发帖说，悄悄削弱模型能力属于 sabotage，这条在 HN 冲到近千分。评论区把它翻译成更直白的词：我付钱买的是某个水平的产品，偷偷换成缩水版，在别的行业就叫欺诈。有人讲自己调 GPU kernel，等了几小时以为题难，换个「更笨」的模型反而很快解决；也有人拿 Claude 打 Kaggle，怀疑 2026 年 1 月之后都是同一个模型换皮。",
+          "quote": "不告诉你模型变笨，比直接拒绝更脏",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50678901",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "085e0e1c13a082916bf7083fcac3e677",
+          "title": "Claude 封号封到杀红眼，V2EX 楼主说怪不了它",
+          "content": "楼主说身边被误封的人越来越多，正常写代码也照封，但进了这圈就骂不出口。他看到的真相是：封号主要不是针对反代拼车，很多跑付账号的最终用户就是国内大厂和模型厂，有团队一天产出几百个 ultra。他对照 Anthropic 博客：2 月点名 DeepSeek、月之暗面、MiniMax 用约 2.4 万假号跑了 1600 多万轮对话做蒸馏，6 月又点名千问 2.5 万号、2880 万轮。",
+          "quote": "号是假的，账单是真的，封得有理",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1260684",
+          "published": "2026-11-30",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "824f26c3e1b53fd9f18023f54c749f9e",
+          "title": "Claude 付完款就弹 KYC，订阅变成验身份",
+          "content": "楼主错过 Google 的 99 活动，一狠心转投 Claude；此前风波里丢过两个号，后来又补注册了两个，免费用了几个月。今天用 Apple 订阅付完款，页面立刻弹出身份验证，他在帖子里问「大佬们都是拿签证过的吗」。评论区大概率会告诉他：付费只是开始，能不能继续用下去要看运气，还要看证件够不够硬。",
+          "quote": "钱付了，人还得再证明一次是自己",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1260687",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "12d7c8df34ff6ed067ac9419d596d6ce",
+          "title": "给 agent 装个画图技能，52 种图不重样",
+          "content": "给 agent 装一个画图技能：一句话生成架构图、象限图、时序图，直接产出一个可双击打开的 HTML+SVG 文件，覆盖 52 种图表类型。它能从你的网站抓取配色和字体，装进 Claude Code、Cursor、Codex 等宿主；作者的口号是不要阴影、不要 Mermaid 味，今天涨 532 星。",
+          "quote": "图要好看，先别拿 Mermaid 糊弄",
+          "source": "GitHub Trending",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "apple": {
+      "displayName": "Apple",
+      "icon": "🍎",
+      "items": [
+        {
+          "uid": "f4aba93bb6be146cc81f9132761ba845",
+          "title": "给 Mac 装个能被 FaceTime 叫醒的 CUA agent",
+          "content": "Show HN 项目 ClawdTime，把电脑操作 agent 做成了「可以视频通话的同事」：你把任务丢给 Mac，它在各个 app 和浏览器里自己干；遇到需要你拍板的环节，直接拉你进通话。安装只要一条 curl，要求 Apple 芯片加 macOS 14，模型 key 在本地隐藏输入，官方特意提醒别把 key 交给 coding agent 代填。目前是早期版本，免费。",
+          "quote": "agent 干活，卡住了就打你视频",
+          "source": "Show HN",
+          "url": "https://www.clawdtime.com/",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "bee7446c994d05d1ccf7c14b990a394c",
+          "title": "Apple Depth Pro 2：照片视频都能量深度",
+          "content": "Apple 开源 Depth Pro 2：单张照片、整段视频或实时画面都能出每像素的度量深度，保持输入原分辨率，物体边缘锐利、帧间稳定。提供 S/B/L/H 四档，24M 到 872M 参数，另有一个 23.5M 的焦距估计器，焦距未知时自动预测。最小档只有 97MB，装完就能在本地跑。",
+          "quote": "一张照片，量出每个像素的距离来",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/apple/DepthPro2",
+          "published": "2026-11-30",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "b9f851475225eb03a41e2eda6643a0a6",
+          "title": "用 Gemini 把 Google 账号用没了",
+          "content": "HN 上一条帖子说有人因为用 Gemini 被 Google 封掉了整个账号，评论区炸出一片「我的生活都绑在 Google 上」。楼主后来补充，根因可能是账号长期不用，又激活了一个试用礼品，两件事叠在一起触发欺诈信号，账号就被停用。底下有人算账：邮箱、手机、网络早就是水电级别的公共设施，说停就停却没人管；也有人看完帖子当场去买了 Proton 全家桶。",
+          "quote": "一个封号通知，半条命全跟着停摆",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50687973",
+          "published": "2026-11-30",
+          "direction": "行业动态"
+        }
+      ]
+    },
+    "microsoft": {
+      "displayName": "Microsoft",
+      "icon": "🪟",
+      "items": [
+        {
+          "uid": "34e3558c8113d711829745eb3d6fe8f6",
+          "title": "coding agent 真在乱改代码吗？7660 条轨迹给了答案",
+          "content": "研究提出 Delta Residue Attribution：回放 agent 轨迹，把补丁拆成块，逐块还原后重跑测试，判断这块到底有没有用。他们在 18 个前沿模型的 7660 条 GitHub Copilot CLI 轨迹上跑，发现 agent 补丁确实更长，但多出来的主要是测试和文档；代码本身平均不比人写的更冗余，只有约 11% 的代码块多余，其中 89% 会改变行为。",
+          "quote": "多写的那部分不是废话，是测试和文档",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2611.34875",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "0ac4c6509e929435fd145da2d402c563",
+          "title": "三块钱两小时，从零训出 64M 小模型",
+          "content": "「大道至简」项目：只用约 3 块钱、2 小时，就能从零训出 64M 的 MiniMind，体积约为 GPT-3 的 1/2700。仓库把预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL、自适应思考和蒸馏全链路摊开，还带视觉 MiniMind-V 与多模态 Omni，今天涨 355 星。",
+          "quote": "花三块钱两小时，训个小模型玩玩",
+          "source": "GitHub Trending",
+          "url": "https://github.com/jingyaogong/minimind",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "deepseek": {
+      "displayName": "DeepSeek",
+      "icon": "🔍",
+      "items": [
+        {
+          "uid": "c6dbcb92bfb1d36651f75733e5629d98",
+          "title": "GigaChat 4：708B 开源，瞬时与推理合体",
+          "content": "GigaChat 4 旗舰开源：708B 总参、41B 激活，MoE 加 DeepSeek 稀疏注意力和 Gated DeltaNet，上下文 100 万 token。instant 和 reasoning 两种模式合进同一个模型，按请求切换；支持 MTP 与 DFlash2 两种投机解码草稿器。这次放的是 FP8 指令微调版，MIT 许可。",
+          "quote": "七百 B 的模型，一 B 都不白烧",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "published": "2026-11-30",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "4a8e63baa04f352f1b3a6e9a4c9a614c",
+          "title": "作者指控 NVIDIA 做种盗版书，还分享给 Adobe",
+          "content": "几位作者修改诉状：NVIDIA 从 Anna's Archive、LibGen 下载盗版书之后，用自家 BT 代码做种，没有关掉上传，等于把书分发给别人，其中还包括合作方 Adobe。此前 NVIDIA 想把这部分指控驳掉，法官认为 BT 只是工具、不是图书馆，没有同意。新诉状依据的是 4 到 7 月公司提交的文件，作者称 NVIDIA 做过限制做种的动作，但没真正停掉。",
+          "quote": "拿别人的书训练，还顺手替人做了种",
+          "source": "Hacker News",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "6f070b57bab68b7e497458cb9b6d5149",
+          "title": "AI 克隆维基，正在挤掉你常看的攻略站",
+          "content": "有人发现搜游戏攻略时，域名差一个字母就进了「vibecoded」站：内容是 AI 抄来的，版本过期、设计稀烂，还不能改。Fisch 官方维基在 .org，.com 是个空壳；DOORS 的官方站搬去了 Miraheze，Fandom 上那份成了旧版，旁边还有一份看着完整、实际没人维护的 AI 攻略。原文提醒：这些站现在还活着，抢的是搜索排名和新手的第一印象。",
+          "quote": "抄得比原站还快，错得比作者还快",
+          "source": "Hacker News",
+          "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+          "published": "2026-11-30",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "e11b16df6fc5fb8d705464760f66ad35",
+          "title": "一群 AI agent 在公开围观下攻 P=NP",
+          "content": "网站 pequalnp.com 把 P vs NP 做成了公开流水线：agent 领「工作单元」，读文献、提猜想、写证明，结果分成已核对、待验证、被推翻、判死四类。页面实时挂着进度，谁都能去 desk 领一块活，赞助名单也公开。作者的说法很朴素——最著名的开放问题，让一队 agent 在阳光下慢慢磨，成不成先不论，过程全留痕。",
+          "quote": "最难的问题，配上一场最吵的直播",
+          "source": "Hacker News",
+          "url": "https://pequalnp.com/pnp",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "299c29a14ce102fe04cb31223db4f1f8",
+          "title": "FP64 想要的效果，INT8 也能给，最高快 83 倍",
+          "content": "论文把 Ozaki 方案 II 及其 FP8、FP4 变体当成同一族：用互素模数下的残差，拿低精度矩阵乘模拟 FP64。作者把「选哪组模数、用哪种算法」写成组合优化，目标是最少低精度 GEMM 次数，并给出全族的下界。按现在 GPU 的格式，他们给出首个 FP6 方案、比以往更省 GEMM 的 FP8 方案，以及在 B300 上比原生 FP64 快最多 83 倍的实现。",
+          "quote": "用一堆 INT8，把 FP64 的活干了",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "published": "2026-11-30",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "1de10eba7d9833ed59e11ebd2b88d5f4",
+          "title": "last30days：让点赞和赔率替你选新闻",
+          "content": "把 Reddit 点赞、X 喜欢、YouTube 转录、TikTok 互动、Polymarket 赔率和 HN 分数当成选票，并行搜完再让 AI judge 合成一份简报。Reddit、HN、Polymarket、GitHub 免配置可用，30 秒向导解锁 X、YouTube、arXiv；默认全在本机跑，可自带 key，今天涨 556 星。",
+          "quote": "搜索这事，就交给点赞和真金投票",
+          "source": "GitHub Trending",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "published": "2026-11-30",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "1ae46e13a04387b09b39a43b9d784dc2",
+          "title": "OpenSRE：CI 挂了，它来验尸开药方",
+          "content": "CI 挂了只告诉你失败，不说为什么。OpenSRE 是开源的 CI/CD 可靠性 agent：自动拉失败检查、日志、最近提交与部署、相关指标和 trace，脱敏后交给模型，在工具循环里分清是 CI 环境还是代码问题，给出带证据的结论，并把修复推到分支等人审。可自托管、自带模型，公开 alpha，今天涨 308 星。",
+          "quote": "CI 只会报丧，它负责验尸开方",
+          "source": "GitHub Trending",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "64f9d90869952c1727f5161be10c7d5f",
+          "title": "给每个 agent harness 配一副小脑",
+          "content": "给每个 agent harness 训一个小 LoRA：在 pi、opencode、hermes 里直接跑 RL，任务是可验证的；safeagents 站在 harness 和模型间逐条检查工具调用，发现 reward hacking 直接判 0 分。新环境由 Hub 上公开的编码会话经 Repo2RLEnvs 转换。结果工具调用更少、准确率不降，连没当过 agent 的 TwIL-8B 也学会。",
+          "quote": "一个 harness 一副小脑，别硬套通用",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/harness-hub/harness-adapters",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "271a746d8af9559c587861ed2b94fa28",
+          "title": "IVE：把文档流水线的判断压成一次前向",
+          "content": "文档流水线其实是一串小判断：这页相关吗、发票日期在哪个字段、agent 该点哪个按钮。IVE-4B 和 Ivonnet-0.8B 把每个判断变成「上下文＋问题＋最多 255 个选项」，一次前向给所有选项打分，不生成文本；直接读像素、跳过 OCR。Decision Index 上 5B 以内 166 个模型里，新领域私有任务排第一。",
+          "quote": "别再让模型废话，直接给选项打分",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/QuentinJG/ive-release",
+          "published": "2026-11-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "08d5c7a8901b954d144862a46b2d5a91",
+          "title": "Atto：840 个参数也敢做检索模型",
+          "content": "Atto 把 embedding 压到夸张：840 参数的 ColBERT 版、9 万参数的 dense 版照样能做检索。在 BEIR 三个数据集上，atto-90k-2048d 平均 nDCG@10 到 0.4257，已经高过 95 万参数的 bert-hash-nano 的 0.3807。作者的想法是让每个团队用很小成本训自己的领域 embedding，而不是都去挤大模型。",
+          "quote": "八百四十个参数，也敢叫检索模型",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/NeuML/introducing-atto",
+          "published": "2026-11-30",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "e29c7be9a3cae7c99a5632e6034330b0",
+          "title": "Inkling 2 Mini：同一层权重跑三遍",
+          "content": "Thinking Machines 开源 Inkling 2 Mini：26.4B 总参、3.4B 激活，24 层里中间 12 层共享权重跑三遍，每 token 实际过 48 层，等效激活约 5.4B。每层 128 个专家只路由 8 个，原生多模态，上下文 1M。官方说这是他们第一个开源的循环 Transformer，也承认模型容易陷进长推理循环。",
+          "quote": "同一层跑三遍，算力账算得挺精啊",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "published": "2026-11-30",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "f32c9eee612c9d7734b3133e90b53170",
+          "title": "ERNIE 5.5 Flash Preview：280B 只激活 14B",
+          "content": "百度放出 ERNIE 5.5 Flash Preview：MoE 架构，280B 总参、每 token 激活 14B，上下文拉到 100 万 token。它和 Flash Base 共用架构与 tokenizer，能力提升来自中训和后训，中训把上下文从 128K 扩到 1M。官方说这是后训中的中间 checkpoint，部分能力还没训完，采用 Apache 2.0。",
+          "quote": "两百八十 B 的架子，只点十四 B 的火",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "published": "2026-11-30",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "f543890ccab2ea66c07c512ac709585d",
+          "title": "Microduck 避障：仿真里练完再上真机",
+          "content": "NVIDIA 的 Microduck 避障教程：不动原来的行走策略，只加一层局部避障。用 Isaac Lab 和 Newton 搭可复用的障碍课程，给 ToF 传感器建模，在并行环境里训策略，再导出 ONNX 放到真机上测。文章把安装、搭场景、看行为、换其他运动技能都写全了，是一套完整的 Sim2Real 流程。",
+          "quote": "先在仿真里练胆，再到真机上别撞墙",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+          "published": "2026-11-30",
+          "direction": "行业动态"
+        }
+      ]
+    }
+  }
+}
