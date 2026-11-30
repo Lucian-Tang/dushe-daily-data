@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-01",
+  "total": 24,
+  "vendors": [
+    "anthropic",
+    "google",
+    "apple",
+    "meta",
+    "openai",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "1b4c76322e11dde54f1f9e97d1f0bc94",
+          "title": "Anthropic 把下一代模型预训练推迟六周，同时喊立法降速",
+          "content": "Anthropic CEO 达里奥·阿莫代伊在最新长文里说，下一代模型的预训练从 11 月推到明年 1 月，至少晚六周，理由是提高权重安全和「对齐质量」，并非发生了具体事故。公司同时把 100 多名做强化学习、预训练和推理的技术员工调去做对齐、安全、监控与防护。他还在文中继续呼吁立法给前沿模型降速。",
+          "quote": "别人踩油门，他踩刹车还劝人修路障",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "39ddf24b717da94f2344be282e180835",
+          "title": "Claude 与作者一起找到一颗矮行星候选体",
+          "content": "Joshua Wolk 用 Claude 分析鲁宾天文台 2025 年数据，在银河密集星带里发现一个矮行星候选体，直径约 590 公里，可排进太阳系已知天体前 50。转折点是后来发布的 Fable 5.2 揪出了轨道计算代码里的 bug；修好后他们用 500 亿条轨道比对旧公开影像，命中 13 张 2013 至 2019 年的档案照片，12 年轨迹误差小于 0.08 角秒。",
+          "quote": "AI 没发现它，AI 只是修好了你看错的地方",
+          "source": "Hacker News",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "published": "2026-12-01",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "9a5961f7f12fd285eeabd70ec2094b60",
+          "title": "TrojanMaxxing：让 agent 改权重，给 VLM 埋免训练后门",
+          "content": "论文把给视觉语言模型埋后门重写成「权重空间编程」任务：让 Claude Opus 5.5 和 Mythos 5.2 直接读模型权重、做定向修改，再配一个肉眼几乎看不出的视觉触发器，全程不训练也不做优化。内容审核场景攻击成功率 93% 到 100%，OCR 场景 78% 到 100%，干净样本准确率基本不掉。结论很冷：不用投毒数据，只要「让 agent 去干」。",
+          "quote": "后门不用训练，一句吩咐就能埋进去",
+          "source": "Hacker News",
+          "url": "https://arxiv.org/abs/2611.27425",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "833eed8a83721e62e6cc98cb973a3e9e",
+          "title": "Iris Cyber Probe：读模型激活，实时抓滥用",
+          "content": "用第二个大模型逐步检查 agent 交互，成本和延迟都受不了。Anthropic 的 Iris Cyber Probe 换成小型循环分类器，直接读部署模型每个 token 的激活，在 Beam-501B 上用百万条标注过的 agent 轨迹训练。良性误报不超过 5% 时，有害片段检出率 93.1%，文本监控 Kimi K3 只有 72.7%；接进 SGLang 吞吐只降 0.6%。",
+          "quote": "别再加一个模型审，去看它自己在想什么",
+          "source": "HuggingFace Papers",
+          "url": "https://arxiv.org/abs/2611.37857",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "5e3bddecf30d9d62391e3263dbf39f0a",
+          "title": "OpenGame：把编码 agent 变成游戏工作室",
+          "content": "OpenGame 把 Claude Code、Codex、DeepSeek 等本地编码 agent 变成游戏工作室：一句需求生成可玩的 3D 或小游戏，带 25 个可改写模板、自动逻辑检查、平衡模拟和无头试玩，还能直接导出 9:16 试玩广告，投 8 个游戏平台和 9 个广告网络。代码、美术、音乐、语音全开源，自带 key 即可。",
+          "quote": "一句话开公司，先做游戏再谈变现",
+          "source": "GitHub Search",
+          "url": "https://github.com/nexu-io/opengame",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "9bf7a7f8449c85cb2c3f0dbf79cf2f5d",
+          "title": "Clipy：给 agent 装一双看视频的眼睛",
+          "content": "Clipy 是开源的 AI 原生录屏工具：给 agent 装个 /watch，丢进 YouTube、Loom 链接或本地视频，它在本机转写、抓关键帧，回答时带时间戳；录屏时连你说的话、点击位置和关键截图一起交给 Claude。转写走 Apple Speech、Parakeet 或 Whisper，AREC 文件可直接喂给 Codex、Cursor、Gemini。",
+          "quote": "给 agent 装眼睛，录屏也算 prompt",
+          "source": "GitHub Search",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "bb1bcc191a7b7aa47ff7312e3805f1c9",
+          "title": "safe-anything：一条命令查代码，也查 agent 权限",
+          "content": "safe-anything 用一条命令扫代码、密钥、移动端与云配置、依赖漏洞，还专门检查 MCP server、Claude Code、Codex、Cursor 的权限、hooks 和 skills。110 条规则覆盖 9 种语言，每条发现都给行号、原因和修法；默认不上传、不要账号，发现高危就退出码 1，可直接当 pre-commit 或 CI 门禁。",
+          "quote": "先查 agent 的权限，再谈它会不会闯祸",
+          "source": "GitHub Search",
+          "url": "https://github.com/erkamyaman/safe-anything",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "a6853bed60843545957ae8acb057e566",
+          "title": "Google 撤回「搜索历史换 AI 训练」的捆绑政策",
+          "content": "Google 今年改过一次政策：只要用户不彻底关闭搜索历史，搜索、地图、购物、航班、酒店、新闻里的记录都可能被拿去训练 AI。11 月 30 日它改口，把「保留搜索历史」和「允许用于 AI 训练」拆成两个独立开关，用户不必再为了留住历史而交出训练授权。此前的退出选项不是独立控制，等于全有或全无。",
+          "quote": "先斩后奏，被骂了才把开关装回去",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "cf6263df0eb1ac6729ddc64261d4a0f1",
+          "title": "AI 加自动化实验室，一个月跑完化学发现全流程",
+          "content": "Molecule.one 与 Google 联合开发的 AI 系统加自动化实验室，在一个月内跑完了从选题、设计实验、动手操作到分析结果的完整闭环，找到一个值得深挖的化学方向。人类仍然不可少，但大量重复劳动被省掉。研究者的说法是，这套流程可能通向「外星科学」——不是把人的假设算得更快，而是提出人想不到的实验路径。",
+          "quote": "科学方法用了千年，第一次被改成流水线",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "7adff740380d9d8fe319dea75e1cc091",
+          "title": "让 LLM 直接写出 97% 的权重，跳过梯度下降",
+          "content": "有人做了个实验：让 Gemini 4 写一个编译器，把 318 亿 token 的语料统计编译成 7.96 GiB 稀疏表，占模型存储的 97%，全程不跑一次梯度。梯度下降只训练上面那个 1.03 亿参数的小网络。单卡 10B token 训练后困惑度 46.4，比同参数量基线低 11%；外部编辑层还能不训练就加事实，一万次顺序编辑后 99.9% 答对。",
+          "quote": "练了十年的反向传播，被一段程序绕过去",
+          "source": "Hacker News",
+          "url": "https://weights-as-code.pages.dev",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "apple": {
+      "displayName": "Apple",
+      "icon": "🍎",
+      "items": [
+        {
+          "uid": "b2b9eb14026b683e48377243f0a8eaa6",
+          "title": "苹果与新闻出版商签约，让 Siri AI 用上实时报道",
+          "content": "苹果 11 月 30 日宣布与一批新闻出版商达成合作，把它们的报道接进 Siri AI 的「世界知识」，让助手回答时事问题时能用到更新鲜的内容。具体金额未披露，有媒体报道出版商从收入池里分成。在多家 AI 公司因版权被出版商集体起诉的背景下，苹果选择了先签约再使用。",
+          "quote": "别人先用了再打官司，苹果先付钱再开口",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "meta": {
+      "displayName": "Meta/LLaMA",
+      "icon": "👁️",
+      "items": [
+        {
+          "uid": "5a6d72dc89d5517c6b3058445c4dfc95",
+          "title": "OCRia-nano-1：810 万参数，专抢 CPU 的 OCR",
+          "content": "LlamaIndex 把 4B 文档 VLM 蒸馏成 810 万参数的 OCRia-nano-1，专在 CPU 上跑：检测、识别加 LayoutNet 表格版面，四路识别器分拉丁、中日韩、阿拉伯/希伯来等文字。ParseBench-2 得 59.2，高于 Indra 55.1 和 Marker 52.5；16 vCPU 每秒 27.8 页，单核每页 426 毫秒。",
+          "quote": "八百万参数，专门来抢 CPU 的饭碗",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+          "published": "2026-12-01",
+          "direction": "行业动态"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "4e5025978fa503c35d0ead30ac152bbc",
+          "title": "Hy-MT3：30B 只激活 3B，翻译覆盖 102 种语言",
+          "content": "腾讯开源 Hy-MT3 翻译模型家族：1.8B、7B、30B-A3B 三档，语言从 38 种扩到 102 种。30B-A3B 每 token 只激活 3B，非思考模式下官方称综合表现压过 Qwen3.8-Max、Kimi-K3.1-Pro 等旗舰，逼近 GPT-6.1-Sol 与 Gemini-4-Argon；误译、漏译和指令遵循错误分别降 43%、74%、40%。",
+          "quote": "三十 B 只点三 B，翻译卷到一百种语言",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF",
+          "published": "2026-12-01",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "0a42dad6e57a698cb2e3ea20e93c0ffd",
+          "title": "Yandex 开源 80B-A3B 模型：总参 800 亿，激活 30 亿",
+          "content": "Yandex 开源 AliceAI-Foundation-80B-A3B-Base：总参 800 亿、每 token 激活约 30 亿，Apache 2.0。架构混用 Kimi Delta Attention 与全注意力。预训练 17.5 万亿 token，IMO-AnswerBench pass@8 为 88.7%，LiveCodeBench v5-v6 为 82.9%，同规模开源基座里领先。",
+          "quote": "开源名单里，终于多了个不装小的大家伙",
+          "source": "HuggingFace Papers",
+          "url": "https://arxiv.org/abs/2611.34529",
+          "published": "2026-12-01",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "23667ad04453bcb6aa91cd112875a5b5",
+          "title": "PocketRL：单张 RTX 5090 训 7B 强化学习，花 4.71 美元",
+          "content": "PocketRL 把 RLVR 的内存开销压下来：用 QR 分解按每层输入激活拟合低秩基，把梯度和优化器状态投影上去，比随机投影保留更多梯度；权重用 16 位存，额外半个字节记舍入误差，避免小更新被抹掉，推理复用同一份权重。7B 模型训练内存降 84%，单张 RTX 5090 不到 8 小时、电费账单 4.71 美元，27B 单步成本降 77%。",
+          "quote": "强化学习不再是巨头的专属电费单",
+          "source": "HuggingFace Papers",
+          "url": "https://arxiv.org/abs/2611.37942",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "7a92613e8c135a115b9cfc2249d0c052",
+          "title": "AI 全面接手写代码之后，有人说工作越来越无聊",
+          "content": "V2EX 一条帖子说，AI 全面接手写代码后，效率越来越高，人反而越来越无聊：每天翻论坛、摸鱼，感受不到输出价值。跟帖里有人自嘲是「领导和 AI 之间的传话筒」，还要自付沟通费和背锅费；也有人说至少还有工作。楼主补了一句，失业风险和「价值感被剥离」是两个独立问题，不该混着安慰。",
+          "quote": "活没少干，只是没一样是你亲手干的",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1260812",
+          "published": "2026-12-01",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "9b3a18cf4b523e004681dc0b665008b3",
+          "title": "自我改进的软件不可避免，代价是人交出决定权",
+          "content": "Boris Tane 认为自我改进的软件不可避免：agent 现在能一口气写完、部署并接好可观测性，但日志、追踪、工单、评论这些信号，仍靠人读完再手动喂回给 agent，这是条单向路。他主张让应用自己读信号、决定改什么、上线、再验证效果，形成闭环，并且承认代价——工程师、产品、设计都得交出「决定下一步修什么」的权力。",
+          "quote": "人类当反馈回路的时代，该结束了",
+          "source": "Hacker News",
+          "url": "https://boristane.com/blog/self-improving-software-is-inevitable",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "2a6aea222029e63f77f3746bc925957d",
+          "title": "Nemotron 30B-A3B：像素也能当代码写",
+          "content": "NVIDIA 开源 Nemotron-Labs-Image-30B-A3B，属于「Pixel as Code」智能体视觉创作框架：把离散视觉 token 与 SVG、HTML/CSS、绘图程序接到同一套生成、渲染、检查流程，既能出位图，也能出可编辑的网页、图表和文档。本次先放图像生成组件和配套 tokenizer，采用 NVIDIA 非商用许可。",
+          "quote": "图要能生成，网页也要能一起长出来",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+          "published": "2026-12-01",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "eb50c23fffc0190946301e77a614b1f5",
+          "title": "Raon-1 mini：28.8B-A4.3B，256K 塞进 20GB 显存",
+          "content": "KRAFTON 开源 Raon-1 mini：28.8B 总参、4.3B 激活的 MoE，25 层里 18 层用线性注意力 Raon Delta Attention，原生 256K 上下文。官方称 AIME 2026 得 96.7、GPQA 86.0、MultiChallenge 64.9；NVFP4 量化后 20 GiB 显存就能跑满 256K，Apache 2.0，主攻韩语和 agent。",
+          "quote": "韩国人训的 30B，先拿 AIME 开刀",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+          "published": "2026-12-01",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "7365b8926bbbe4080e8fcdce65c54fb1",
+          "title": "Olmicro：275M 到 2.7B，五档全开源",
+          "content": "Ai2 开源 Olmicro 模型家族：275M 到 2.7B 共五档，全部支持 64K 上下文，架构八成用循环 Gated DeltaNet、两成用全注意力，压缩长文本显存。最大档用更少训练 token 追平同规模强基座；训练数据、代码、中间 checkpoint 和评测结果全公开，明显是来接 Pythia 的班。",
+          "quote": "小模型全开源，这才叫让人做研究",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "25f144e0fb244a55b866cc3c1f4b03a5",
+          "title": "Granite Docling V2：一页文档一步转结构化",
+          "content": "IBM 发布 Granite Docling V2：500M 与 2B 两个紧凑模型，一页文档一步转成结构化输出，标题、段落、表格、公式、图片连版面和阅读顺序都保留。2B 在十个文档转换基准上精度最高，500M 单卡每秒 18.49 页；输出 DocLang，可转 Markdown、HTML、JSON，Apache 2.0。",
+          "quote": "文档转换，终于不用糊成一坨纯文本",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "published": "2026-12-01",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "22d6234e35c9c5ff146892dbcd106a93",
+          "title": "AutoFA：不只告诉你挂科，还告诉你为什么",
+          "content": "NVIDIA 开源 AutoFA，专治「分数只说明模型挂了，却没说明为什么」。它不满足于预设错误分类，而是从失败轨迹里归纳可复用的 failure mode，再用两套视角互相校验，分清问题出在训练数据、奖励信号、评测脚手架还是基准答案，让修复能落到具体环节，而不是盯着总分瞎调。",
+          "quote": "分数只负责报丧，它负责把死因查清",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "published": "2026-12-01",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "5c4ab6468a5819f60829922533ef3dc3",
+          "title": "让编码 agent 自己调推理，单卡解码涨四成",
+          "content": "HF 博客让编码 agent 自己调推理：给它优化技能、hf CLI 和 Jobs，在单张 RTX PRO 6000 96GB 上折腾一下午，46 次有效跑分把单用户解码从 136 提到 190.6 tok/s，涨 40%；8 用户总吞吐从约 570 提到 716 tok/s。贪婪输出逐字节一致，25 万 token 内长文检索 3/3 通过。",
+          "quote": "让 agent 自己调推理，一下午涨四成",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "dd3f7c0b511db93046835522f30e4b99",
+          "title": "Univer：给 AI 办公铺一张开源底座",
+          "content": "Univer 开源 Office SDK：Apache 2.0 放出表格与文档的编辑、公式计算、渲染、命令与撤销、Facade API，可嵌进产品，也能无界面跑在 Node.js 里做文件处理。AI SDK 让 agent 通过同一套 API 改表格、写文档；服务端协作、导入导出和商业插件另售，算是给「AI 办公」打了个底座。",
+          "quote": "Office 的底座，先让 agent 进来",
+          "source": "GitHub Trending",
+          "url": "https://github.com/dream-num/univer",
+          "published": "2026-12-01",
+          "direction": "工具/平台"
+        }
+      ]
+    }
+  }
+}
