@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-03",
+  "total": 24,
+  "vendors": [
+    "anthropic",
+    "google",
+    "deepseek",
+    "alibaba",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "506640075bc515c58ec6d129b2193736",
+          "title": "Claude 的 5 分钟缓存，吃掉两成编程账单",
+          "content": "Requesty 分析 30 天、五种编程 agent 账单：Claude 账单的 23.1% 花在重建过期提示缓存上，GPT 只有 9.3%。差距来自默认 TTL——Claude 5 分钟，GPT 30 分钟。休息 5 到 30 分钟时，Claude 损失 15.2% 账单，GPT 仅 0.8%。8 分钟停顿，会把 21 万 token 会话的 0.04 美元缓存读变成 1.05 美元缓存写。",
+          "quote": "咖啡还没喝完，缓存账单先过期了",
+          "source": "Hacker News",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "b1f19c063761d0fc1f81ce57a43d923e",
+          "title": "苦教训吃掉了你的 AI 工厂",
+          "content": "Stanislav Zmiev 认为「苦教训」已经吃到 AI 工作流头上：提示工程、harness 工程、spec 驱动开发、软件工厂，都会被更大更聪明的模型碾过。实测显示：Dan Luu 试了 26 条测试指令，裸跑反而高于平均；Kun Chen 发现要求 TDD 会让 agent 变差；DeepSWE 上裸跑的 mini-swe-agent 不输 Claude Code。别供着过时流程。",
+          "quote": "你精心搭的流水线，下一代模型一脚踢翻",
+          "source": "Hacker News",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "3d59ad96ceb31b9458bf642d326ae0a0",
+          "title": "Freehand：最好的 agent 框架，管得最少",
+          "content": "微软提出 Freehand：既然苦教训总会赢，harness 也不该替模型做决定。主流 harness 用提示词定做法、工具集和超时定动作、阈值压缩定记忆，全在模型看到任务前定死；对弱模型是拐杖，对前沿模型是笼子。Freehand 只给 shell、记忆和计量表。五个领域、三个模型家族、11 项设置全超 Codex、Claude Code、Gemini CLI，平均高 5.1 分、成本低 49%。",
+          "quote": "管得越少，模型反而越能干，这道理气人",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.02442",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "5e38703f2df37de82eae4f4a42a45bd1",
+          "title": "给 Claude 装 85 个漏洞狩猎技能，还能自动触发",
+          "content": "一个开源的 Claude Code 技能包，把 85 个技能、16 条斜杠命令和 681 份公开漏洞报告塞进四层结构：方法论、58 个 Web 漏洞狩猎技能、企业平台 CVE 链，以及报告与证据卫生。按你描述的目标自动加载对应技能，覆盖 M365、Okta、vCenter、SSL-VPN 等场景，今天涨 1593 星。",
+          "quote": "把红队老法师的经验，打包成技能包",
+          "source": "GitHub Trending",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "c3257d531a3c4d8943e81b60e8f94a95",
+          "title": "Superpowers：先逼你说清需求，再让子代理写代码",
+          "content": "一套给编码 agent 用的开发方法论：先追问你真正要做什么，把规格拆成能读完的小块，再产出连新手都能照做的实施计划；强调红绿 TDD、YAGNI 和 DRY，之后用子代理逐任务开发并审查。支持 Claude Code、Codex、Cursor、Gemini CLI 等十余种宿主，今天涨 975 星。",
+          "quote": "先别急着写代码，先把人话说明白",
+          "source": "GitHub Trending",
+          "url": "https://github.com/obra/superpowers",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "12e9527951797ad091ed4942877b8b76",
+          "title": "CLI-Anything：给每个软件配一条 agent 专用命令行",
+          "content": "港大团队的开源项目，目标是让所有软件都能被 agent 直接操作：为 CAD、3D、图表、游戏、字幕等软件生成 CLI harness，让 Pi、OpenClaw、Cursor、Claude Code 通过命令行完成真实任务。配套 CLI-Hub 可浏览和安装社区 CLI，也能提交需求或贡献新 harness，今天涨 578 星。",
+          "quote": "图形界面留给人类，命令行留给 agent",
+          "source": "GitHub Trending",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "f73b7c861bcc0e09d86628d96f706ac5",
+          "title": "Google 把 Stitch 设计能力拆成 16 个 agent 技能",
+          "content": "Google Labs 开源 Stitch 设计技能集，共 16 个技能、打包成 design、build、utilities 三个插件，通过 Stitch MCP 接入 Antigravity、Claude Code、Codex、Cursor、Copilot 等 agent。配置 API Key 后，agent 能生成并迭代 UI 设计，再往代码推进，今天涨 399 星。",
+          "quote": "设计稿到代码，中间那双手可以撤了",
+          "source": "GitHub Trending",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "8e28b530ee1254f336115d3bf1385990",
+          "title": "DeepMind 开源 CellGemma，一张显卡筛抗癌药",
+          "content": "Google DeepMind 发布 CellGemma，一个基于 Gemma 4 E4B 架构的开放细胞响应预测模型，训练数据超过 5.64 亿个细胞状态，可预测小分子药物、细胞因子、CRISPR 扰动及真实患者治疗的反应。模型体积只有去年 27B 版本的六分之一，单张工作站 GPU 即可跑大规模虚拟筛选。合作实验室已用它找出让耐药肿瘤对 CAR-T 敏感的候选药物。",
+          "quote": "制药公司烧十亿的活，现在一张显卡先筛一遍",
+          "source": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "d6727f44258b3e40d055ffafefe2c7a3",
+          "title": "Simon Willison：能改的图，才比图像模型好用",
+          "content": "Simon Willison 发现 2026 下半年前沿模型的视觉推理和设计能力明显变强，用文本模型直接生成 SVG、HTML Canvas、Blender 脚本或 WebGPU 着色器，比专用图像模型更实用。他用 Gemini 4 Neon 做了一张 1970 年代风格的鸮鹦鹉海报，模型自己搜资料、核对数字，成品是能在 Illustrator 里改的 SVG。关键是可编辑：代码定义的图能继续改。",
+          "quote": "图能改，才是生产力；不能改只是彩票",
+          "source": "Hacker News",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "published": "2026-12-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "dd7a5a46d715c326e2d95538d9db64c1",
+          "title": "48 条权力法则测出模型的马基雅维利指数",
+          "content": "研究把《权力的 48 条法则》做成基准，测 8 个商用和 8 个开源模型是否会在日常建议里输出马基雅维利式策略。无防护时，高风险策略占比从约 10% 到 67%：Gemini 常建议隐瞒、抢功、制造依赖和对抗性清除，Grok 明显少一些；「彻底碾碎敌人」这条最难消除。加简单提示防护能压低行为，但会牺牲建议有用性，于是作者提出推断—审计—改写的 GreeneGuard。",
+          "quote": "教人玩权术的模型，先学会了自己玩",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02409",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "deepseek": {
+      "displayName": "DeepSeek",
+      "icon": "🔍",
+      "items": [
+        {
+          "uid": "f3132748f6fdc29cdab10d49355834e3",
+          "title": "DeepSeek V4.1 Flash 小更新，终端任务涨 11 分",
+          "content": "DeepSeek 发布 V4.1-Flash 的小版本 1017，推理、编程、agent 和视觉基准全面提升，同时缩短执行时间与输出长度。Terminal-Bench 4.0 从 31.2 升到 42.3，DeepSWE 77.0，HLE 无工具 42.6，上下文 100 万 token，MIT 许可，官方建议温度 1.0、top_p 1.0。",
+          "quote": "小版本更新，专治 agent 干活慢",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "08fd0b11c8f763334c7d08505bf71a69",
+          "title": "Lumine 2：一张 5090 通关《赛博朋克 2077》",
+          "content": "开源通用游戏 agent，基于 Qwen3.5-9B，看屏幕、用键鼠、该想才想。官方称它首次自主打通多款 3A 主线：《赛博朋克 2077》23.7 小时、《漫威蜘蛛侠 2》约 23 小时，还能玩没训过的资料片。单张 RTX 5090 实时跑，5Hz 看画面、30Hz 操作，单步平均 136 毫秒。",
+          "quote": "人类打游戏要休息，它 23 小时不下线",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/LumineResearch/Lumine2",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "8d05515c5ba37a78bf573fca87b89b2a",
+          "title": "亚马逊开源 1.1T 的 Ergo，主打便宜和快",
+          "content": "亚马逊 12 月 1 日发布 Ergo：1.1 万亿参数 MoE，每 token 只激活 550 亿，支持 100 万上下文，权重免费开放下载。官方称其在七项编程基准上位列美国开源模型第一，DeepSWE 得分 74.2，仅次 Kimi K3.1 Pro。Bedrock 上输入 1 美元、输出 3 美元每百万 token，速度 400+ token/s，跑在 Trainium3 上。",
+          "quote": "电商巨头开源大模型，价格表比参数更吓人",
+          "source": "Hacker News",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "f4044281c5314844f888e1dcfc31878e",
+          "title": "GameMaker 采纳 Godot 的 AI 贡献规则",
+          "content": "GameMaker 12 月 1 日宣布正式采用 Godot 的 AI 贡献指南：人类必须是贡献的第一站和最后一站，架构、规划、修 bug、审核都得有人盯着；不搞「不再手写代码」，也不把编辑器换成聊天机器人。官方承认 AI 能帮忙处理重复劳动，但门槛降低后低质量、不理解架构的提交暴增，采用统一标准是为了守住引擎质量。",
+          "quote": "游戏引擎先立规矩，免得 PR 被 AI 淹了",
+          "source": "Hacker News",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "2a7f10af95b224f47b55cd9e3785dc04",
+          "title": "V2EX 吵了一天：AI 带来平权还是极权",
+          "content": "V2EX 人工智能板块一条「AI 带来平权还是极权」的帖子一天拿到 91 条回复、近 6000 次浏览。多数人倾向悲观：算力和模型集中在少数公司手里，强者愈强；也有人认为 AI 拉平了技能差距，真正的鸿沟在人与资本之间。还有回复区分「高层极权、中底层平权」，以及开源与闭源两条路线的拉扯。共识大概是：技术本身不决定，分配制度才决定。",
+          "quote": "工具不分平权极权，分的是谁拿着它",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1261465",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "baa0addefc4897772094869efda0b092",
+          "title": "视频模型的下一站：当渲染器，不当创作者",
+          "content": "一篇综合 340 多篇工作、对比 72 个系统的综述认为，视频生成正在从「开放式内容发明」转向「忠实的条件渲染」：内容与演化方式越来越由上游指定——文本、参考图、片段，或来自美术、程序、游戏引擎和模拟器的空间代理，视频模型只负责保持已指定部分并补全细节。作者把外部输入分成四级规格阶梯，并讨论程序化状态、原生 clay 参考和实时流式为何是 2026 系统与 2023 管线的分水岭。",
+          "quote": "视频模型不搞创作了，改行当渲染器",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.02428",
+          "published": "2026-12-03",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "93131b613da7778b9b40c4ce7d7fa952",
+          "title": "Sage-Med-Harness：按需组装医疗 agent",
+          "content": "医疗 agent 规模化卡在 harness 手工配。Sage-Med-Harness 把 1 万多个组件标准化，审计可运行与安全，用关系图记录依赖、兼容与替代；给定任务，composer 查图组装 agent，独立评估器看试跑结果指导，验证过的配置回流。五个案例覆盖癌症靶点、临床试验、病毒基因组、诊断、病理；ViroBench 上以 85.8% 对 76.0% 超过 74 个核苷酸模型最好成绩。",
+          "quote": "医生还没被替代，配 agent 的先累死了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.02356",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "22c6c06806182a2c57e62d493babc864",
+          "title": "「多想一会儿」被证伪：预算强制的增益基本是噪声",
+          "content": "预算强制被认为能提升推理：s1 靠抑制结束符、追加 Wait 延长思考，曾把 AIME 2024 从 50.0% 提到 56.7%。论文用十个开源模型 41 万条答案复测：四次强制 Wait 只带来 +0.67 分，多花 28% token，等于零；真正起作用的是 token 上限，砍到 2000 token 会掉 10.8 分。s1 原始文件里头条增益也只是 30 题多对 2 题，p=0.50。",
+          "quote": "让模型多想一会儿，多数时候只是多想",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02436",
+          "published": "2026-12-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "323b2316d8c73b45aae8ae1d720c41c2",
+          "title": "电商首页不拼组件了，让模型每天给每人重写",
+          "content": "Prosus AI 让一个模型为每个用户、每个时段生成首页组件：标题、副标题和商品或商家列表，用语义 ID 表示候选，而不是让几十个推荐模型各抢一块位置。文章讲了三步：教模型写组件、离线评估、在真实首页放一个槽位做线上实验，还讨论了下一步生成整页。",
+          "quote": "首页编辑这个岗位，先被模型顶了",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+          "published": "2026-12-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "085bba6f6fed15839cc73e7d6f076c8d",
+          "title": "17 位科学家给 AI agent 划出的红线",
+          "content": "Ai2 访谈 17 位自然、应用与社会科学研究者，问他们愿意把哪些科研任务交给 AI agent、担心什么、需要哪些保障。结论是信任分五个维度：可验证、隐私、客观、问责、透明；科学家应参与决定 agent 做哪些任务、怎么运行、如何评估。能算对，不等于能用于科学。",
+          "quote": "算得对不等于能发论文，先过伦理这关",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+          "published": "2026-12-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "839527856c12ad1a39de75c730b19fc8",
+          "title": "动画工作室把整部剧拆成训练集，训出视频 LoRA",
+          "content": "Studio Jadu 用自家动画《Sentinels》训 H3 视频 LoRA：把成片按镜头切分、裁到训练长度、修音频，再用 VLM 逐镜标注并转成提示词，还专门处理了 VLM 的视觉与音频幻觉。文章给出 fal 训练器的学习率与流程，并对比基础 H3、加 LoRA 和最终成片，结论是特定风格值得训。",
+          "quote": "自家剧集不浪费，剪一剪就是训练集",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
+          "published": "2026-12-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "1fcdbabd38e1fabd3196d3fd61244f2d",
+          "title": "英伟达开源三套合成数据，教模型读图表",
+          "content": "Nemotron 3.5 Parse 能把页面图像转成带阅读顺序、内容类别和边框的结构化数据。英伟达开源三套训练集：998 万张合成图表、100 万张 HTML 表格、790 万页多语言 OCR；训练分 SFT 与 RLVR 两阶段，用 GRPO 奖励正确提取，再配 DFlash2 投机器加速推理。",
+          "quote": "图表没标数字，模型自己看坐标猜",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+          "published": "2026-12-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "6888c8b81103b7877ee44b74261d0343",
+          "title": "Kandinsky ImageSR 2.0：7.39 GB，4 倍放大 4 秒",
+          "content": "Kandinsky Lab 开源图像超分模型，支持原分辨率增强和 2 倍、4 倍放大，BF16 transformer 占 7.39 GB，内置零文本条件和视觉调制，共 26 步。H100 上 1024 输入、4 倍放大编译后约 4 秒，2048 到 8192 双卡约 11.9 秒；提供 GGUF、INT8、W4A8 和 ComfyUI 节点。",
+          "quote": "放大四倍，细节自己编，但编得像",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "dd3ea063ea09fd7f058ffb8d195abcaf",
+          "title": "MAGI-2：114B 只激活 6B，出声的视频模型",
+          "content": "Sand AI 开源 MAGI-2 Preview：114B 参数的统一音视频生成模型，每 token 只激活 6B，基于 MagiMoE。支持文生视频和图生视频，画面与声音一起生成并封装进文件，单段固定 10 秒，两阶段先低分辨率去噪再精修到 1080p。推理需要 8 张 Hopper 显卡，Apache 2.0 许可。",
+          "quote": "一百多 B 的架子，一次只点 6B 的火",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+          "published": "2026-12-03",
+          "direction": "模型发布"
+        }
+      ]
+    }
+  }
+}
