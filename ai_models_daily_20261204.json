@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-04",
+  "total": 22,
+  "vendors": [
+    "anthropic",
+    "google",
+    "openai",
+    "meta",
+    "alibaba",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "a7921dfae08071eb82f915418477d019",
+          "title": "开源权重落后闭源多久？有人把两年画成一张图",
+          "content": "Raschka 用 Artificial Analysis 的 Progress Index 画了两年差距：每个开源模型发布时回看闭源模型多久前就到过同等分数。多数旗舰落后 2 到 6 个月，Llama 3.1 405B 是 71 天，DeepSeek-R1 是 130 天，亚马逊 Ergo 175 天。12 月 3 日闭源第一 Claude Fable 5.2 仍领先一大截。",
+          "quote": "差几个月不致命，差在算力上才致命",
+          "source": "Hacker News",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "19c93769b753a606b19b314785d7c72f",
+          "title": "13 年经验面试被开 6K，V2EX 聊崩了",
+          "content": "楼主 13 年全栈经验，空窗一年半，去面医疗方向岗位，JD 写薪资面议，聊完试用期只给 6K。他说空窗期做过无人机培训、AI 漫剧，还独立上线过几个产品。评论区一半劝他别接这种报价，说这价码是在筛「谁更急」；也有人点破：初中级开发配一个 Claude 就能顶不少人，议价权没了。还有人建议把空窗写成独立开发期，用完整链路和现场演示证明价值。",
+          "quote": "不是技术不值钱，是你不干有人干",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1261947",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "4e9c7b8fbd454bd3d65f9a32b58f7c89",
+          "title": "MolmoWeb 2：用 RL 教 agent 上网办事",
+          "content": "Ai2 发布 MolmoWeb 2，用强化学习训视觉网页 agent，覆盖 4B 到 27B 三个尺寸。27B 在 Odysseys 复杂浏览任务上完美完成率 46.0%，略高于 Claude Opus 4.6 报告的 44.5%；在拒绝有害请求的 WebTailBench 上拒绝率 95.5%。训练用异步 RL 和整段轨迹单次评判，每步比同步方案快约三倍。",
+          "quote": "会点会填还不够，得知道什么时候别动",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "58bdd8caf8aabe252f4e01a6a7ff7aa5",
+          "title": "MiniCPM5：15B 端侧模型，手机跑 52 token/s",
+          "content": "面壁 MiniCPM5-15B-A2.5B，主打端侧 agent 的稀疏 MoE：15B 总参数、2.5B 激活，能在手机和 PC 本地跑，兼容 Codex、Claude Code 等 agent 框架。官方称 iPhone 18 Pro Max 上解码 52 token/s，约 3GB 内存时 30 token/s；AA-Index 在 20B 以下排第一，还拿了 CMO 2026 金牌认证。",
+          "quote": "手机里塞个奥数金牌，还不用联网",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "published": "2026-12-04",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "f0faec98f86e4fde0f792a68e2ecbc6c",
+          "title": "不写 Mermaid，agent 直接画 54 种品牌图表",
+          "content": "给编码 agent 用的图表技能：不写 Mermaid，直接输出一个自包含的 HTML+SVG 文件，内置 54 种图表类型，从架构图、四象限到时序图都能画。说一句需求，agent 先报方案再动手，还能读取你网站的配色和字体，让每张图都跟品牌一致。支持 Claude Code、Codex、Copilot、Cursor 等，今天涨 761 星。",
+          "quote": "设计师看了沉默，Mermaid 看了流泪",
+          "source": "GitHub Trending",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "published": "2026-12-04",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "18fa349bfeb048c06cf750a37b3bd9a6",
+          "title": "128 种被拒原因，打包成上架前扫描器",
+          "content": "一份给 App Store 和 Google Play 上架用的合规手册，整理了 128 种真实被拒原因，并提供提交前扫描脚本。它明确说扫描只能覆盖一部分，剩下的仍需人工判断，不保证过审。可以一行命令装进 Claude Code、Codex、Cursor 等编码工具，每次提交前自动跑一遍，今天涨 399 星。",
+          "quote": "审核员还没动手，先自己把雷排了",
+          "source": "GitHub Trending",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "published": "2026-12-04",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "b49a89fc73df618bf3086a2f70e84f2d",
+          "title": "Gemini 4 Live：首个音频包延迟砍到三分之一",
+          "content": "Google 发布 Gemini 4 Live 和 Live Translate。前者把首个音频包的时间比 3.8 Live 缩短三倍以上，加入可选的高思考等级、自定义声音复刻和主动视频，能边看边答；后者把 70 多种语言的实时翻译启动时间几乎减半，准确率更高，还加了回声消除，方便外放和耳机。两者已进 AI Studio 和 Live API。",
+          "quote": "延迟降三倍，对话的尴尬停顿没了",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "d88b69406a3f0a0750a003448623b985",
+          "title": "Molmo 3：让开源 VLM 看懂深度和遮挡",
+          "content": "Ai2 开源 Molmo 3 的 4B 和 8B 版本，把深度、表面朝向、多视角对应和遮挡判断塞进同一个视觉语言模型，还支持原生分割和深度图输入。官方称其在点深度、点法向任务上超过 Gemini 4 Argon 和 GPT-6 Astra；团队新造 11 个数据集，用几何证据从噪声 3D 源里筛标注。",
+          "quote": "会看图不够，得知道东西离你多远",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "meta": {
+      "displayName": "Meta/LLaMA",
+      "icon": "👁️",
+      "items": [
+        {
+          "uid": "1f76189be1eacadc04ed519961f68f73",
+          "title": "llama.cpp 熬到 1.0：支持 150 多种架构",
+          "content": "llama.cpp 发布 v1.0.0。三年半里它从一个小实验长成跨平台推理底座：纯 C/C++、量化、多后端，能在消费级机器到企业服务器上跑多模态模型。官方称目前支持超过 150 种模型架构以及主流投机解码方法，并持续投入 CI 和 HF 生态集成。团队强调会继续控制架构、保证代码质量，同时把 LLM 有节制地接进开发流程。",
+          "quote": "本地推理这件小事，终于熬到 1.0",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+          "published": "2026-12-04",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "70b113283e11b7ce561b788eb4fc5465",
+          "title": "268MB 适配器，给 Qwen 加个循环脑回路",
+          "content": "一个 268MB 的循环深度适配器，给冻结的 Qwen3.8-Flash-Next（125B-A6B MoE）加递归计算：只训练 7020 万参数，占底座 0.056%，不改原权重，运行时可在 1、2、3 次循环间切换。作者称在 64k 配对评测里提升推理表现，还能用 DFlash2 投机解码在单张 3090 上跑到 92 token/s。",
+          "quote": "底座一动不动，给它套个循环脑回路",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+          "published": "2026-12-04",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "9e9e2d5936dcb27e164cb920c7fd09e6",
+          "title": "MiniMax M4：2.74 万亿参数，每 token 激活 660 亿",
+          "content": "MiniMax 发布 M4：原生多模态，总参数 2.74 万亿，每 token 激活 660 亿，上下文 100 万 token。官方称它在编程、领域知识、RSI、芯片设计、金融和电脑操作上处于中英文开源模型前沿。受 HBM 容量限制，他们重写了注意力：68 层全部换成稀疏的 MSA2，配 MFlashKV 压低每 token 显存占用，让训练和推理在多种芯片上都能压到功耗墙。",
+          "quote": "参数堆到万亿，先要解决显存不够",
+          "source": "MiniMax",
+          "url": "https://www.minimax.io/blog/m4",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "51ea91d404eed3217314014ca41c48af",
+          "title": "把一次 AI 空袭拆成六步，每一步人类都在退场",
+          "content": "Airwars 做了个交互专题，用虚构的一次打击把军用 AI 拆成六段：传感器与数据、监视、情报识别、目标选择、打击、战后评估。它强调故事是编的、技术不是——这些系统已经在乌克兰、加沙和伊朗投入使用。专题真正想说的是：任务被算法一段段接走之后，人类监督和问责是一点点消失的，而每一段出错都可能致命。",
+          "quote": "六个环节全自动，只有背锅还留给人",
+          "source": "Hacker News",
+          "url": "https://ai-killchain.airwars.org",
+          "published": "2026-12-04",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "f2bf0bab508d930b0f5b88f6af2fddf3",
+          "title": "Dwarkesh 提议：新模型先公开跑 90 天，才准拿去训下一代",
+          "content": "Dario Amodei 在新文里提议给递归自我改进加等待期：实验室训完新模型后 60 到 90 天内，不得用它去训下一代。Dwarkesh Patel 认可这个方向，但要补一条——等待期内模型必须对公众开放。他的理由是，先让外部用户摸过，对齐问题才会暴露，公众和政府才会醒，权力也不至于全锁在实验室里；他同时强调，这不等于一训完就开源。",
+          "quote": "藏着下一代偷偷训，才是最猛的加速",
+          "source": "Hacker News",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "f33c51df2b219394a2ae1f492eba31dc",
+          "title": "Inkling 2 Mini：26B 循环三次只激活 5.4B",
+          "content": "Thinking Machines 开源 Inkling 2 Mini：26.4B 总参数、3.4B 激活的稀疏 MoE 多模态模型，中间 12 层共享权重循环三次，上下文 100 万 token。20GB 权重可跑在 DGX Spark 或 32GB 内存的 Mac 上。基准里 SWE-bench Verified 79.2%、BrowseComp 79.0%，AA Index 20.1。",
+          "quote": "小模型循环三次，把大模型的活抢了",
+          "source": "Hugging Face Models",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "73c10ecbf681fc5a4f11a3dfa723a371",
+          "title": "三块钱两小时，从零训出 64M 小模型",
+          "content": "一个从零复现 64M 小模型的开源教程：单张 3090 跑 SFT 一个 epoch，实测约 2 小时，按租卡价折算约 3 块钱。项目把数据清洗、预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 和蒸馏全用原生 PyTorch 写清楚，还衍生出视觉、Omni、扩散语言和线性模型分支。今天涨 512 星。",
+          "quote": "三块钱两小时，大模型祛魅到白菜价",
+          "source": "GitHub Trending",
+          "url": "https://github.com/jingyaogong/minimind",
+          "published": "2026-12-04",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "cb3eddfe11b539d180163d1339e27de6",
+          "title": "last30days：让 agent 去搜活人，不搜编辑",
+          "content": "一个 agent 技能，把 Reddit、X、YouTube、TikTok、HN、Polymarket、arXiv 等平台的讨论并行抓下来，按点赞、播放和真金白银的赔率排序，再由模型合成一份带引用的简报。零配置就能用 Reddit、HN、Polymarket 和 GitHub，跑一次向导可解锁其余平台，今天涨 687 星。",
+          "quote": "搜的不是网页，是活人拿钱投的票",
+          "source": "GitHub Trending",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "published": "2026-12-04",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "aae07142a68b27691288ee8cad2ae20e",
+          "title": "OpenSRE：CI 挂了，它负责验尸和开药",
+          "content": "面向 CI/CD 可靠性的开源 CLI agent：CI 只告诉你构建挂了，它去读失败日志、沿调用链定位根因，再生成修复补丁交给你审。支持自托管、可接自己的模型，当前处于公开 alpha。项目用 Apache 2.0 开源，主打把「为什么挂」和「怎么修」一起给出，今天涨 366 星。",
+          "quote": "CI 只会报丧，它负责验尸和开药",
+          "source": "GitHub Trending",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "published": "2026-12-04",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "517d0d013123f7d76dc0bd88c30f7c63",
+          "title": "KVAE-3.0：让 tokenizer 对齐扩散模型口味",
+          "content": "Kandinsky Lab 发布 KVAE-3.0，把 tokenizer 的能力从重建扩展到与扩散模型的特征对齐：8x8 下采样、32 个潜通道，用 SiT-XL/2 前八层做对齐探针，最后用 L1、LPIPS 和对抗损失精修解码器。图像之外还做了立体声音频 VAE，基于 Descript Audio Codec，按 44.1k 和 48k 采样率评测。",
+          "quote": "Tokenizer 不只压缩，还得懂扩散的口味",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/kandinskylab/kvae-3",
+          "published": "2026-12-04",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "8751d8a60d854a3f97420391135efe77",
+          "title": "143 种身体、1000 个任务，EmbodiVerse 考具身智能",
+          "content": "现有具身 benchmark 大多盯着少数机器人平台，换个形态就不会考了。EmbodiVerse 用真实场景加 real-to-sim 管线造出 1000 个任务、覆盖 143 种具身形态，还专门注入部署中的故障：配置缺失、传感器失灵、执行器损坏。实验发现前沿基础模型已经有一点「形态意识」，能在线辨识自身结构，但把这种理解变成可靠的接触控制和动态稳定仍然很难。",
+          "quote": "会认自己的身体，不等于会用它干活",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.04362",
+          "published": "2026-12-04",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "0acb93443d80e37965d078752e6ae15a",
+          "title": "Beers：让 VLM 直接在像素空间画图，不另起扩散模型",
+          "content": "统一多模态模型通常靠独立扩散主干或 VAE 表示图像，理解和生成各算各的。Beers 反过来：完整保留预训练 VLM 的视觉编码器和语言主干，让理解、生成、编辑共享同一套计算，直接预测 RGB 像素。作者在门控细节残差通路里加了维度瓶颈，并在像素预测头上补三个 Transformer 块，再用掩码图像重建预训练加指令编辑联合训练，避免任务冲突。",
+          "quote": "不换底座，直接让理解模型学着画画",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.03216",
+          "published": "2026-12-04",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "5ec2f12384c8b33435a2f1879bdfefa1",
+          "title": "DiffusionPOND：四步出图，也能用在线 RL 调",
+          "content": "少步扩散模型跑 RL 便宜，但现有方法要么依赖预训练教师、复合损失，要么得算策略似然。DiffusionPOND 只用 rollout 上的分布匹配：用黑盒奖励把样本排成好、坏两组，让生成分布去贴合好样本、远离坏样本，不需要奖励梯度，也不需要代理模型。在 SD3.5-M-Turbo 上四步采样，七项指标里六项领先少步基线；扩到 14B 后视频主观质量比四步初始化高 20.1%。",
+          "quote": "四步出图还要上 RL，卷得很有诚意",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.03900",
+          "published": "2026-12-04",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "1ae29915b47d1c49bf9667b9f5557909",
+          "title": "4D 问答的窍门：把轨迹换到提问者的视角",
+          "content": "多模态模型理解 3D 运动一直吃力，直接给世界坐标系的轨迹帮助有限。这篇做了对照实验：同一段运动，只要把轨迹表达成与问题对齐的相对视角，4D 问答成绩就明显上升。据此他们提出 Quartet4D：先用 grounding 模块判断该以谁为参照、从哪个视角构建轨迹，再让 Trajectory-QA 模型拿这份运动证据答题，在 DSI-Bench 和 VLM4D 上稳定超过此前的几何增强模型。",
+          "quote": "换个视角看运动，模型突然就懂了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.04349",
+          "published": "2026-12-04",
+          "direction": "研究/论文"
+        }
+      ]
+    }
+  }
+}
