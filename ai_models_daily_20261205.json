@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-05",
+  "total": 20,
+  "vendors": [
+    "google",
+    "openai",
+    "alibaba",
+    "deepseek",
+    "amazon",
+    "meta",
+    "other"
+  ],
+  "models": {
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "5b8273123b97d54df35c81c9a089166b",
+          "title": "Dream-Folding-Bench：写代码的 agent 能不能自己折蛋白质",
+          "content": "论文做了 Dream-Folding-Bench：不许用辅助神经网络，只给序列和数据库，让 12 个前沿 coding agent 在限时内预测 CASP16 靶点的全原子结构。开放数据库时最强模型 Fable 5.2 平均 GDT_TS 56.9，接近 AlphaFold3 在有同源模板靶点上的表现；关库后掉到 24.1。作者结论：此前严重低估了 coding agent 折叠蛋白质的能力。",
+          "quote": "写代码的顺手把结构生物学也干了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.05675",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "3a0df6e971edfeb1eceb854b5ce1bbc0",
+          "title": "Gemini API 支持会话中途改系统指令，缓存不作废",
+          "content": "Google 在 Gemini API 的 Interactions API 里开放「会话中途改系统指令和工具」预览。长任务跑到几十上百轮，规则、权限、工具都会变，现在可以随时插一个 system_input 步骤，不用重写系统提示，也不作废 prompt cache。此前要么把新指令塞进用户消息（权重低还能被模仿），要么重写导致整段历史重算、涨成本涨延迟。",
+          "quote": "改个系统提示，终于不用重算整段历史",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "ad1ec6c32ad5fb8ae09e0677047e8fe7",
+          "title": "OpenAI：企业推理请求七个月涨三倍，技术岗最舍得花",
+          "content": "OpenAI 经济研究追踪 GPT-5.5、GPT-5.6、GPT-6 三次发布后的企业行为：大推理模型请求量七个月涨了三倍。技术岗位和部门用得最频繁；在 GDPval 基准上提升越大的部门，前沿模型用量增长越快。报告想回答的是，能力提升到底怎么转化成真实工作里的付费需求，结论是涨一分能力就多一分推理开销。",
+          "quote": "能力涨一分，企业就多买一分推理",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "published": "2026-12-05",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "8eb01a6b2094f0c4dfefde19d703eaa9",
+          "title": "OpenAI 首次系统讲「对齐怎么量」：三套方法各有盲区",
+          "content": "OpenAI 把对齐测量拆成三层：静态评测测已知风险，训练和部署期间做行为监控（含内部部署监控与部署模拟），再用 AI agent 做对抗性审计主动钓出 misalignment。文章坦承每种都有局限：静态评测未必能外推，监控有盲区，红队 agent 也会漏。核心态度是，不能把模型丢进所有环境穷举，但没有测量就没法声称对齐有进展。",
+          "quote": "没有测量，就别谈对齐有没有进展",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "published": "2026-12-05",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "c1461ae710fceda1416333070c566e5a",
+          "title": "Qwen4-35B-A3B 开源：35B 总参数只激活 3B，原生百万上下文",
+          "content": "阿里放出 Qwen4-35B-A3B 权重：总参数 35B、每 token 只激活 3B，另带 20B n-gram 嵌入和 2B MTP。架构是门控 DeltaNet 线性注意力混稀疏注意力，原生支持 100 万 token 上下文。官方称长程 agent 任务和前端、3D、游戏等创意编码增强明显，GPQA Diamond 拿 86.9、DeepSWE 61.8，本地部署门槛也压低了一截。",
+          "quote": "35B 总参数只激活 3B，卷得挺讲武德",
+          "source": "Hacker News",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "published": "2026-12-05",
+          "direction": "应用/落地"
+        }
+      ]
+    },
+    "deepseek": {
+      "displayName": "DeepSeek",
+      "icon": "🔍",
+      "items": [
+        {
+          "uid": "72883141bea15ae7ac181c8e80c1c559",
+          "title": "单张 RTX 4090 跑完整 748B DeepSeek，78.76 tok/s",
+          "content": "Axel Labs 公开演示：一台机器、一张 24GB RTX 4090 加一颗 EPYC 9534，跑完整 748B 的 DeepSeek-V4.1-Flash，权重保持官方 FP8+MXFP4 不重新量化。模型发布体积 510.3GB，主机内存吃掉 468.1GiB；生成 6862 个 token 用 91.6 秒，解码 78.76 tok/s。官方说目标是让个人机器也能私有跑大模型。",
+          "quote": "显存 24G 装 748B，全靠内存硬扛",
+          "source": "Hacker News",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "published": "2026-12-05",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "amazon": {
+      "displayName": "Amazon/AWS",
+      "icon": "📦",
+      "items": [
+        {
+          "uid": "2f5a7993c1984a630075716ecae7a8aa",
+          "title": "前苹果工程师离职五个月：AI 不抢饭碗，只把硬骨头留给你",
+          "content": "DrawSolve 创始人、前苹果工程师复盘离职五个月用 AI 做产品：30 万行代码，测试套件有产品四分之三大小。他的结论是两边都错——AI 不会抢走大多数工作，它极擅长重复的衍生工作，却会绕开“这个信息到底存不存在”这类根问题，还爱叠复杂度掩盖 bug。agent 把杂活干掉后，人剩下的是连续不断的架构取舍，比上班更累。",
+          "quote": "AI 不抢饭碗，只把苦活留给你",
+          "source": "Hacker News",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "meta": {
+      "displayName": "Meta/LLaMA",
+      "icon": "👁️",
+      "items": [
+        {
+          "uid": "63227ee0c06cb3602ed01aee985d85f0",
+          "title": "吴恩达团队开源 OpenWorker：桌面办公 agent 加 Harness SDK",
+          "content": "吴恩达团队的 OpenWorker 是个日常办公桌面 app，能查资料、写东西、审代码、跨应用跑任务；底层 Harness SDK 用 TypeScript 包住 agent 循环、工具调用、审批、流式输出和持久会话，也能把 Rust 引擎嵌进自己的应用。桌面版公测、支持自动更新，可接自己的模型 key 或指向 Ollama，仓库约 2 万星。",
+          "quote": "吴恩达把 agent 塞进你的办公桌面",
+          "source": "GitHub Trending",
+          "url": "https://github.com/andrewyng/openworker",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "195afc346ff63f086940d44b9eec3457",
+          "title": "Rex 取消等待名单：终端想当所有 agent 的调度台",
+          "content": "Superlogical 把终端工具 Rex 从等待名单里放出来，所有人可直接下载，不用账号。Rex 把终端前端和多路复用后端合在一起：会话跑在 Rex Server 上，断线、崩溃、重启都不丢，Mac、iPhone、iPad 都能接回同一个任务。Activity Mode 会把进程分成运行中、等你处理和已完成并推送通知，卖点就是让等回复的 agent 不再被忘在后台。",
+          "quote": "终端加个仪表盘，就敢自称魔法了",
+          "source": "Hacker News",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "faa183430f9a4ce53c4c839aef65eff8",
+          "title": "被 AI 卷到失眠，V2EX 老哥连夜撸了个本地翻译扩展",
+          "content": "V2EX 用户被 AI 的开发效率震到失眠，做了个 Chrome 扩展 ChromeLocalTranslator。它调用 Chrome 138 起内置的 Translator API，在本地完成语言检测和翻译，不用自己跑模型或买 API，目前内置中英数据，其他语言要现下语言包。作者用 CodeBuddy 搓完并开源，实测专业词汇一般，但胜在免费不限量；评论区在催修语言列表和首次下载卡住的问题。",
+          "quote": "失眠产物，至少比谷歌翻译少点脾气",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1262066",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "fab6cad24c188518ee588cd282a3710b",
+          "title": "首尔世界模型 2：agent 自己决定从地面还是空中看",
+          "content": "首尔世界模型升级到 SWM2：输入一句自然语言，agent 会从地形、建筑等地理数据推出场景约束，自己决定从地面还是空中看、镜头怎么走，再把检索到的街景和航拍全景编辑成模拟草稿，由世界模型补全动态。它把航拍和街景视频联合训练、统一镜头尺度，街景 FVD 比 SWM1 降 27.3%，航拍镜头误差降 65.9%。",
+          "quote": "城市模拟器终于学会自己找机位了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.05086",
+          "published": "2026-12-05",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "4acf2ad9d386d39990792e81528b1022",
+          "title": "Agentic 几何感知：让 coding agent 现写一套推理程序",
+          "content": "论文提出“agent 几何感知”：不再用固定的前馈或优化流程，而是让一个现成 coding agent 在测试时针对每张图或每段视频，自己写程序组合现有方法、检查中间结果并纠错。在相机与物体位姿、点跟踪、新视角合成等 12 个任务、16 个基准设置里，它拿下 15 个第一，精度最高提升 5.8 倍，且完全不做任务特定训练。",
+          "quote": "不会调参？让 agent 现写一套",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.06322",
+          "published": "2026-12-05",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "5125125d49cca3149e34a5dc81f66974",
+          "title": "电脑操作 agent 闭眼点鼠标？用反事实奖励治它",
+          "content": "电脑操作 agent 常做出“任务上合理、屏幕上没依据”的动作，原因是模仿学习里人类示范几乎从不失手，模型便学会不看屏幕猜下一步。论文提出 GPL：用反事实状态对做强化学习，只奖励与当前截图相符的动作；配套 CUASense 基准用“屏幕敏感度”衡量 agent 是否真在看图。仅 1K 示范，OSWorld-Verified 成功率从 37.6% 提到 48.0%。",
+          "quote": "闭眼点鼠标的日子，终于被逮住了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.04357",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "ae6ec50d095de2d994a35c4a3f7c4276",
+          "title": "PrismGuard：不给 agent 判死刑，只给风险信号",
+          "content": "工具型 agent 的运行时防护常把上下文和判决绑死：记录一长就丢早期约束，截断又带来误报。论文提出 PrismGuard，把状态拆成“任务意图”和“执行环境”两个无判决字段，再用一次前向并行打分安全问句，最后由确定性规则决定拦不拦。多步攻击基准 F1 最高 91.02，误报率最多降 22.95 个百分点，闭环里把攻击成功率从 36.58% 压到 8.26%。",
+          "quote": "只给风险信号不给结论，反而更准",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.06137",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "1cf9a4caf8fb7436ee1802ddff30be74",
+          "title": "机器人不用连云：Ash 把 VLA 压到端侧，时间显存双砍半",
+          "content": "Multiverse Computing 发布紧凑型视觉-语言-动作模型 Ash，用 CompactifAI 压缩后直接跑在机器人板子上，不必把每个决策都押在网络链路上。通用版 Ash-Droid 在 MolmoSpaces 上打赢更大的对手，专精版 Ash-Libero 在场景变化时更稳；官方称时间和显存都减半，模型已在 HF 开放。",
+          "quote": "机器人不用连云，脑子直接长在板子上",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published": "2026-12-05",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "aa715876cb4271b3c35ef0a34283b86b",
+          "title": "VisionPsy2：不到 1B，把密集 OCR 和科学推理塞进端侧",
+          "content": "qvac 发布 VisionPsy2，主打 sub-1B 的端侧视觉语言模型，把文档理解、密集 OCR、科学推理与知识 grounding、细粒度目标定位压进不到十亿参数。官方称 OCR 精度接近云端水平，可在手机和边缘设备本地推理，图片不必上传。对票据、表单、截图问答这类隐私敏感又要求低延迟的场景，是个务实的路线。",
+          "quote": "十亿参数不到，OCR 敢跟云端叫板",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "published": "2026-12-05",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "0e869d467ea7d3459e9cd2acb0971e80",
+          "title": "EVA-Bench 扩到多语言：英语榜单一换语言就失灵",
+          "content": "ServiceNow 把语音 agent 基准 EVA-Bench 扩到多语言，结论扎心：英语排名换到别的语言就不成立，部分语言明显更难，各系统在某些指标上集体翻车。文章点名数字与字母同音、说话人性别一致、跨文字系统拼写标识符等本地化坑，并指出只报英语分数的语音 agent 评测，基本等于没测真实可用性。",
+          "quote": "只报英语分数的语音评测，等于没测",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "1808e60810cf0c41c2faed580926e6ae",
+          "title": "语音 agent 新考卷：WER 一样，关键实体准确率差 8.5 个点",
+          "content": "Besimple 的 Voice Code Bench 并入 HF 开放 ASR 榜单英文短音频组：300 段真人职场录音、1482 个关键实体标注，覆盖命令行参数、路径、邮箱、金额。榜单除 WER 外还报关键实体匹配率。Whisper large-v3 与 Parakeet 0.6B 的 WER 都在 10% 左右，实体准确率却是 87.31% 对 78.81%。",
+          "quote": "WER 一模一样，干活可靠性差 8.5 个点",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/voice-code-bench",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "b342ec734ff53058316a7924f160bbd6",
+          "title": "OpenUI：模型别吐 Markdown，直接吐可交互界面",
+          "content": "thesysdev 的 OpenUI 要做「生成式 UI 开放标准」：核心是 OpenUI Lang，一种面向流式输出的紧凑 UI 语言，模型边生成边渲染成 React、Vue、Svelte、Angular 组件。内置图表、表单、表格、布局组件库，还能从允许的组件集自动生成提示词。一条 npx 命令起示例应用，MIT 协议，今天约 1.7 万星。",
+          "quote": "模型不吐 Markdown，直接吐能点的界面",
+          "source": "GitHub Trending",
+          "url": "https://github.com/thesysdev/openui",
+          "published": "2026-12-05",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "e3eddd3bdee92217d2304715e8d2cc65",
+          "title": "Cursor 官方插件库：160 个插件，清单式收口",
+          "content": "Cursor 官方插件仓库，把热门开发工具、框架、SaaS 的插件集中收进来。每个插件是根目录下的独立文件夹，带自己的 .cursor-plugin/plugin.json 清单，目前列了约 160 个，从教学、持续学习记忆更新到团队 CI、代码审查和发布工作流都有。想给 Cursor 扩能力又不想自己造轮子，这是官方维护的目录。",
+          "quote": "160 个插件，官方替你把轮子造好",
+          "source": "GitHub Trending",
+          "url": "https://github.com/cursor/plugins",
+          "published": "2026-12-05",
+          "direction": "工具/平台"
+        }
+      ]
+    }
+  }
+}
