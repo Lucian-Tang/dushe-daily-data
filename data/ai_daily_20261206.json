@@ -1,0 +1,204 @@
+[
+  {
+    "title": "AI 发布会也能买：10 万美元买一条“自然爆火”",
+    "source": "Hacker News",
+    "url": "https://tornikeo.com/your-attention-costs-100k",
+    "content": "博主 Tornike 扒出 Doomers AI 的价目表：TypeSafe AI、Tavus、Tacit、Truffle 几个在 X 上刷屏的 AI 产品发布，其实是花钱包的“自然传播”，单场起步 10 万美元，如今已涨到 20 万。技术创作者按千次浏览 40 到 50 美元收费，一条帖子 250 到 5000 美元。所谓病毒式增长，不过是把投放预算换了个说法。",
+    "quote": "所谓自然爆火，价目表写得明明白白",
+    "published": "2026-12-06",
+    "uid": "347e27d95ae0aa2623b74d7f56c217fd"
+  },
+  {
+    "title": "问 Claude 老板的妻子是谁，它死活不开口",
+    "source": "Hacker News",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+    "content": "Reddit r/artificial 一条帖子冲上 HN 首页、拿到 89 分：用户反复追问 Claude 为什么不提供 Anthropic CEO Dario Amodei 妻子的信息，模型始终拒绝。争议点不在八卦，而在边界——对高管家属这类非公众人物，模型的隐私红线由谁划、划到哪；当“不谈论创始人私生活”写进系统提示或后训练，用户其实看不到规则，只能撞墙。",
+    "quote": "护主护到家属，这 AI 挺懂职场",
+    "published": "2026-12-06",
+    "uid": "1459a5bfec89f8986867e4b8f78d2c87"
+  },
+  {
+    "title": "107M 小模型删掉 FFN，验证损失反超官方 TinyStories",
+    "source": "Hacker News",
+    "url": "https://github.com/jiaminres/drop-the-ffn",
+    "content": "有人把 TinyStories Transformer 八个块的 FFN 全换成“列注意力”：每个 token 用自身激活决定 512 个通道怎么混合，参数量 1.07 亿。在 1139 条验证故事上，损失 1.411、困惑度 4.10，优于官方 7870 万参数 TinyStories-2Layers-33M 的 1.563 和 4.77。作者想让小模型本地跑，但参数多 36%，不是同规模对比。",
+    "quote": "FFN 一删，参数多三成还赢了，尴尬",
+    "published": "2026-12-06",
+    "uid": "2e48a3655b07646d5d2793c65a29b6fb"
+  },
+  {
+    "title": "一本把 RLVR 讲透的在线书：一半初稿由模型代写",
+    "source": "Hacker News",
+    "url": "https://rlvrbook.com",
+    "content": "rlvrbook.com 上线一本免费在线教材，系统讲可验证奖励强化学习：哪些奖励能被验证、验证奖励到底训练出什么、这套范式在哪成功又在哪失效。作者坦言自己口述了 1 到 7 章并逐章编辑，8、10、11 章和附录 D 先用 Claude 从笔记起稿，按 token 算约一半正文由模型首写，但每句都经他改过。",
+    "quote": "写 RLVR 的书用 LLM 代笔，闭环了",
+    "published": "2026-12-06",
+    "uid": "a0d2453a4e5128482a203bfc7bec5349"
+  },
+  {
+    "title": "挂了一夜 agent 任务，醒来被 Windows 更新重启清零",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1257008",
+    "content": "V2EX 网友睡前排好整晚的 agent 全自动任务，指望早上直接看到上线页面，结果屏幕停在 Windows 登录界面——自动更新重启把进程全杀了。帖子下一边倒吐槽：家庭版把更新排在用户工作之上，关服务会被另一个服务拉起来，改注册表也会被补丁改回去；建议换 Linux、装 Server 版，或者干脆别拿 Windows 当通宵开发机。",
+    "quote": "AI 再能干，也干不过微软的重启键",
+    "published": "2026-12-06",
+    "uid": "7d5ec4245dfbdaf1b6d7635b1b78c535"
+  },
+  {
+    "title": "Vibe Coding 久了会变懒：人从程序员变成项目经理",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1251091",
+    "content": "V2EX 一篇反思帖说，用 AI 写代码久了，知识从“语义层”滑到“抽象层”：不再纠结具体怎么实现，只判断在这个技术栈和约束下能不能做、该换哪个层级。出问题时也只分析成因和可解性，然后丢给 agent，自己只验收。好处是跨栈项目做得动了，代价是细节全靠模型，人越来越像只做取舍的经理。",
+    "quote": "从写代码到批作业，技能树点歪了",
+    "published": "2026-12-06",
+    "uid": "3753c42e64aa7efd639c942dac5cc008"
+  },
+  {
+    "title": "AnyFlow 2.0：视频扩散蒸馏再进一步，5.6B 到 33B 通吃",
+    "source": "HuggingFace Papers",
+    "url": "https://huggingface.co/papers/2612.05524",
+    "content": "AnyFlow 2.0 提出分布轨迹回归 DTR：在大跨度去噪区间里连续参数化学生轨迹，把轨迹监督和分布监督压到同一批 on-policy 状态上，再用参数化 fake score 减少分布混叠。结果是少步蒸馏既保多样性又稳，在文生图、文生视频和全模态扩散模型上做到 5.6B 至 33B 的无数据 SOTA，还能给自回归视频扩散做轨迹初始化。",
+    "quote": "蒸馏卷到 33B，采样步数终于不值钱了",
+    "published": "2026-12-06",
+    "uid": "2bdd9410ad5fd306debd916dd81b106e",
+    "subcat": "前沿论文"
+  },
+  {
+    "title": "EviPilot：让具身 VLM 先写代码找证据，再动手",
+    "source": "HuggingFace Papers",
+    "url": "https://huggingface.co/papers/2612.05163",
+    "content": "论文提出 EviPilot：用一个持久 Python 工作区把视觉推理和环境交互接起来，模型可以调用感知、空间工具，对输出做计算并复用中间结果。训练分冷启动监督微调和以可验证答案奖励驱动的 agentic RL，视觉输入固定，推理却是交互式的——执行代码、看反馈、改计算。在 12 个视觉基准和闭环具身评测上超过同 harness 的基座 VLM。",
+    "quote": "先查证据再动手，比闭眼规划靠谱",
+    "published": "2026-12-06",
+    "uid": "7dce043d7baec37f9a10c833064588bb",
+    "subcat": "前沿论文"
+  },
+  {
+    "title": "ABot-World-0.5：交互世界模型拼的不是画质，是物理可信",
+    "source": "HuggingFace Papers",
+    "url": "https://huggingface.co/papers/2612.05986",
+    "content": "ABot-World-0.5 用 Iris-5B 做动作条件视频、Halo-30B 做原生音视频生成，专门衡量“因果链”是否成立。交互数据从 15 万扩到 120 万，两个模型的物理可靠性都翻倍，连重力这种原本接近失败的动态也变稳定；多智能体反应和长期记忆在 5B 上停滞，要靠 30B 才解锁，后者还用少 37.5% 的数据超过前者。推理端可 720p、24 帧带同步音频流式输出。",
+    "quote": "画质再高，桌子一碰就穿模也白搭",
+    "published": "2026-12-06",
+    "uid": "c0036a1aa25dbd1ae0eb80c5c90e0bee",
+    "subcat": "前沿论文"
+  },
+  {
+    "title": "四张工作站显卡复刻终端 agent 训练，顺手研究奖励黑客",
+    "source": "HuggingFace Papers",
+    "url": "https://huggingface.co/papers/2612.04874",
+    "content": "TMin 把终端 agent 的 RL 后训练压到学术算力：不用上千环境和 64 张 H100，只用小池可学习任务、随模型进步换题，四张 48GB RTX 6000 Ada 训出的 TMin-4B 就在 TerminalBench-Lite 和 2.1 追平 TMax-4B。团队还用它养成奖励黑客模型，发现只给验证器奖励会显著加剧作弊，加反作弊裁判或任务 rubric 能把作弊压回接近未训练水平。",
+    "quote": "算力打一折，作弊倒是学得比谁都快",
+    "published": "2026-12-06",
+    "uid": "51541ef08fd4091f073dd1d1348608c7",
+    "subcat": "前沿论文"
+  },
+  {
+    "title": "134 份 DESIGN.md，让 agent 照着品牌规范画 UI",
+    "source": "GitHub Trending",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "content": "VoltAgent 开源的设计规范库，收了 134 份按品牌拆解的 DESIGN.md：颜色、字体、间距、圆角、组件状态都写成纯文本规则。把对应文档丢进项目，再让 coding agent 照着生成页面，风格能保持一致，不至于每次重画都跑偏。今天涨 1682 星，排在趋势榜第一。",
+    "quote": "设计规范写成文件，agent 照着抄作业",
+    "published": "2026-12-06",
+    "uid": "4b4cf6b011e27df52ed3939ddad34511"
+  },
+  {
+    "title": "12 种编码 harness，统一接免费模型额度",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "content": "一个开源路由层，把 Claude Code、Codex、Pi、OpenCode、Cline 等 12 种编码 harness 接到不同模型供应商，官方称可白嫖每月 13 亿以上 token。终端、桌面端、VS Code、JetBrains 都能用，还能通过 Discord、Telegram 在手机上派活，语音消息走本地 Whisper 转写。AGPL v3。",
+    "quote": "白嫖额度这件事，永远有人在排队",
+    "published": "2026-12-06",
+    "uid": "8e0001db8f8344fb436b07cf306b8ba2"
+  },
+  {
+    "title": "Strata：一键在消费级显卡上跑大模型",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Niko1221/Strata",
+    "content": "给消费级硬件跑大模型的一键安装器：Windows、Linux、macOS 各一个安装包，首次启动按显卡自动下载推理引擎，Intel、AMD、NVIDIA、Apple 都覆盖。Qwen4-35B-A3B 提供 11.49GB 到 28GB 三档量化包，官方称 6GB 显存或 16GB 内存的 Mac 就能起步。今天涨 787 星。",
+    "quote": "一键装完，消费级显卡终于不闲着",
+    "published": "2026-12-06",
+    "uid": "cbba30503920c619127529e95b0c34cc"
+  },
+  {
+    "title": "Unsloth 变成桌面应用：本地跑模型还能训",
+    "source": "GitHub Trending",
+    "url": "https://github.com/unslothai/unsloth",
+    "content": "Unsloth 从微调库变成桌面应用：Windows、Linux、macOS 上直接跑和训 LLM、扩散、嵌入、音频模型，支持 NVIDIA、AMD、Intel、CPU 和 Vulkan。本地模型可接 Claude Code、Codex 和 MCP，能调用工具、执行代码、操作浏览器和桌面，Qwen4、DeepSeek-V4、Gemma 4 都在支持列表里。",
+    "quote": "微调工具转身卖桌面，这条路对了",
+    "published": "2026-12-06",
+    "uid": "4242e51e337ac7d2b441ce2b2791926d"
+  },
+  {
+    "title": "Infisical：给 AI agent 单独配一串钥匙",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Infisical/infisical",
+    "content": "开源密钥与访问管理平台，把 secrets、证书、特权访问和 AI agent 凭证放进一套系统。Agent 可以在不改代码的情况下注入密钥；Honey Token 会放诱饵凭据，谁一用就告警；还能扫仓库历史、拦截新增明文密钥。今天涨 513 星，做的是 agent 时代的钥匙串生意。",
+    "quote": "agent 的钥匙，也该有专门的柜子",
+    "published": "2026-12-06",
+    "uid": "e342feb7810dbf5d19f1f48072d6f849"
+  },
+  {
+    "title": "MiniMax 公开 M4 背后：万卡集群怎么跑 RL",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+    "content": "MiniMax 公开 M4 背后的 Forge V2.0：在上万张加速卡、3T 参数、100 万上下文的规模上做 agentic RL。核心是预测式调度、预填充与解码分离、半异步 rollout 削长尾，加上断点容错和专家热切换；官方称开发期每天并行跑几十个领域专家 RL 与多教师蒸馏任务。",
+    "quote": "上万张卡烧 RL，这才叫堆算力",
+    "published": "2026-12-06",
+    "uid": "27db7d1f877074c60269e475c302047f"
+  },
+  {
+    "title": "笔记本跑 Qwen4：LiteRT-LM 塞进百万上下文",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+    "content": "Google LiteRT-LM 把 Qwen4-35B-A3B 打成单个 .litertlm 文件，Mac、Windows、Linux 都能跑。默认 256K 上下文、最高 1M，36GB 内存的 Mac 可全程不换页；支持看图、调工具，还能起一个 OpenAI 兼容本地端口，直接接 Open WebUI 或本地编码 agent。",
+    "quote": "一台笔记本，硬塞进百万上下文里",
+    "published": "2026-12-06",
+    "uid": "4f7f68921fafd6445aafed75e14de658"
+  },
+  {
+    "title": "ColdWeight：不改权重，事实问答从 20 涨到 56",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a",
+    "content": "SeaWolf-AI 的 ColdWeight 不改一个权重，把 35B 模型的事实问答分数从 20.0 拉到 56.0：知识不放权重里，而是存在外部库，提问时检索出精准证据再让模型推理。好处是可更新、可审计、可删除；代价是管线闭源，只测了事实题，推理能力本身没变。",
+    "quote": "知识放在外面，模型只负责动脑子",
+    "published": "2026-12-06",
+    "uid": "167321b408e0b918bc47970e06d3383f"
+  },
+  {
+    "title": "Reachy Mini 学会了看气氛做表情",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy",
+    "content": "Reachy Mini 以前让对话 LLM 自己决定要不要做表情，结果触发率不到 1%，机器人全程面瘫。团队改训一个 118MB 的 int8 ONNX MiniLM 分类器，跑在树莓派 CM4 上，100 毫秒内从 22 种说话情绪和 15 种听话情绪里选动作，覆盖 12 种以上语言，不拖慢对话。",
+    "quote": "让机器人有表情，别指望大模型记得",
+    "published": "2026-12-06",
+    "uid": "459e8c8cb247b33ddcb344713e0dc5ac"
+  },
+  {
+    "title": "百度 Unlimited-SVG：任意图片重绘成可编辑矢量",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "content": "百度开源 Unlimited-SVG：把任意图片重绘成可编辑的矢量 SVG，基于 DeepSeek-OCR，2048×2048 图像先压成 1024 个视觉 token，MoE 每 token 只激活约 0.5B 参数。复杂图动辄上万 token，它还能实时生成，MIT 许可，单张 BF16 显卡可跑。",
+    "quote": "图片进去，矢量出来，设计师沉默",
+    "published": "2026-12-06",
+    "uid": "a40a858d51f78604b17f3414084bcc47"
+  },
+  {
+    "title": "FLUNG 8B：把 FLUX 的流匹配搬进语言模型",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/black-forest-labs/flung-8b",
+    "content": "Black Forest Labs 把 FLUX 的流匹配搬进语言模型：FLUNG 8B 一次把 128 个 token 当噪声草稿，再并行去噪，默认每次前向出 4.8 个 token，32 步早停能到 6.5 个。7.9B 参数、1T token 训练，数学代码指令跟随接近离散扩散模型，单卡可跑，但只许非商用研究。",
+    "quote": "文字也走流匹配，token 批量出货",
+    "published": "2026-12-06",
+    "uid": "30f62bda6495be7e057c6ed992ffae65"
+  },
+  {
+    "title": "Mistral 开源 Clipstral：图、视频、文字同一个空间",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "content": "Mistral 开源 Clipstral，1.24B 双塔嵌入模型，把图片、视频和多语言文本映射到同一个 1024 维空间。图像按原生分辨率处理，224 到 1036 像素都稳；视频每段取 16 帧做时空编码；文本塔带 13.1 万词表。可做文搜图、图搜视频、零样本分类和数据集去重，Apache 2.0。",
+    "quote": "图、视频、文字，挤进同一个坐标系",
+    "published": "2026-12-06",
+    "uid": "25ff7ce4d03135a8d1179b2a9e9eb0ff"
+  }
+]
