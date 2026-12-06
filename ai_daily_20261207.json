@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Mistral 把 Le Chat 改名 Vibe，转身做长任务 coding agent",
+    "source": "Hacker News",
+    "url": "https://mistral.ai/products/vibe/",
+    "content": "Mistral 把 Le Chat 改造成 Vibe，定位从聊天助手变成能跑长任务的 coding agent，官网主打“全天写代码和长时间运行任务”。个人版 14.99 美元/月，团队版 24.99 美元/人/月，另有私有化部署。功能覆盖跨邮件、日历、内部知识做简报，处理表格与数据库，跑深度调研，生成文档与 PDF，还能编排多步流程。",
+    "quote": "聊天框一关，全行业都改行做 agent 了",
+    "published": "2026-12-07",
+    "uid": "21dd60ee0cc3239b34e03fa0e8c87c52"
+  },
+  {
+    "title": "微软 MAI Transcribe 2.5：一小时音频 6 秒转完",
+    "source": "Hacker News",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "content": "微软 12 月 3 日发布 MAI Transcribe 2.5：支持 65 种语言、1 万个关键词偏置，词错率比上代降 23%，说话人分离错误率降 66%，一小时音频 6 秒内转完，价格 0.1 美元/小时。在 FLEURS 64 个语种上平均词错率 4.5% 排名第一，超过 Scribe v3、Gemini 3.5 Transcribe 和 GPT-Transcribe。",
+    "quote": "转录卷到 6 秒，会议纪要更难赖账了",
+    "published": "2026-12-07",
+    "uid": "d8a9ab7558d34b59a05c5bcfb5e6a733"
+  },
+  {
+    "title": "给 Claude 一台 100 美元的无人机，让它自己找一幅画",
+    "source": "Hacker News",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "content": "博主给一台 100 美元的 Ryze Tello 写了套 harness，让 Claude 自己起飞找墙上那幅画：相机帧经 Depth Anything V2 估距，碰撞保护拒绝小于 0.35 米的移动，评分器防止模型谎报完成。一轮从看图到决策约 6 秒，其中 Claude 思考占 5.6 秒，整步耗时约 9 秒——瓶颈不在飞控，在模型的思考速度。",
+    "quote": "飞得挺稳，就是每步都要想 6 秒",
+    "published": "2026-12-07",
+    "uid": "3806cfff2d501128d322145979cb0429"
+  },
+  {
+    "title": "LLM 生成的界面有种通病：没有动机的运镜",
+    "source": "Hacker News",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "content": "一份被顶上 HN 的 gist 把 AI 生成的界面毛病类比成电影里“没有动机的运镜”：为视差而视差、发光紫色光球、玻璃拟态模糊、没来由的等宽小标签，本质是模型在补全“现代软件”的统计均值。作者给的判据很干脆：这个装饰有没有传达状态变化或引导注意力？没有就是噪音，删掉。",
+    "quote": "紫色光球一亮，就知道是 AI 写的",
+    "published": "2026-12-07",
+    "uid": "815858912d8e01d200f6dfd69969d2fd"
+  },
+  {
+    "title": "绕开 ADB，把小米 AI 眼镜接上任意大模型",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1262469",
+    "content": "有人放弃硬开 ADB，改用 SDK 接管小米 AI 眼镜的音频与拍照链路，把语音和画面路由给自己选的云端 Agent，回复语音再推回眼镜。重点在语音栈：全双工随时插话、按实际播放时长算断点、话筒仲裁避免多路抢话；聊天走前台，查资料这类慢活丢给后台 dsh 子代理，说一句“别查了”就能叫停。",
+    "quote": "眼镜还是那副眼镜，脑子换成租的了",
+    "published": "2026-12-07",
+    "uid": "67b5fe9afe365dd8756845fa47526349"
+  },
+  {
+    "title": "把文件夹当架构：icm-architect 冲上 GitHub 趋势第一",
+    "source": "GitHub Trending",
+    "url": "https://github.com/RinDig/icm-architect",
+    "content": "RinDig 开源 icm-architect：一个按 Agent Skills 格式写的技能，把流程、想法或问题设计成 ICM 工作区——用编号文件夹表示步骤顺序、层级表示上下文范围、纯 markdown 存状态，不需要编排代码。支持从零搭建，或审计现有目录并迁移。今天涨 2810 星，冲到趋势榜第一。",
+    "quote": "文件夹当架构，编排框架要失业了",
+    "published": "2026-12-07",
+    "uid": "bb8d66ca1238326eddd86440d245f4b0"
+  },
+  {
+    "title": "oMLX：给 Apple Silicon 的推理服务器，缓存分冷热两层",
+    "source": "GitHub Trending",
+    "url": "https://github.com/jundot/omlx",
+    "content": "oMLX 是给 Apple Silicon 做的 LLM 推理服务器：连续批处理加分层 KV 缓存，热数据放内存、冷数据落 SSD，对话中途改上下文也能复用历史缓存。菜单栏直接管理，可常驻常用模型、按需换大模型，并支持 MCP，方便接 Claude Code 这类本地编码工具。今天涨 307 星。",
+    "quote": "Mac 的缓存，终于不只用来吃灰",
+    "published": "2026-12-07",
+    "uid": "f4f993b4bf74f441b6e947b8383a5f15"
+  },
+  {
+    "title": "Chrome 团队开源 DevTools MCP：让编码 agent 自己开浏览器查 bug",
+    "source": "GitHub Trending",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "content": "Chrome 团队开源 chrome-devtools-mcp：把 Chrome DevTools 包成 MCP 服务器和 CLI，让 Claude、Cursor、Copilot 等编码 agent 直接控制并检查真实浏览器。能录制性能 trace、分析网络请求、抓控制台报错（带 source map 栈），底层用 Puppeteer 执行动作并自动等待结果。今天涨 405 星。",
+    "quote": "让 AI 自己开浏览器查 bug，省得扯皮",
+    "published": "2026-12-07",
+    "uid": "b4212d4b4d442e7efacb45d4bce01466"
+  },
+  {
+    "title": "Decepticon：自己跑完整流程的自主红队 agent",
+    "source": "GitHub Trending",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "content": "BitterSecurity 开源 Decepticon：一个自主红队 agent，从侦察、漏洞分析到利用全流程自己跑。用 Docker Compose 拉起 LiteLLM、PostgreSQL、Neo4j、LangGraph 和沙箱，BloodHound、Sliver C2、Ghidra 等专用工具按需启动；项目正用 Rust 重写并准备桌面端。今天涨 73 星。",
+    "quote": "红队也交给 AI，安全工程师先别慌",
+    "published": "2026-12-07",
+    "uid": "c1274a37282698c1746c6caba41a5a6b"
+  },
+  {
+    "title": "T-Decision-1：五个专做选择题的开放模型",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "content": "T-Tech 开源 T-Decision-1：五个专做“从给定选项里选一个”的决策模型，覆盖 0.8B 到 27B，Apache 2.0。做法是给每个候选标签打分再转概率，标签和标准都写在请求里，换业务不用重训。俄语决策榜上 27B 得 74.30，比 Qwen3.8 基座高 10 分；9B 还略胜 57B 的 Copernicus。",
+    "quote": "把决策做成选择题，模型只负责打勾",
+    "published": "2026-12-07",
+    "uid": "0de56f441a700ca5528f81fa59270e21"
+  },
+  {
+    "title": "SOV-Omni-1-Mini：把语音识别和推理塞进一个模型",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+    "content": "Salesforce 开源 SOV-Omni-1-Mini：把语音识别和推理塞进一个模型，用语音编码器接 Gemma 4 31B 主干，避免级联管线在交接时丢信息。支持“说一句话就调工具办事”和双向语音对话，Apache 2.0。官方称在 τ-Voice 2.0、Audio MultiChallenge、VoiceBench 上都是开源第一。",
+    "quote": "语音模型卷到能一边听一边推理做事",
+    "published": "2026-12-07",
+    "uid": "91b9216464031f0fc8f0a031ace783c5"
+  },
+  {
+    "title": "Olmicro：五个 275M 到 2.7B 的开放小模型",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "content": "Ai2 开源 Olmicro：五个完全开放的基础模型，参数从 2.75 亿到 27 亿，共用一套训练配方和中间检查点，专供小算力研究。采用混合架构降低内存占用，能当后训练研究的起点。团队把它定位成 Pythia 的继任者——后者最大模型在 MMLU 上接近瞎猜，上下文只有 2048。",
+    "quote": "小模型开源，研究员的显卡松了口气",
+    "published": "2026-12-07",
+    "uid": "7365b8926bbbe4080e8fcdce65c54fb1"
+  },
+  {
+    "title": "DR Tulu 2：自己造搜索环境训练的深度研究 agent",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "content": "Ai2 发布 DR Tulu 2 深度研究 agent：配套 DR-Anything 能把文档集自动变成可离线训练的搜索环境和带评分标准的题目，摆脱商业搜索 API 的成本与限流。仅 100 道题就能提升新任务表现，模拟训练迁移到真实网页无明显差距。4B 版在十个基准上平均领先最强开源基线 9.7 分。",
+    "quote": "搜索环境自己造，别再给 API 交税",
+    "published": "2026-12-07",
+    "uid": "b7ddbf9e86955101f0d790cebf60a8cc"
+  },
+  {
+    "title": "Granite Embedding Vision R2：跳过 OCR 直接搜页面图像",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+    "content": "IBM 开源 Granite Embedding Vision R2：748M 参数，跳过 OCR 和版面解析，直接对页面图像做检索。单张 H200 每秒编码 35.3 页，比测试的 20 个视觉文档检索器都快；八个基准平均 nDCG 0.721。每次前向同时产出一个页面向量和约 600 个区域向量，支持单向量、多向量和混合检索，Apache 2.0。",
+    "quote": "跳过 OCR，直接拿眼睛搜文档",
+    "published": "2026-12-07",
+    "uid": "2b940d1d5a7bbd9b4f8ae6d2c44af73b"
+  },
+  {
+    "title": "CellGemma：Google 开源预测细胞扰动反应的模型",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "content": "Google DeepMind 开源 CellGemma：基于 Gemma 4 E4B，专测细胞对扰动的反应。词表加入人类蛋白编码基因符号，先在海量单细胞 RNA 数据上预训练，再用 10 个扰动数据集微调，覆盖小分子、CRISPR、细胞因子和临床研究。它只预测相对均值偏移的残差，一个 checkpoint 通吃所有数据集。",
+    "quote": "AI 开始替生物学家做细胞实验",
+    "published": "2026-12-07",
+    "uid": "937a3afe46c0eac77e8330a3447c1d7a"
+  },
+  {
+    "title": "Lumine 2：首个打通 3A 主线的通用游戏 agent",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/LumineResearch/Lumine2",
+    "content": "Lumine 2 是开源通用游戏 agent：看屏幕、用键鼠操作，该思考时才思考。基于 Qwen3.5-9B，单张 RTX 5090 就能和游戏一起实时跑。官方称它是首个打通现代 3A 主线剧情的 agent——《赛博朋克 2077》23.7 小时通关，比普通玩家还快，还能玩训练时没见过的游戏。",
+    "quote": "打游戏通关比人快，这 agent 有点东西",
+    "published": "2026-12-07",
+    "uid": "08fd0b11c8f763334c7d08505bf71a69"
+  }
+]
