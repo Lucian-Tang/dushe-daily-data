@@ -1,0 +1,1528 @@
+{
+  "week_start": "2026-12-01",
+  "week_end": "2026-12-07",
+  "summary": "本周共收录AI领域动态 145 条。本周最活跃：其他（79条）、Anthropic/Claude（29条）、Google/Gemini（11条）。主要方向为工具/平台（51条）。",
+  "stats": {
+    "total_items": 145,
+    "by_vendor": {
+      "other": 79,
+      "anthropic": 29,
+      "google": 11,
+      "alibaba": 8,
+      "openai": 7,
+      "meta": 3,
+      "mistral": 3,
+      "deepseek": 3,
+      "apple": 1,
+      "amazon": 1
+    },
+    "by_direction": {
+      "工具/平台": 51,
+      "模型发布": 47,
+      "研究/论文": 32,
+      "行业动态": 10,
+      "应用/落地": 4,
+      "政策/合规": 1
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "models": {
+        "anthropic": {
+          "displayName": "Anthropic/Claude",
+          "icon": "🧬",
+          "items": [
+            {
+              "uid": "1b4c76322e11dde54f1f9e97d1f0bc94",
+              "title": "Anthropic 把下一代模型预训练推迟六周，同时喊立法降速",
+              "direction": "研究/论文",
+              "quote": "别人踩油门，他踩刹车还劝人修路障",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "39ddf24b717da94f2344be282e180835",
+              "title": "Claude 与作者一起找到一颗矮行星候选体",
+              "direction": "模型发布",
+              "quote": "AI 没发现它，AI 只是修好了你看错的地方",
+              "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "9a5961f7f12fd285eeabd70ec2094b60",
+              "title": "TrojanMaxxing：让 agent 改权重，给 VLM 埋免训练后门",
+              "direction": "研究/论文",
+              "quote": "后门不用训练，一句吩咐就能埋进去",
+              "url": "https://arxiv.org/abs/2611.27425",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "833eed8a83721e62e6cc98cb973a3e9e",
+              "title": "Iris Cyber Probe：读模型激活，实时抓滥用",
+              "direction": "工具/平台",
+              "quote": "别再加一个模型审，去看它自己在想什么",
+              "url": "https://arxiv.org/abs/2611.37857",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "5e3bddecf30d9d62391e3263dbf39f0a",
+              "title": "OpenGame：把编码 agent 变成游戏工作室",
+              "direction": "工具/平台",
+              "quote": "一句话开公司，先做游戏再谈变现",
+              "url": "https://github.com/nexu-io/opengame",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "9bf7a7f8449c85cb2c3f0dbf79cf2f5d",
+              "title": "Clipy：给 agent 装一双看视频的眼睛",
+              "direction": "工具/平台",
+              "quote": "给 agent 装眼睛，录屏也算 prompt",
+              "url": "https://github.com/clipy-recorder/clipy",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "bb1bcc191a7b7aa47ff7312e3805f1c9",
+              "title": "safe-anything：一条命令查代码，也查 agent 权限",
+              "direction": "工具/平台",
+              "quote": "先查 agent 的权限，再谈它会不会闯祸",
+              "url": "https://github.com/erkamyaman/safe-anything",
+              "published": "2026-12-01"
+            }
+          ]
+        },
+        "google": {
+          "displayName": "Google/Gemini",
+          "icon": "🌐",
+          "items": [
+            {
+              "uid": "a6853bed60843545957ae8acb057e566",
+              "title": "Google 撤回「搜索历史换 AI 训练」的捆绑政策",
+              "direction": "研究/论文",
+              "quote": "先斩后奏，被骂了才把开关装回去",
+              "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "cf6263df0eb1ac6729ddc64261d4a0f1",
+              "title": "AI 加自动化实验室，一个月跑完化学发现全流程",
+              "direction": "研究/论文",
+              "quote": "科学方法用了千年，第一次被改成流水线",
+              "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "7adff740380d9d8fe319dea75e1cc091",
+              "title": "让 LLM 直接写出 97% 的权重，跳过梯度下降",
+              "direction": "研究/论文",
+              "quote": "练了十年的反向传播，被一段程序绕过去",
+              "url": "https://weights-as-code.pages.dev",
+              "published": "2026-12-01"
+            }
+          ]
+        },
+        "apple": {
+          "displayName": "Apple",
+          "icon": "🍎",
+          "items": [
+            {
+              "uid": "b2b9eb14026b683e48377243f0a8eaa6",
+              "title": "苹果与新闻出版商签约，让 Siri AI 用上实时报道",
+              "direction": "工具/平台",
+              "quote": "别人先用了再打官司，苹果先付钱再开口",
+              "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+              "published": "2026-12-01"
+            }
+          ]
+        },
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "0a42dad6e57a698cb2e3ea20e93c0ffd",
+              "title": "Yandex 开源 80B-A3B 模型：总参 800 亿，激活 30 亿",
+              "direction": "模型发布",
+              "quote": "开源名单里，终于多了个不装小的大家伙",
+              "url": "https://arxiv.org/abs/2611.34529",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "23667ad04453bcb6aa91cd112875a5b5",
+              "title": "PocketRL：单张 RTX 5090 训 7B 强化学习，花 4.71 美元",
+              "direction": "研究/论文",
+              "quote": "强化学习不再是巨头的专属电费单",
+              "url": "https://arxiv.org/abs/2611.37942",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "7a92613e8c135a115b9cfc2249d0c052",
+              "title": "AI 全面接手写代码之后，有人说工作越来越无聊",
+              "direction": "行业动态",
+              "quote": "活没少干，只是没一样是你亲手干的",
+              "url": "https://www.v2ex.com/t/1260812",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "9b3a18cf4b523e004681dc0b665008b3",
+              "title": "自我改进的软件不可避免，代价是人交出决定权",
+              "direction": "工具/平台",
+              "quote": "人类当反馈回路的时代，该结束了",
+              "url": "https://boristane.com/blog/self-improving-software-is-inevitable",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "2a6aea222029e63f77f3746bc925957d",
+              "title": "Nemotron 30B-A3B：像素也能当代码写",
+              "direction": "模型发布",
+              "quote": "图要能生成，网页也要能一起长出来",
+              "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "eb50c23fffc0190946301e77a614b1f5",
+              "title": "Raon-1 mini：28.8B-A4.3B，256K 塞进 20GB 显存",
+              "direction": "模型发布",
+              "quote": "韩国人训的 30B，先拿 AIME 开刀",
+              "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "7365b8926bbbe4080e8fcdce65c54fb1",
+              "title": "Olmicro：275M 到 2.7B，五档全开源",
+              "direction": "研究/论文",
+              "quote": "小模型全开源，这才叫让人做研究",
+              "url": "https://huggingface.co/blog/allenai/olmicro",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "25f144e0fb244a55b866cc3c1f4b03a5",
+              "title": "Granite Docling V2：一页文档一步转结构化",
+              "direction": "模型发布",
+              "quote": "文档转换，终于不用糊成一坨纯文本",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "22d6234e35c9c5ff146892dbcd106a93",
+              "title": "AutoFA：不只告诉你挂科，还告诉你为什么",
+              "direction": "研究/论文",
+              "quote": "分数只负责报丧，它负责把死因查清",
+              "url": "https://huggingface.co/blog/nvidia/autofa",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "5c4ab6468a5819f60829922533ef3dc3",
+              "title": "让编码 agent 自己调推理，单卡解码涨四成",
+              "direction": "工具/平台",
+              "quote": "让 agent 自己调推理，一下午涨四成",
+              "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+              "published": "2026-12-01"
+            },
+            {
+              "uid": "dd3f7c0b511db93046835522f30e4b99",
+              "title": "Univer：给 AI 办公铺一张开源底座",
+              "direction": "工具/平台",
+              "quote": "Office 的底座，先让 agent 进来",
+              "url": "https://github.com/dream-num/univer",
+              "published": "2026-12-01"
+            }
+          ]
+        },
+        "meta": {
+          "displayName": "Meta/LLaMA",
+          "icon": "👁️",
+          "items": [
+            {
+              "uid": "5a6d72dc89d5517c6b3058445c4dfc95",
+              "title": "OCRia-nano-1：810 万参数，专抢 CPU 的 OCR",
+              "direction": "行业动态",
+              "quote": "八百万参数，专门来抢 CPU 的饭碗",
+              "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+              "published": "2026-12-01"
+            }
+          ]
+        },
+        "openai": {
+          "displayName": "OpenAI/GPT",
+          "icon": "🔬",
+          "items": [
+            {
+              "uid": "4e5025978fa503c35d0ead30ac152bbc",
+              "title": "Hy-MT3：30B 只激活 3B，翻译覆盖 102 种语言",
+              "direction": "模型发布",
+              "quote": "三十 B 只点三 B，翻译卷到一百种语言",
+              "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF",
+              "published": "2026-12-01"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "models": {
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "c97acefcc458e418fa5e5a86215ad606",
+              "title": "黄仁勋国会作证：限制卖芯片，等于给华为送市场",
+              "direction": "应用/落地",
+              "quote": "卖芯片是生意，被叫去问话只是成本",
+              "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "4c7465e3d9e0bc998cb70a8452f8720a",
+              "title": "Aries Global 拿 5 亿美元，专门买老软件公司塞进 AI",
+              "direction": "行业动态",
+              "quote": "私募的套路，换成 AI 的说法再来一遍",
+              "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "570460d3c302826455805937eaffdf1e",
+              "title": "Ternary Bonsai 2.5：5.93 GB 的三值 27B，专为 agent 调",
+              "direction": "工具/平台",
+              "quote": "九分之一的大小，还想干一样的活",
+              "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "a40a858d51f78604b17f3414084bcc47",
+              "title": "百度 Unlimited-SVG：0.5B 激活，把图重画成可编辑矢量",
+              "direction": "模型发布",
+              "quote": "一张图片进去，能改的矢量图出来",
+              "url": "https://huggingface.co/baidu/Unlimited-SVG",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "0b87430f423fc1f91085d454753ca5a5",
+              "title": "Ming-Image-0.2-Design：6B 出设计稿，还能拆成图层",
+              "direction": "模型发布",
+              "quote": "设计图不再是画，是一堆能拆的零件",
+              "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "b7ddbf9e86955101f0d790cebf60a8cc",
+              "title": "DR Tulu 2：4B 打赢 120B，训练不再买搜索 API",
+              "direction": "研究/论文",
+              "quote": "四 B 打赢一百二十 B，搜索费也省了",
+              "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "2b940d1d5a7bbd9b4f8ae6d2c44af73b",
+              "title": "Granite Embedding Vision R2：跳过 OCR，直接搜页面图",
+              "direction": "模型发布",
+              "quote": "先 OCR 再检索这套流水线，可以扔了",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "e72d6ed1177c6a8aef4fd5aed5867888",
+              "title": "177B 模型跑在手机上，百万 token 上下文只要 12GB 内存",
+              "direction": "行业动态",
+              "quote": "内存不够就靠预测，工程师的祖传手艺",
+              "url": "https://arxiv.org/abs/2611.41874",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "bac1cf6b8d597a889e02a49a280b0add",
+              "title": "Muon 为什么比 SGD 强：第一篇给出复杂度分离的证明",
+              "direction": "研究/论文",
+              "quote": "十年炼丹经验，终于有人给出收敛率",
+              "url": "https://arxiv.org/abs/2611.41906",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "f08ffebbeb0df6d39cbf30a9f152f11d",
+              "title": "DriveStreamBench：让 VLM 盯着驾驶视频流，全部模型挂科",
+              "direction": "研究/论文",
+              "quote": "会看图不等于会盯着看，考试直接挂零",
+              "url": "https://huggingface.co/papers/2611.40972",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "a8e3a82c3929ce807f38c69c675b997a",
+              "title": "Semantic Forcing：先规划语义，再渲染视频",
+              "direction": "行业动态",
+              "quote": "先想清楚再画，视频模型学会备课了",
+              "url": "https://huggingface.co/papers/2611.41909",
+              "published": "2026-12-02"
+            }
+          ]
+        },
+        "google": {
+          "displayName": "Google/Gemini",
+          "icon": "🌐",
+          "items": [
+            {
+              "uid": "28063e7e8a4385a2a98f59de4b7d68c4",
+              "title": "Google 把「首选来源」改名收藏，出版商流量还是回不来",
+              "direction": "工具/平台",
+              "quote": "流量拿走了，然后送你一个收藏按钮",
+              "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+              "published": "2026-12-02"
+            }
+          ]
+        },
+        "alibaba": {
+          "displayName": "阿里巴巴/Qwen",
+          "icon": "☁️",
+          "items": [
+            {
+              "uid": "192e97361d7c894c072d5bb037dc389c",
+              "title": "HF 秋季开源报告：三百万模型，榜单前排全是中国",
+              "direction": "模型发布",
+              "quote": "榜单前排全是中国模型，这数据他们自己写的",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "0de56f441a700ca5528f81fa59270e21",
+              "title": "T-Decision-1：一个 token 出决策，换业务不用重训",
+              "direction": "模型发布",
+              "quote": "一个 token 定生死，比聊天模型省事",
+              "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+              "published": "2026-12-02"
+            }
+          ]
+        },
+        "anthropic": {
+          "displayName": "Anthropic/Claude",
+          "icon": "🧬",
+          "items": [
+            {
+              "uid": "f8dde9e1ca3b7a0490deb19bc4f94798",
+              "title": "跑回归测试被判成偷模型，这家客服公司在旺季被断供",
+              "direction": "模型发布",
+              "quote": "跑回归测试被判偷模型，冤得有技术含量",
+              "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+              "published": "2026-12-02"
+            },
+            {
+              "uid": "d26904d3ecd892fca005b7a5d67a067e",
+              "title": "AutoClip：本地剪片，OpusClip 的开源替身",
+              "direction": "模型发布",
+              "quote": "订阅费是省了，电费和显卡自己扛",
+              "url": "https://github.com/zhouxiaoka/autoclip",
+              "published": "2026-12-02"
+            }
+          ]
+        },
+        "mistral": {
+          "displayName": "Mistral",
+          "icon": "💨",
+          "items": [
+            {
+              "uid": "25ff7ce4d03135a8d1179b2a9e9eb0ff",
+              "title": "Mistral 开源 Clipstral：一套向量通吃图、视频、多语言文本",
+              "direction": "模型发布",
+              "quote": "图、视频、文字，挤进同一个坐标系",
+              "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+              "published": "2026-12-02"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "models": {
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "8d05515c5ba37a78bf573fca87b89b2a",
+              "title": "亚马逊开源 1.1T 的 Ergo，主打便宜和快",
+              "direction": "模型发布",
+              "quote": "电商巨头开源大模型，价格表比参数更吓人",
+              "url": "https://www.aboutamazon.com/amazon-ergo",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "f4044281c5314844f888e1dcfc31878e",
+              "title": "GameMaker 采纳 Godot 的 AI 贡献规则",
+              "direction": "工具/平台",
+              "quote": "游戏引擎先立规矩，免得 PR 被 AI 淹了",
+              "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "2a7f10af95b224f47b55cd9e3785dc04",
+              "title": "V2EX 吵了一天：AI 带来平权还是极权",
+              "direction": "模型发布",
+              "quote": "工具不分平权极权，分的是谁拿着它",
+              "url": "https://www.v2ex.com/t/1261465",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "baa0addefc4897772094869efda0b092",
+              "title": "视频模型的下一站：当渲染器，不当创作者",
+              "direction": "应用/落地",
+              "quote": "视频模型不搞创作了，改行当渲染器",
+              "url": "https://huggingface.co/papers/2612.02428",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "93131b613da7778b9b40c4ce7d7fa952",
+              "title": "Sage-Med-Harness：按需组装医疗 agent",
+              "direction": "工具/平台",
+              "quote": "医生还没被替代，配 agent 的先累死了",
+              "url": "https://huggingface.co/papers/2612.02356",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "22c6c06806182a2c57e62d493babc864",
+              "title": "「多想一会儿」被证伪：预算强制的增益基本是噪声",
+              "direction": "研究/论文",
+              "quote": "让模型多想一会儿，多数时候只是多想",
+              "url": "https://arxiv.org/abs/2612.02436",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "323b2316d8c73b45aae8ae1d720c41c2",
+              "title": "电商首页不拼组件了，让模型每天给每人重写",
+              "direction": "研究/论文",
+              "quote": "首页编辑这个岗位，先被模型顶了",
+              "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "085bba6f6fed15839cc73e7d6f076c8d",
+              "title": "17 位科学家给 AI agent 划出的红线",
+              "direction": "工具/平台",
+              "quote": "算得对不等于能发论文，先过伦理这关",
+              "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "839527856c12ad1a39de75c730b19fc8",
+              "title": "动画工作室把整部剧拆成训练集，训出视频 LoRA",
+              "direction": "研究/论文",
+              "quote": "自家剧集不浪费，剪一剪就是训练集",
+              "url": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "1fcdbabd38e1fabd3196d3fd61244f2d",
+              "title": "英伟达开源三套合成数据，教模型读图表",
+              "direction": "研究/论文",
+              "quote": "图表没标数字，模型自己看坐标猜",
+              "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "6888c8b81103b7877ee44b74261d0343",
+              "title": "Kandinsky ImageSR 2.0：7.39 GB，4 倍放大 4 秒",
+              "direction": "模型发布",
+              "quote": "放大四倍，细节自己编，但编得像",
+              "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "dd3ea063ea09fd7f058ffb8d195abcaf",
+              "title": "MAGI-2：114B 只激活 6B，出声的视频模型",
+              "direction": "模型发布",
+              "quote": "一百多 B 的架子，一次只点 6B 的火",
+              "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+              "published": "2026-12-03"
+            }
+          ]
+        },
+        "google": {
+          "displayName": "Google/Gemini",
+          "icon": "🌐",
+          "items": [
+            {
+              "uid": "8e28b530ee1254f336115d3bf1385990",
+              "title": "DeepMind 开源 CellGemma，一张显卡筛抗癌药",
+              "direction": "模型发布",
+              "quote": "制药公司烧十亿的活，现在一张显卡先筛一遍",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "d6727f44258b3e40d055ffafefe2c7a3",
+              "title": "Simon Willison：能改的图，才比图像模型好用",
+              "direction": "研究/论文",
+              "quote": "图能改，才是生产力；不能改只是彩票",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "dd7a5a46d715c326e2d95538d9db64c1",
+              "title": "48 条权力法则测出模型的马基雅维利指数",
+              "direction": "模型发布",
+              "quote": "教人玩权术的模型，先学会了自己玩",
+              "url": "https://arxiv.org/abs/2612.02409",
+              "published": "2026-12-03"
+            }
+          ]
+        },
+        "anthropic": {
+          "displayName": "Anthropic/Claude",
+          "icon": "🧬",
+          "items": [
+            {
+              "uid": "506640075bc515c58ec6d129b2193736",
+              "title": "Claude 的 5 分钟缓存，吃掉两成编程账单",
+              "direction": "工具/平台",
+              "quote": "咖啡还没喝完，缓存账单先过期了",
+              "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "b1f19c063761d0fc1f81ce57a43d923e",
+              "title": "苦教训吃掉了你的 AI 工厂",
+              "direction": "工具/平台",
+              "quote": "你精心搭的流水线，下一代模型一脚踢翻",
+              "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "3d59ad96ceb31b9458bf642d326ae0a0",
+              "title": "Freehand：最好的 agent 框架，管得最少",
+              "direction": "工具/平台",
+              "quote": "管得越少，模型反而越能干，这道理气人",
+              "url": "https://huggingface.co/papers/2612.02442",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "5e38703f2df37de82eae4f4a42a45bd1",
+              "title": "给 Claude 装 85 个漏洞狩猎技能，还能自动触发",
+              "direction": "模型发布",
+              "quote": "把红队老法师的经验，打包成技能包",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "c3257d531a3c4d8943e81b60e8f94a95",
+              "title": "Superpowers：先逼你说清需求，再让子代理写代码",
+              "direction": "工具/平台",
+              "quote": "先别急着写代码，先把人话说明白",
+              "url": "https://github.com/obra/superpowers",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "12e9527951797ad091ed4942877b8b76",
+              "title": "CLI-Anything：给每个软件配一条 agent 专用命令行",
+              "direction": "工具/平台",
+              "quote": "图形界面留给人类，命令行留给 agent",
+              "url": "https://github.com/HKUDS/CLI-Anything",
+              "published": "2026-12-03"
+            },
+            {
+              "uid": "f73b7c861bcc0e09d86628d96f706ac5",
+              "title": "Google 把 Stitch 设计能力拆成 16 个 agent 技能",
+              "direction": "工具/平台",
+              "quote": "设计稿到代码，中间那双手可以撤了",
+              "url": "https://github.com/google-labs-code/stitch-skills",
+              "published": "2026-12-03"
+            }
+          ]
+        },
+        "deepseek": {
+          "displayName": "DeepSeek",
+          "icon": "🔍",
+          "items": [
+            {
+              "uid": "f3132748f6fdc29cdab10d49355834e3",
+              "title": "DeepSeek V4.1 Flash 小更新，终端任务涨 11 分",
+              "direction": "工具/平台",
+              "quote": "小版本更新，专治 agent 干活慢",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+              "published": "2026-12-03"
+            }
+          ]
+        },
+        "alibaba": {
+          "displayName": "阿里巴巴/Qwen",
+          "icon": "☁️",
+          "items": [
+            {
+              "uid": "08fd0b11c8f763334c7d08505bf71a69",
+              "title": "Lumine 2：一张 5090 通关《赛博朋克 2077》",
+              "direction": "模型发布",
+              "quote": "人类打游戏要休息，它 23 小时不下线",
+              "url": "https://huggingface.co/LumineResearch/Lumine2",
+              "published": "2026-12-03"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "models": {
+        "google": {
+          "displayName": "Google/Gemini",
+          "icon": "🌐",
+          "items": [
+            {
+              "uid": "b49a89fc73df618bf3086a2f70e84f2d",
+              "title": "Gemini 4 Live：首个音频包延迟砍到三分之一",
+              "direction": "模型发布",
+              "quote": "延迟降三倍，对话的尴尬停顿没了",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "published": "2026-12-04"
+            }
+          ]
+        },
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "9e9e2d5936dcb27e164cb920c7fd09e6",
+              "title": "MiniMax M4：2.74 万亿参数，每 token 激活 660 亿",
+              "direction": "模型发布",
+              "quote": "参数堆到万亿，先要解决显存不够",
+              "url": "https://www.minimax.io/blog/m4",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "51ea91d404eed3217314014ca41c48af",
+              "title": "把一次 AI 空袭拆成六步，每一步人类都在退场",
+              "direction": "行业动态",
+              "quote": "六个环节全自动，只有背锅还留给人",
+              "url": "https://ai-killchain.airwars.org",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "f2bf0bab508d930b0f5b88f6af2fddf3",
+              "title": "Dwarkesh 提议：新模型先公开跑 90 天，才准拿去训下一代",
+              "direction": "模型发布",
+              "quote": "藏着下一代偷偷训，才是最猛的加速",
+              "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "f33c51df2b219394a2ae1f492eba31dc",
+              "title": "Inkling 2 Mini：26B 循环三次只激活 5.4B",
+              "direction": "模型发布",
+              "quote": "小模型循环三次，把大模型的活抢了",
+              "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "73c10ecbf681fc5a4f11a3dfa723a371",
+              "title": "三块钱两小时，从零训出 64M 小模型",
+              "direction": "工具/平台",
+              "quote": "三块钱两小时，大模型祛魅到白菜价",
+              "url": "https://github.com/jingyaogong/minimind",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "cb3eddfe11b539d180163d1339e27de6",
+              "title": "last30days：让 agent 去搜活人，不搜编辑",
+              "direction": "工具/平台",
+              "quote": "搜的不是网页，是活人拿钱投的票",
+              "url": "https://github.com/mvanhorn/last30days-skill",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "aae07142a68b27691288ee8cad2ae20e",
+              "title": "OpenSRE：CI 挂了，它负责验尸和开药",
+              "direction": "工具/平台",
+              "quote": "CI 只会报丧，它负责验尸和开药",
+              "url": "https://github.com/Tracer-Cloud/opensre",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "517d0d013123f7d76dc0bd88c30f7c63",
+              "title": "KVAE-3.0：让 tokenizer 对齐扩散模型口味",
+              "direction": "模型发布",
+              "quote": "Tokenizer 不只压缩，还得懂扩散的口味",
+              "url": "https://huggingface.co/blog/kandinskylab/kvae-3",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "8751d8a60d854a3f97420391135efe77",
+              "title": "143 种身体、1000 个任务，EmbodiVerse 考具身智能",
+              "direction": "研究/论文",
+              "quote": "会认自己的身体，不等于会用它干活",
+              "url": "https://huggingface.co/papers/2612.04362",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "0acb93443d80e37965d078752e6ae15a",
+              "title": "Beers：让 VLM 直接在像素空间画图，不另起扩散模型",
+              "direction": "研究/论文",
+              "quote": "不换底座，直接让理解模型学着画画",
+              "url": "https://huggingface.co/papers/2612.03216",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "5ec2f12384c8b33435a2f1879bdfefa1",
+              "title": "DiffusionPOND：四步出图，也能用在线 RL 调",
+              "direction": "研究/论文",
+              "quote": "四步出图还要上 RL，卷得很有诚意",
+              "url": "https://huggingface.co/papers/2612.03900",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "1ae29915b47d1c49bf9667b9f5557909",
+              "title": "4D 问答的窍门：把轨迹换到提问者的视角",
+              "direction": "研究/论文",
+              "quote": "换个视角看运动，模型突然就懂了",
+              "url": "https://huggingface.co/papers/2612.04349",
+              "published": "2026-12-04"
+            }
+          ]
+        },
+        "anthropic": {
+          "displayName": "Anthropic/Claude",
+          "icon": "🧬",
+          "items": [
+            {
+              "uid": "a7921dfae08071eb82f915418477d019",
+              "title": "开源权重落后闭源多久？有人把两年画成一张图",
+              "direction": "模型发布",
+              "quote": "差几个月不致命，差在算力上才致命",
+              "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "19c93769b753a606b19b314785d7c72f",
+              "title": "13 年经验面试被开 6K，V2EX 聊崩了",
+              "direction": "模型发布",
+              "quote": "不是技术不值钱，是你不干有人干",
+              "url": "https://www.v2ex.com/t/1261947",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "4e9c7b8fbd454bd3d65f9a32b58f7c89",
+              "title": "MolmoWeb 2：用 RL 教 agent 上网办事",
+              "direction": "模型发布",
+              "quote": "会点会填还不够，得知道什么时候别动",
+              "url": "https://huggingface.co/blog/allenai/molmoweb2",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "58bdd8caf8aabe252f4e01a6a7ff7aa5",
+              "title": "MiniCPM5：15B 端侧模型，手机跑 52 token/s",
+              "direction": "工具/平台",
+              "quote": "手机里塞个奥数金牌，还不用联网",
+              "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "f0faec98f86e4fde0f792a68e2ecbc6c",
+              "title": "不写 Mermaid，agent 直接画 54 种品牌图表",
+              "direction": "工具/平台",
+              "quote": "设计师看了沉默，Mermaid 看了流泪",
+              "url": "https://github.com/cathrynlavery/diagram-design",
+              "published": "2026-12-04"
+            },
+            {
+              "uid": "18fa349bfeb048c06cf750a37b3bd9a6",
+              "title": "128 种被拒原因，打包成上架前扫描器",
+              "direction": "工具/平台",
+              "quote": "审核员还没动手，先自己把雷排了",
+              "url": "https://github.com/mjmirza/app-store-compliance",
+              "published": "2026-12-04"
+            }
+          ]
+        },
+        "openai": {
+          "displayName": "OpenAI/GPT",
+          "icon": "🔬",
+          "items": [
+            {
+              "uid": "d88b69406a3f0a0750a003448623b985",
+              "title": "Molmo 3：让开源 VLM 看懂深度和遮挡",
+              "direction": "模型发布",
+              "quote": "会看图不够，得知道东西离你多远",
+              "url": "https://huggingface.co/blog/allenai/molmo3",
+              "published": "2026-12-04"
+            }
+          ]
+        },
+        "meta": {
+          "displayName": "Meta/LLaMA",
+          "icon": "👁️",
+          "items": [
+            {
+              "uid": "1f76189be1eacadc04ed519961f68f73",
+              "title": "llama.cpp 熬到 1.0：支持 150 多种架构",
+              "direction": "研究/论文",
+              "quote": "本地推理这件小事，终于熬到 1.0",
+              "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+              "published": "2026-12-04"
+            }
+          ]
+        },
+        "alibaba": {
+          "displayName": "阿里巴巴/Qwen",
+          "icon": "☁️",
+          "items": [
+            {
+              "uid": "70b113283e11b7ce561b788eb4fc5465",
+              "title": "268MB 适配器，给 Qwen 加个循环脑回路",
+              "direction": "研究/论文",
+              "quote": "底座一动不动，给它套个循环脑回路",
+              "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+              "published": "2026-12-04"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "models": {
+        "alibaba": {
+          "displayName": "阿里巴巴/Qwen",
+          "icon": "☁️",
+          "items": [
+            {
+              "uid": "c1461ae710fceda1416333070c566e5a",
+              "title": "Qwen4-35B-A3B 开源：35B 总参数只激活 3B，原生百万上下文",
+              "direction": "应用/落地",
+              "quote": "35B 总参数只激活 3B，卷得挺讲武德",
+              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+              "published": "2026-12-05"
+            }
+          ]
+        },
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "195afc346ff63f086940d44b9eec3457",
+              "title": "Rex 取消等待名单：终端想当所有 agent 的调度台",
+              "direction": "工具/平台",
+              "quote": "终端加个仪表盘，就敢自称魔法了",
+              "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "faa183430f9a4ce53c4c839aef65eff8",
+              "title": "被 AI 卷到失眠，V2EX 老哥连夜撸了个本地翻译扩展",
+              "direction": "工具/平台",
+              "quote": "失眠产物，至少比谷歌翻译少点脾气",
+              "url": "https://www.v2ex.com/t/1262066",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "fab6cad24c188518ee588cd282a3710b",
+              "title": "首尔世界模型 2：agent 自己决定从地面还是空中看",
+              "direction": "模型发布",
+              "quote": "城市模拟器终于学会自己找机位了",
+              "url": "https://huggingface.co/papers/2612.05086",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "4acf2ad9d386d39990792e81528b1022",
+              "title": "Agentic 几何感知：让 coding agent 现写一套推理程序",
+              "direction": "研究/论文",
+              "quote": "不会调参？让 agent 现写一套",
+              "url": "https://huggingface.co/papers/2612.06322",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "5125125d49cca3149e34a5dc81f66974",
+              "title": "电脑操作 agent 闭眼点鼠标？用反事实奖励治它",
+              "direction": "工具/平台",
+              "quote": "闭眼点鼠标的日子，终于被逮住了",
+              "url": "https://huggingface.co/papers/2612.04357",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "ae6ec50d095de2d994a35c4a3f7c4276",
+              "title": "PrismGuard：不给 agent 判死刑，只给风险信号",
+              "direction": "工具/平台",
+              "quote": "只给风险信号不给结论，反而更准",
+              "url": "https://huggingface.co/papers/2612.06137",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "1cf9a4caf8fb7436ee1802ddff30be74",
+              "title": "机器人不用连云：Ash 把 VLA 压到端侧，时间显存双砍半",
+              "direction": "模型发布",
+              "quote": "机器人不用连云，脑子直接长在板子上",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "aa715876cb4271b3c35ef0a34283b86b",
+              "title": "VisionPsy2：不到 1B，把密集 OCR 和科学推理塞进端侧",
+              "direction": "模型发布",
+              "quote": "十亿参数不到，OCR 敢跟云端叫板",
+              "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "0e869d467ea7d3459e9cd2acb0971e80",
+              "title": "EVA-Bench 扩到多语言：英语榜单一换语言就失灵",
+              "direction": "工具/平台",
+              "quote": "只报英语分数的语音评测，等于没测",
+              "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "1808e60810cf0c41c2faed580926e6ae",
+              "title": "语音 agent 新考卷：WER 一样，关键实体准确率差 8.5 个点",
+              "direction": "工具/平台",
+              "quote": "WER 一模一样，干活可靠性差 8.5 个点",
+              "url": "https://huggingface.co/blog/voice-code-bench",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "b342ec734ff53058316a7924f160bbd6",
+              "title": "OpenUI：模型别吐 Markdown，直接吐可交互界面",
+              "direction": "应用/落地",
+              "quote": "模型不吐 Markdown，直接吐能点的界面",
+              "url": "https://github.com/thesysdev/openui",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "e3eddd3bdee92217d2304715e8d2cc65",
+              "title": "Cursor 官方插件库：160 个插件，清单式收口",
+              "direction": "工具/平台",
+              "quote": "160 个插件，官方替你把轮子造好",
+              "url": "https://github.com/cursor/plugins",
+              "published": "2026-12-05"
+            }
+          ]
+        },
+        "deepseek": {
+          "displayName": "DeepSeek",
+          "icon": "🔍",
+          "items": [
+            {
+              "uid": "72883141bea15ae7ac181c8e80c1c559",
+              "title": "单张 RTX 4090 跑完整 748B DeepSeek，78.76 tok/s",
+              "direction": "模型发布",
+              "quote": "显存 24G 装 748B，全靠内存硬扛",
+              "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+              "published": "2026-12-05"
+            }
+          ]
+        },
+        "amazon": {
+          "displayName": "Amazon/AWS",
+          "icon": "📦",
+          "items": [
+            {
+              "uid": "2f5a7993c1984a630075716ecae7a8aa",
+              "title": "前苹果工程师离职五个月：AI 不抢饭碗，只把硬骨头留给你",
+              "direction": "工具/平台",
+              "quote": "AI 不抢饭碗，只把苦活留给你",
+              "url": "https://drawsolve.com/blog/building-with-ai",
+              "published": "2026-12-05"
+            }
+          ]
+        },
+        "google": {
+          "displayName": "Google/Gemini",
+          "icon": "🌐",
+          "items": [
+            {
+              "uid": "5b8273123b97d54df35c81c9a089166b",
+              "title": "Dream-Folding-Bench：写代码的 agent 能不能自己折蛋白质",
+              "direction": "工具/平台",
+              "quote": "写代码的顺手把结构生物学也干了",
+              "url": "https://huggingface.co/papers/2612.05675",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "3a0df6e971edfeb1eceb854b5ce1bbc0",
+              "title": "Gemini API 支持会话中途改系统指令，缓存不作废",
+              "direction": "工具/平台",
+              "quote": "改个系统提示，终于不用重算整段历史",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+              "published": "2026-12-05"
+            }
+          ]
+        },
+        "openai": {
+          "displayName": "OpenAI/GPT",
+          "icon": "🔬",
+          "items": [
+            {
+              "uid": "ad1ec6c32ad5fb8ae09e0677047e8fe7",
+              "title": "OpenAI：企业推理请求七个月涨三倍，技术岗最舍得花",
+              "direction": "研究/论文",
+              "quote": "能力涨一分，企业就多买一分推理",
+              "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+              "published": "2026-12-05"
+            },
+            {
+              "uid": "8eb01a6b2094f0c4dfefde19d703eaa9",
+              "title": "OpenAI 首次系统讲「对齐怎么量」：三套方法各有盲区",
+              "direction": "研究/论文",
+              "quote": "没有测量，就别谈对齐有没有进展",
+              "url": "https://openai.com/index/how-we-measure-alignment",
+              "published": "2026-12-05"
+            }
+          ]
+        },
+        "meta": {
+          "displayName": "Meta/LLaMA",
+          "icon": "👁️",
+          "items": [
+            {
+              "uid": "63227ee0c06cb3602ed01aee985d85f0",
+              "title": "吴恩达团队开源 OpenWorker：桌面办公 agent 加 Harness SDK",
+              "direction": "工具/平台",
+              "quote": "吴恩达把 agent 塞进你的办公桌面",
+              "url": "https://github.com/andrewyng/openworker",
+              "published": "2026-12-05"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "models": {
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "347e27d95ae0aa2623b74d7f56c217fd",
+              "title": "AI 发布会也能买：10 万美元买一条“自然爆火”",
+              "direction": "模型发布",
+              "quote": "所谓自然爆火，价目表写得明明白白",
+              "url": "https://tornikeo.com/your-attention-costs-100k",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "2e48a3655b07646d5d2793c65a29b6fb",
+              "title": "107M 小模型删掉 FFN，验证损失反超官方 TinyStories",
+              "direction": "行业动态",
+              "quote": "FFN 一删，参数多三成还赢了，尴尬",
+              "url": "https://github.com/jiaminres/drop-the-ffn",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "7d5ec4245dfbdaf1b6d7635b1b78c535",
+              "title": "挂了一夜 agent 任务，醒来被 Windows 更新重启清零",
+              "direction": "工具/平台",
+              "quote": "AI 再能干，也干不过微软的重启键",
+              "url": "https://www.v2ex.com/t/1257008",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "3753c42e64aa7efd639c942dac5cc008",
+              "title": "Vibe Coding 久了会变懒：人从程序员变成项目经理",
+              "direction": "工具/平台",
+              "quote": "从写代码到批作业，技能树点歪了",
+              "url": "https://www.v2ex.com/t/1251091",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "2bdd9410ad5fd306debd916dd81b106e",
+              "title": "AnyFlow 2.0：视频扩散蒸馏再进一步，5.6B 到 33B 通吃",
+              "direction": "政策/合规",
+              "quote": "蒸馏卷到 33B，采样步数终于不值钱了",
+              "url": "https://huggingface.co/papers/2612.05524",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "7dce043d7baec37f9a10c833064588bb",
+              "title": "EviPilot：让具身 VLM 先写代码找证据，再动手",
+              "direction": "研究/论文",
+              "quote": "先查证据再动手，比闭眼规划靠谱",
+              "url": "https://huggingface.co/papers/2612.05163",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "c0036a1aa25dbd1ae0eb80c5c90e0bee",
+              "title": "ABot-World-0.5：交互世界模型拼的不是画质，是物理可信",
+              "direction": "研究/论文",
+              "quote": "画质再高，桌子一碰就穿模也白搭",
+              "url": "https://huggingface.co/papers/2612.05986",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "51541ef08fd4091f073dd1d1348608c7",
+              "title": "四张工作站显卡复刻终端 agent 训练，顺手研究奖励黑客",
+              "direction": "研究/论文",
+              "quote": "算力打一折，作弊倒是学得比谁都快",
+              "url": "https://huggingface.co/papers/2612.04874",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "4b4cf6b011e27df52ed3939ddad34511",
+              "title": "134 份 DESIGN.md，让 agent 照着品牌规范画 UI",
+              "direction": "工具/平台",
+              "quote": "设计规范写成文件，agent 照着抄作业",
+              "url": "https://github.com/VoltAgent/awesome-design-md",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "e342feb7810dbf5d19f1f48072d6f849",
+              "title": "Infisical：给 AI agent 单独配一串钥匙",
+              "direction": "工具/平台",
+              "quote": "agent 的钥匙，也该有专门的柜子",
+              "url": "https://github.com/Infisical/infisical",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "27db7d1f877074c60269e475c302047f",
+              "title": "MiniMax 公开 M4 背后：万卡集群怎么跑 RL",
+              "direction": "工具/平台",
+              "quote": "上万张卡烧 RL，这才叫堆算力",
+              "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "167321b408e0b918bc47970e06d3383f",
+              "title": "ColdWeight：不改权重，事实问答从 20 涨到 56",
+              "direction": "工具/平台",
+              "quote": "知识放在外面，模型只负责动脑子",
+              "url": "https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "459e8c8cb247b33ddcb344713e0dc5ac",
+              "title": "Reachy Mini 学会了看气氛做表情",
+              "direction": "行业动态",
+              "quote": "让机器人有表情，别指望大模型记得",
+              "url": "https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "30f62bda6495be7e057c6ed992ffae65",
+              "title": "FLUNG 8B：把 FLUX 的流匹配搬进语言模型",
+              "direction": "研究/论文",
+              "quote": "文字也走流匹配，token 批量出货",
+              "url": "https://huggingface.co/black-forest-labs/flung-8b",
+              "published": "2026-12-06"
+            }
+          ]
+        },
+        "anthropic": {
+          "displayName": "Anthropic/Claude",
+          "icon": "🧬",
+          "items": [
+            {
+              "uid": "1459a5bfec89f8986867e4b8f78d2c87",
+              "title": "问 Claude 老板的妻子是谁，它死活不开口",
+              "direction": "研究/论文",
+              "quote": "护主护到家属，这 AI 挺懂职场",
+              "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "a0d2453a4e5128482a203bfc7bec5349",
+              "title": "一本把 RLVR 讲透的在线书：一半初稿由模型代写",
+              "direction": "模型发布",
+              "quote": "写 RLVR 的书用 LLM 代笔，闭环了",
+              "url": "https://rlvrbook.com",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "8e0001db8f8344fb436b07cf306b8ba2",
+              "title": "12 种编码 harness，统一接免费模型额度",
+              "direction": "模型发布",
+              "quote": "白嫖额度这件事，永远有人在排队",
+              "url": "https://github.com/Alishahryar1/free-claude-code",
+              "published": "2026-12-06"
+            },
+            {
+              "uid": "4242e51e337ac7d2b441ce2b2791926d",
+              "title": "Unsloth 变成桌面应用：本地跑模型还能训",
+              "direction": "工具/平台",
+              "quote": "微调工具转身卖桌面，这条路对了",
+              "url": "https://github.com/unslothai/unsloth",
+              "published": "2026-12-06"
+            }
+          ]
+        },
+        "alibaba": {
+          "displayName": "阿里巴巴/Qwen",
+          "icon": "☁️",
+          "items": [
+            {
+              "uid": "cbba30503920c619127529e95b0c34cc",
+              "title": "Strata：一键在消费级显卡上跑大模型",
+              "direction": "工具/平台",
+              "quote": "一键装完，消费级显卡终于不闲着",
+              "url": "https://github.com/Niko1221/Strata",
+              "published": "2026-12-06"
+            }
+          ]
+        },
+        "openai": {
+          "displayName": "OpenAI/GPT",
+          "icon": "🔬",
+          "items": [
+            {
+              "uid": "4f7f68921fafd6445aafed75e14de658",
+              "title": "笔记本跑 Qwen4：LiteRT-LM 塞进百万上下文",
+              "direction": "工具/平台",
+              "quote": "一台笔记本，硬塞进百万上下文里",
+              "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+              "published": "2026-12-06"
+            }
+          ]
+        },
+        "deepseek": {
+          "displayName": "DeepSeek",
+          "icon": "🔍",
+          "items": [
+            {
+              "uid": "a40a858d51f78604b17f3414084bcc47",
+              "title": "百度 Unlimited-SVG：任意图片重绘成可编辑矢量",
+              "direction": "模型发布",
+              "quote": "图片进去，矢量出来，设计师沉默",
+              "url": "https://huggingface.co/baidu/Unlimited-SVG",
+              "published": "2026-12-06"
+            }
+          ]
+        },
+        "mistral": {
+          "displayName": "Mistral",
+          "icon": "💨",
+          "items": [
+            {
+              "uid": "25ff7ce4d03135a8d1179b2a9e9eb0ff",
+              "title": "Mistral 开源 Clipstral：图、视频、文字同一个空间",
+              "direction": "模型发布",
+              "quote": "图、视频、文字，挤进同一个坐标系",
+              "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+              "published": "2026-12-06"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "models": {
+        "mistral": {
+          "displayName": "Mistral",
+          "icon": "💨",
+          "items": [
+            {
+              "uid": "21dd60ee0cc3239b34e03fa0e8c87c52",
+              "title": "Mistral 把 Le Chat 改名 Vibe，转身做长任务 coding agent",
+              "direction": "工具/平台",
+              "quote": "聊天框一关，全行业都改行做 agent 了",
+              "url": "https://mistral.ai/products/vibe/",
+              "published": "2026-12-07"
+            }
+          ]
+        },
+        "openai": {
+          "displayName": "OpenAI/GPT",
+          "icon": "🔬",
+          "items": [
+            {
+              "uid": "d8a9ab7558d34b59a05c5bcfb5e6a733",
+              "title": "微软 MAI Transcribe 2.5：一小时音频 6 秒转完",
+              "direction": "模型发布",
+              "quote": "转录卷到 6 秒，会议纪要更难赖账了",
+              "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "c1274a37282698c1746c6caba41a5a6b",
+              "title": "Decepticon：自己跑完整流程的自主红队 agent",
+              "direction": "工具/平台",
+              "quote": "红队也交给 AI，安全工程师先别慌",
+              "url": "https://github.com/BitterSecurity/Decepticon",
+              "published": "2026-12-07"
+            }
+          ]
+        },
+        "anthropic": {
+          "displayName": "Anthropic/Claude",
+          "icon": "🧬",
+          "items": [
+            {
+              "uid": "3806cfff2d501128d322145979cb0429",
+              "title": "给 Claude 一台 100 美元的无人机，让它自己找一幅画",
+              "direction": "行业动态",
+              "quote": "飞得挺稳，就是每步都要想 6 秒",
+              "url": "https://oleksgorpynich.com/blog/claude-drone",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "f4f993b4bf74f441b6e947b8383a5f15",
+              "title": "oMLX：给 Apple Silicon 的推理服务器，缓存分冷热两层",
+              "direction": "工具/平台",
+              "quote": "Mac 的缓存，终于不只用来吃灰",
+              "url": "https://github.com/jundot/omlx",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "b4212d4b4d442e7efacb45d4bce01466",
+              "title": "Chrome 团队开源 DevTools MCP：让编码 agent 自己开浏览器查 bug",
+              "direction": "工具/平台",
+              "quote": "让 AI 自己开浏览器查 bug，省得扯皮",
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+              "published": "2026-12-07"
+            }
+          ]
+        },
+        "other": {
+          "displayName": "其他",
+          "icon": "📰",
+          "items": [
+            {
+              "uid": "815858912d8e01d200f6dfd69969d2fd",
+              "title": "LLM 生成的界面有种通病：没有动机的运镜",
+              "direction": "行业动态",
+              "quote": "紫色光球一亮，就知道是 AI 写的",
+              "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "67b5fe9afe365dd8756845fa47526349",
+              "title": "绕开 ADB，把小米 AI 眼镜接上任意大模型",
+              "direction": "工具/平台",
+              "quote": "眼镜还是那副眼镜，脑子换成租的了",
+              "url": "https://www.v2ex.com/t/1262469",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "bb8d66ca1238326eddd86440d245f4b0",
+              "title": "把文件夹当架构：icm-architect 冲上 GitHub 趋势第一",
+              "direction": "模型发布",
+              "quote": "文件夹当架构，编排框架要失业了",
+              "url": "https://github.com/RinDig/icm-architect",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "91b9216464031f0fc8f0a031ace783c5",
+              "title": "SOV-Omni-1-Mini：把语音识别和推理塞进一个模型",
+              "direction": "模型发布",
+              "quote": "语音模型卷到能一边听一边推理做事",
+              "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "7365b8926bbbe4080e8fcdce65c54fb1",
+              "title": "Olmicro：五个 275M 到 2.7B 的开放小模型",
+              "direction": "研究/论文",
+              "quote": "小模型开源，研究员的显卡松了口气",
+              "url": "https://huggingface.co/blog/allenai/olmicro",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "b7ddbf9e86955101f0d790cebf60a8cc",
+              "title": "DR Tulu 2：自己造搜索环境训练的深度研究 agent",
+              "direction": "模型发布",
+              "quote": "搜索环境自己造，别再给 API 交税",
+              "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "2b940d1d5a7bbd9b4f8ae6d2c44af73b",
+              "title": "Granite Embedding Vision R2：跳过 OCR 直接搜页面图像",
+              "direction": "模型发布",
+              "quote": "跳过 OCR，直接拿眼睛搜文档",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+              "published": "2026-12-07"
+            }
+          ]
+        },
+        "alibaba": {
+          "displayName": "阿里巴巴/Qwen",
+          "icon": "☁️",
+          "items": [
+            {
+              "uid": "0de56f441a700ca5528f81fa59270e21",
+              "title": "T-Decision-1：五个专做选择题的开放模型",
+              "direction": "模型发布",
+              "quote": "把决策做成选择题，模型只负责打勾",
+              "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+              "published": "2026-12-07"
+            },
+            {
+              "uid": "08fd0b11c8f763334c7d08505bf71a69",
+              "title": "Lumine 2：首个打通 3A 主线的通用游戏 agent",
+              "direction": "模型发布",
+              "quote": "打游戏通关比人快，这 agent 有点东西",
+              "url": "https://huggingface.co/LumineResearch/Lumine2",
+              "published": "2026-12-07"
+            }
+          ]
+        },
+        "google": {
+          "displayName": "Google/Gemini",
+          "icon": "🌐",
+          "items": [
+            {
+              "uid": "937a3afe46c0eac77e8330a3447c1d7a",
+              "title": "CellGemma：Google 开源预测细胞扰动反应的模型",
+              "direction": "研究/论文",
+              "quote": "AI 开始替生物学家做细胞实验",
+              "url": "https://huggingface.co/google/cellgemma-e4b",
+              "published": "2026-12-07"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "uid": "2b940d1d5a7bbd9b4f8ae6d2c44af73b",
+      "title": "Granite Embedding Vision R2：跳过 OCR 直接搜页面图像",
+      "content": "IBM 开源 Granite Embedding Vision R2：748M 参数，跳过 OCR 和版面解析，直接对页面图像做检索。单张 H200 每秒编码 35.3 页，比测试的 20 个视觉文档检索器都快；八个基准平均 nDCG 0.721。每次前向同时产出一个页面向量和约 600 个区域向量，支持单向量、多向量和混合检索，Apache 2.0。",
+      "quote": "跳过 OCR，直接拿眼睛搜文档",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+      "published": "2026-12-07",
+      "vendor": "other",
+      "direction": "模型发布"
+    },
+    {
+      "uid": "72883141bea15ae7ac181c8e80c1c559",
+      "title": "单张 RTX 4090 跑完整 748B DeepSeek，78.76 tok/s",
+      "content": "Axel Labs 公开演示：一台机器、一张 24GB RTX 4090 加一颗 EPYC 9534，跑完整 748B 的 DeepSeek-V4.1-Flash，权重保持官方 FP8+MXFP4 不重新量化。模型发布体积 510.3GB，主机内存吃掉 468.1GiB；生成 6862 个 token 用 91.6 秒，解码 78.76 tok/s。官方说目标是让个人机器也能私有跑大模型。",
+      "quote": "显存 24G 装 748B，全靠内存硬扛",
+      "source": "Hacker News",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "published": "2026-12-05",
+      "vendor": "deepseek",
+      "direction": "模型发布"
+    },
+    {
+      "uid": "25ff7ce4d03135a8d1179b2a9e9eb0ff",
+      "title": "Mistral 开源 Clipstral：一套向量通吃图、视频、多语言文本",
+      "content": "Mistral 开源 1.24B 双塔嵌入模型 Clipstral：把图像、视频和多语言文本映射进同一个 1024 维空间，一套向量同时做文搜图、文搜视频与反向检索，也能做零样本分类和数据集去重。视觉塔按原生分辨率与长宽比处理，224 到 1036 像素精度稳定；文本塔词表 13.1 万且不设固定长度。4B 以下模型里图像与视频检索第一。",
+      "quote": "图、视频、文字，挤进同一个坐标系",
+      "source": "Hugging Face Models",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "published": "2026-12-02",
+      "vendor": "mistral",
+      "direction": "模型发布"
+    },
+    {
+      "uid": "0de56f441a700ca5528f81fa59270e21",
+      "title": "T-Decision-1：一个 token 出决策，换业务不用重训",
+      "content": "T-Tech 开源 T-Decision-1：0.8B 到 27B 五档模型，专做应用内的选择题式决策，只给候选项打分、一个 token 出答案，标签和标准写在请求里，换业务不用重训。俄语决策榜 27B 得 74.30，比 Qwen3.8 基座高 10 分；9B 得 71.60，压过 57B 的 Copernicus。Apache 2.0，适配 SGLang、vLLM 和 llama.cpp。",
+      "quote": "一个 token 定生死，比聊天模型省事",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+      "published": "2026-12-02",
+      "vendor": "alibaba",
+      "direction": "模型发布"
+    },
+    {
+      "uid": "d8a9ab7558d34b59a05c5bcfb5e6a733",
+      "title": "微软 MAI Transcribe 2.5：一小时音频 6 秒转完",
+      "content": "微软 12 月 3 日发布 MAI Transcribe 2.5：支持 65 种语言、1 万个关键词偏置，词错率比上代降 23%，说话人分离错误率降 66%，一小时音频 6 秒内转完，价格 0.1 美元/小时。在 FLEURS 64 个语种上平均词错率 4.5% 排名第一，超过 Scribe v3、Gemini 3.5 Transcribe 和 GPT-Transcribe。",
+      "quote": "转录卷到 6 秒，会议纪要更难赖账了",
+      "source": "Hacker News",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "published": "2026-12-07",
+      "vendor": "openai",
+      "direction": "模型发布"
+    }
+  ]
+}
