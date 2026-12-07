@@ -1,0 +1,155 @@
+[
+  {
+    "title": "Amazon Ergo：1.1 万亿参数的开源权重编程模型",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "content": "Amazon 发布 Ergo：1.1 万亿参数 MoE、550 亿激活、100 万 token 上下文，专攻软件工程和 agent 长任务。DeepSWE 74.2%、Terminal-Bench 4.0 46.2%；Bedrock 上输出超 400 token/s，Turbo 模式达 2200。MXFP4 权重 626GB，SGLang、vLLM 首日支持。",
+    "quote": "亚马逊也来卷开源，参数直接拉满",
+    "published": "2026-12-08",
+    "uid": "ba1627a99b69c34223dd0e972b651d87"
+  },
+  {
+    "title": "《纽约客》：AI 正在把文化“拍平”成同一个模板",
+    "source": "Hacker News",
+    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+    "content": "《纽约客》12 月 7 日文章把十年前提出的“AirSpace”概念延伸到 AI 时代：算法先把全球咖啡馆、民宿和审美磨成同一个模板，ChatGPT 之后连品味也被接管。作者举例，问 AI 推荐白 T 恤，94% 的答案指向优衣库；Claude 和 ChatGPT 还会不约而同推荐同一本小说。AI 成了新的同质化引擎，把文化压缩成可复制的“玩法”。",
+    "quote": "AI 没消灭文化，只是把它调成了同一个预设",
+    "published": "2026-12-08",
+    "uid": "00c61fd60fea81b69d4da4aca6b04416"
+  },
+  {
+    "title": "MiniCPM5-15B-A2.5B：手机上的奥赛金牌模型",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "content": "面壁开源 MiniCPM5-15B-A2.5B：15B 总参数、2.5B 激活的稀疏 MoE，专为端侧 agent 设计。iPhone 18 Pro Max 上不限内存跑到 52 token/s，约 3GB 内存下仍有 30 token/s；AA-Index 在 20B 以下排第一，CMO 2026 决赛拿到 123/126 金牌认证。",
+    "quote": "手机跑出奥赛金牌，还让不让人卷",
+    "published": "2026-12-08",
+    "uid": "58bdd8caf8aabe252f4e01a6a7ff7aa5"
+  },
+  {
+    "title": "花 715 美元想骗过 Pangram 检测器，结果一次都没成功",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "content": "LessWrong 作者 Ruby 前后花了约 850 美元，拿 1226 段 2020 年前的旧文本去撞 Pangram 的“AI 检测误报”悬赏，结果零命中；再加 631 段 2020–2022 文本、99 段诗歌菜谱法律模板，仍全部判为人类。她原本怀疑 Pangram 误伤用户，测试后反而成了信徒：官方称误报率 0.009%，看起来不是吹的。",
+    "quote": "检测器没误报，倒是检测了作者的自信",
+    "published": "2026-12-08",
+    "uid": "17a40a229c21423dcb1552ac5da6e931"
+  },
+  {
+    "title": "MolmoWeb 2：开源视觉网页 agent，硬刚 Claude Opus",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "content": "Ai2 开源 MolmoWeb 2 视觉网页 agent，提供 4B 到 27B 三档权重、训练数据和代码。27B 在 Odysseys 复杂浏览任务上完整完成率 46.0%，略高于 Claude Opus 4.6 报告的 44.5%；面对诈骗、造谣等有害请求，拒绝率 95.5%。官方同时公开了用强化学习继续提升的配方。",
+    "quote": "开源 agent 上网页，先学会拒绝干坏事",
+    "published": "2026-12-08",
+    "uid": "4e9c7b8fbd454bd3d65f9a32b58f7c89"
+  },
+  {
+    "title": "在 Mac 上搭一个完全离线的家庭医疗助手：MedGemma 2 实战",
+    "source": "Hacker News",
+    "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "content": "博主用 Google MedGemma 2（26B，经 Ollama 跑在 Apple Silicon）做了离线 macOS 应用 KinDesk：FastAPI + SQLite 存家庭成员各自独立的健康档案，本地解析化验单 PDF、追踪 88 项指标、生成一页就诊简报，全程离线。作者强调它不是 FDA 认证的医疗器械，只用来整理记录、准备问题；麻烦的是 Ollama 和 macOS 的坑。",
+    "quote": "病历不上云，模型先住进你的 Mac",
+    "published": "2026-12-08",
+    "uid": "33d76b17dd6d76456d0a27dbd04cd704"
+  },
+  {
+    "title": "Basalt：Blackwell 上的本地推理引擎，MoE 专家塞进内存",
+    "source": "GitHub Trending",
+    "url": "https://github.com/jesdga95/basalt",
+    "content": "jesdga95 开源 Basalt：专为 NVIDIA Blackwell（sm_120）打造的本地推理引擎，支持 Qwen4-35B-A3B、DeepSeek-V4.1-Flash、Gemma 4、GLM-5.3-Flash 等十个模型。放不进显存的 MoE 专家自动落到系统内存，还能跨多卡；服务端同时兼容 OpenAI 与 Anthropic API。",
+    "quote": "显存不够就借内存，老黄看了沉默",
+    "published": "2026-12-08",
+    "uid": "60ba9c3915b57cd20c6eac59575addbd"
+  },
+  {
+    "title": "aiopsterm：不用装 Agent 的开源 AI 运维终端",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1262895",
+    "content": "开源终端 aiopsterm 发到 v0.1.5（Apache-2.0）：右侧内嵌 Codex CLI，可直接绑定当前 SSH/本地会话；远程机器不用装 Agent，能过跳板机和 JumpServer。它还把多个 coding agent 的会话、审批和通知收进一个面板，并支持在飞书/Telegram 里发指令控终端。默认只读取证，改配置、重启这类操作必须人工批。",
+    "quote": "运维的尽头，是在飞书里点个允许",
+    "published": "2026-12-08",
+    "uid": "002c5fca180d5e8b69f3a2b5c5efce48"
+  },
+  {
+    "title": "OpenCLI：把任意网站变成 CLI，还能复用登录态",
+    "source": "GitHub Trending",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "content": "OpenCLI 把任意网站包成命令行：内置 Bilibili、知乎、小红书、Reddit、Hacker News、X 等适配器，命令默认输出 JSON，方便 agent 调用。配合浏览器桥接扩展，AI 能直接操作你已登录的 Chrome，完成导航、点击、填表和抓取；也能用 skill 自己写适配器。",
+    "quote": "网站没有 API？那就现场造一个",
+    "published": "2026-12-08",
+    "uid": "35aca3f1442fb94fbac8fd22f0c1bde0"
+  },
+  {
+    "title": "不联网的 AI 拼音输入法：1M 参数、4MB 模型",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1262706",
+    "content": "V2EX 作者用 Qwen3-0.6B 蒸馏出 rerank 小模型，又把它塞进输入法：4 层 Transformer、约 1M 参数、模型只有 4MB，按前文预测候选词，还能在纯本地把中文直接翻成英文。整个输入法常驻内存约 200MB，不联网、不上传、无广告，目前只有 macOS 尝鲜版。作者说模型还在继续训练。",
+    "quote": "不联网的输入法，终于不用被广告教写字",
+    "published": "2026-12-08",
+    "uid": "be9a1b4aa885568ac21ab3b2ecd1ac2b"
+  },
+  {
+    "title": "给模型配“马具”：Harness Adapters 开放训练配方",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "content": "Hugging Face 发布 harness adapter 教程：给开源模型加一小撮权重，让它更会用某个 agent 框架。以 Inkling 2 Mini 为例，Pi 适配器在 Terminal-Bench 2.1 三次尝试内解出 70.8% 任务，基座只有 56.2%。Hub 上已有约 200 个公开训练，含 Hermes Agent 和 3D 编码模型适配器。",
+    "quote": "模型不会用工具，补课不如补权重",
+    "published": "2026-12-08",
+    "uid": "bb5bbcbf9fdcf079e1a1d2afae75e785"
+  },
+  {
+    "title": "OpenWangShen：给 Agent 调用的校招网申自动填表 CLI",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1262884",
+    "content": "秋招被北森、Moka 网申折磨到崩溃，作者写了 OpenWangShen：一个给 Claude Code、Codex 等 agent 调用的本地填表 CLI。它把简历事实存进 SQLite，写入前强制绑定原文片段，防止 AI 把“2025-07”脑补成具体日期；跨企业字段会复用，短信验证码可用旧手机本地转发。默认填完停在预览页，由本人确认提交。",
+    "quote": "AI 帮你填网申，造假风险它先替你卡住",
+    "published": "2026-12-08",
+    "uid": "797fa6d577e57fbc9fbdc2afcad715ac"
+  },
+  {
+    "title": "Nemotron 3.5 Parse：把图表读成结构化数据",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "content": "NVIDIA 公开 Nemotron 3.5 Parse 的合成数据与微调配方：先用监督微调教文档理解，再用 RLVR 提升一致性和完成率。配套数据含 998 万张合成图表、100 万张表格和 790 万多语言 OCR 样本，模型能根据坐标轴和柱高反推没标数值的图表，并给出元素边框和阅读顺序。",
+    "quote": "图表里的数，终于不用靠人眼估了",
+    "published": "2026-12-08",
+    "uid": "1fcdbabd38e1fabd3196d3fd61244f2d"
+  },
+  {
+    "title": "Archify：把任何想法或代码库变成可交互图",
+    "source": "GitHub Trending",
+    "url": "https://github.com/tt-a1i/archify",
+    "content": "Archify 是一个 Agent Skill：把想法、计划或代码库变成可交互 HTML 图，支持 10 种图型、一页纸答案、架构诊断、1080p 故事视频和 PR/MR 走读。适配 Claude Code、Codex、Cursor、OpenCode、Copilot，Apache 2.0，skills.sh 安装量超 20 万，今天涨 713 星。",
+    "quote": "画架构图这事，终于不用再求人了",
+    "published": "2026-12-08",
+    "uid": "717af6605a957a5cd4e003a1f727b28f"
+  },
+  {
+    "title": "Granite Docling V2：2B 模型把整页文档读成结构化标记",
+    "source": "Hugging Face Models",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "content": "IBM 开源 Granite Docling V2 2B：把整页图像转成 DocLang，一次生成标题、段落、合并单元格表格、LaTeX 公式、代码、图片说明和页眉页脚，可导出 Markdown、HTML 或 JSON。在十个基准 20502 页上内容准确率 95.8%，编辑距离从上一代 23.3% 降到 4.2%，Apache 2.0。",
+    "quote": "PDF 转结构化，终于不用一堆规则",
+    "published": "2026-12-08",
+    "uid": "ab836d5f78cb665d6a8acd2f045ba584"
+  },
+  {
+    "title": "Prosus：让模型直接生成电商首页组件",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+    "content": "Prosus AI 把电商首页从“多个推荐模型抢坑位”改成“模型直接写组件”：用自家 commerce 模型按用户和场景生成商品卡片、文案和布局，再离线评估点击与转化。已在真实首页拿一个槽位做 A/B，下一步是整页生成。对拥有 iFood、Swiggy、OLX 等业务的集团，首页不再靠人工排。",
+    "quote": "首页排版师这岗位，可能真要转岗了",
+    "published": "2026-12-08",
+    "uid": "323b2316d8c73b45aae8ae1d720c41c2"
+  },
+  {
+    "title": "NVIDIA 用 Isaac Lab 教机器鸭避障",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+    "content": "NVIDIA 发布 Microduck 避障教程：在 Isaac Lab 里搭可复用障碍赛道，给已有行走策略加一层 ToF 传感驱动的局部避障，用 Newton 物理引擎并行训练，再导出 ONNX 部署到真机。整套 Sim2Real 流程开源，走路策略保持不动，只学“看见障碍怎么绕”。",
+    "quote": "先在仿真里摔够跟头，真机才不摔",
+    "published": "2026-12-08",
+    "uid": "8b4408d754157f3f44718ad96f358591"
+  }
+]
