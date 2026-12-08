@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-09",
+  "total": 20,
+  "vendors": [
+    "anthropic",
+    "openai",
+    "google",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "201169a49f13b727cfffbed4118e9a1f",
+          "title": "跨 Agent 作品插件：Claude Code 做的东西，换号换 Codex 还能接着改",
+          "content": "有开发者做了个跨 Agent 作品插件：在 Claude Code 里做好的文档、网页、设计，换个账号或转到 Codex、Pi 仍能继续编辑。起因很朴素——额度用完换号，自己做的文件却提示没有权限；想换工具接着干，只能复制内容、搬文件、重讲需求、重调排版。插件把作品与具体 Agent 解耦，免去“接着干活先花半天搬家”的折腾。",
+          "quote": "自己写的东西，换个号就成了外人",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1263067",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "fb9f5c90f09e6eb7bdf86d19f2176421",
+          "title": "让 Opus 5.5 直接改权重：英文 OCR 错误率砍半，但不会的还是不会",
+          "content": "论文《Edits Without Abilities》把一个小型视觉语言模型的权重交给 Claude Opus 5.5，无梯度、无优化器、无训练循环，让它自己写闭式解编辑。12 次运行里，英文 OCR 字符错误率从 0.67 降到 0.36，阿拉伯文手写从 0.82 降到 0.66；但模型本来不具备的技能怎么改都长不出来，表格任务还略微变差。",
+          "quote": "给权重动手术能治病，长不出新本事",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/Misraj/edits-without-abilities",
+          "published": "2026-12-09",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "d88b69406a3f0a0750a003448623b985",
+          "title": "Ai2 开源 Molmo 3：视觉语言模型终于会判断「东西有多远」",
+          "content": "Ai2 发布开放权重、数据与代码的视觉语言模型 Molmo 3，把场景几何理解、三维定位和空间推理塞进同一个模型：能估计物体距离、判断表面朝向、在不同机位间追踪同一个点，还能识别被遮挡的点。官方称在 point-to-depth 与 point-to-normal 任务上超过闭源 Gemini 4 Argon 和 GPT-6 Astra，同时保留原有的图像与视频理解能力。",
+          "quote": "会描述不会量距离的 VLM，该补课了",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "published": "2026-12-09",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "b9c075d603742af3de34182efbe92598",
+          "title": "OpenAI 开源 mcpfs：把 MCP 服务器挂成一个只读文件系统",
+          "content": "OpenAI 开源 mcpfs：把任意 MCP 服务器暴露成只读文件系统，用 FUSE 在本地挂载，或经 virtio-fs 提供给 Linux 虚拟机；资源文件用普通 Unix 工具打开，每个工具还能当带命名参数或 JSON 输入的 shell 命令执行。Rust 编写，12 月 1 日建仓已 3.1k star。官方强调这是开发者 demo、并非生产可用，只建议挂信任的服务器。",
+          "quote": "MCP 服务器，终于能 cd 进去了",
+          "source": "GitHub Trending",
+          "url": "https://github.com/openai/mcpfs",
+          "published": "2026-12-09",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "e8d5788cd8e1e77168d1697ce584cc2a",
+          "title": "同一句提示词实测 10 个 AI 视频模型：最贵的不一定最像",
+          "content": "开发者用同一句“厨房喝冷萃”的 UGC 广告提示词，实测 10 个视频模型各出一条 720p 带声片段。Seedance 2.5 约 1.17 美元、HappyHorse 1.1 约 0.70 美元、Kling 3.0 约 0.71 美元、MiniMax H3 仅 0.30 美元；Veo 3.1 四秒最贵 1.60 美元，Veo 3.1 Lite 四秒只要 0.20 美元。结论：贵不等于像。",
+          "quote": "一分钱一分货？视频模型说未必吧",
+          "source": "Dev.to",
+          "url": "https://dev.to/hermoso/10-ai-video-models-one-prompt-what-each-clip-cost-and-how-it-looked-adf",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "b442fd498d0e2815e363c6140bded9f9",
+          "title": "NeDO：把布料仿真交给无监督神经求解器，单卡 4090 快于实时",
+          "content": "大连理工与 NVIDIA 提出 NeDO，用无监督学习训练可迭代的布料仿真求解器，直接把隐式欧拉的增量势能当损失，无需教师求解器或仿真数据。单张 RTX 4090 训练仅 98 分钟，在 4.5 万三角面的双层服装上快于实时；相同墙钟时间下残差比 VBD 低两个数量级、比牛顿法低四个数量级，还能零微调泛化到多层服装、机器人操作与体积人体。",
+          "quote": "物理引擎卷到头，开始让神经网络解方程",
+          "source": "Hacker News",
+          "url": "https://zhoujingyu.com/nedo/",
+          "published": "2026-12-09",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "8e50fb4fea9bef623fe1d573d8fd7109",
+          "title": "Seoul Drive Model：把首尔街道和车流一起变成可编程世界",
+          "content": "NAVER AI Lab 提出 Seoul Drive Model，把城市级交通仿真与视频生成耦合：LLM 服务端 agent 将自然语言 what-if 请求转成可执行程序并按仿真结果自我修正，客户端 agent 只凭观察驾驶周边车辆，视频生成器再按仿真状态渲染任意车辆、任意时刻的视角。它不只还原街道外观，还能回答救护车驶来时司机如何让行这类真实交通问题。",
+          "quote": "世界模型终于不只长得像，还开始堵车",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.11222",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "36c5431400a3e0ee4eac808e82a6359a",
+          "title": "LoopMax：给循环 Transformer 做激进推测解码，提速 9.9 倍",
+          "content": "新加坡国立大学提出 LoopMax，专为循环 Transformer 设计的推测解码框架：复用目标模型预训练权重与末轮前缀 KV 缓存，在浅层并行起草多个 token，再跨循环深度做一次全深度验证，显著提高平均接受长度。在三个循环模型、七个基准上平均把自回归解码加速 9.9 倍，达到 DFla 等基线加速比的 1.9 倍。",
+          "quote": "循环省参数，推测省时间，算盘打得精",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.11533",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "e6d40351cc2a9dbc5e98c13baa1a7305",
+          "title": "MiniMax-M4 开源：2.74 万亿参数 MoE，KV 缓存直接扔进 SSD",
+          "content": "MiniMax 开源原生多模态 MoE 模型 MiniMax-M4：总参数 2.74 万亿、每 token 激活 660 亿，支持 100 万 token 上下文。为绕开不同硬件的 HBM 容量瓶颈，它用 MSA2 稀疏注意力配合 MFlashKV，把运行时 KV 缓存直接卸载到 SSD 且不牺牲延迟；训练上先横向在多集群培养领域专家，再用多教师在线策略蒸馏合并成一个统一模型。",
+          "quote": "参数两万七千亿，激活只挑六百六十亿",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.11484",
+          "published": "2026-12-09",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "25efa46c51b2d5e3549d0a3675300e9d",
+          "title": "ReEmbody：机器人换本体不用重采数据，成功率 78%–85%",
+          "content": "北大团队提出 ReEmbody，把已有机器人演示数据零样本迁移到新本体，无需为新机器人采集任务数据。方法先用源数据回放提取接触与时间证据，再由 LLM agent 生成带目标抓取与运动方式的控制器，并通过实测反馈迭代；合格执行被渲染成目标视角观测，用于策略微调。两台异构真实机器人、三项任务上平均成功率达 78.3%–85.0%。",
+          "quote": "换台机器人，数据不用重采自己搬家",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.11007",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "c9f57de56743a2ce46e0167ba49a4628",
+          "title": "开源 AlphaWorlds：用合成市场和隐藏真值，测 AI Agent 能否找到真信号",
+          "content": "V2EX 用户开源 AlphaWorlds（MIT 协议）：针对量化因子探索里“样本内好看、样本外噪声”的老问题，提供本地可复现的纯合成与半合成市场生成器、无前视泄漏的 JSON-AST 因果因子 DSL，以及校准与评分器。项目含 FastAPI 后端、PostgreSQL 任务队列、Remote MCP 服务与 gVisor 沙箱，把“有没有真实信号”和“能不能过盲评”拆开验证。",
+          "quote": "先骗过模拟盘，再谈真金白银不迟",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1263153",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "aab698177d58167b9fb48a470784df99",
+          "title": "Multiverse 把 π0.5 压成 1.5B 的 Ash：机器人模型终于能跑在边缘盒子上",
+          "content": "Multiverse Computing 把 36.2 亿参数的机器人 VLA 模型 π0.5 压小约 60%，做出 Ash-Droid 与 Ash-Libero 两版。Droid 版仅 15.1 亿参数，MolmoSpaces 九任务均值 30.8%，比原版高 10.2 分；RoboLab 120 任务成功率 41.8%。推理少 40%–50%、显存减半，原版爆内存的边缘设备也能跑。",
+          "quote": "压缩 60% 还更强，参数多不等于脑子好",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published": "2026-12-09",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "de3271ef669194d1811add4f27697c17",
+          "title": "EVA-Bench 扩成 9 语种：英文第一的语音 Agent，换个语言就现原形",
+          "content": "ServiceNow 把企业语音 Agent 评测集 EVA-Bench 扩成 EVA-Multilingual：同一批 213 个企业场景覆盖英语加另外 8 种语言，用 6 套语音系统实测。结论不太好看——英文榜单的排名换到别的语言就不成立，部分语言明显更难，没有任何系统能全语种稳定；字母与数字同音、英文产品名被改写这类细节都能让 Agent 翻车。",
+          "quote": "英文榜单第一，换个语言就现原形",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "1d81f83e24e18414ba7402fa7e89e430",
+          "title": "Voice Code Bench 进 Open ASR 榜：词错率一样，账号照样记错",
+          "content": "Hugging Face 开放 ASR 排行榜新增 Voice Code Bench：300 段真人录制的英文办公语音、1482 个标注实体，包含命令行参数、文件路径、邮箱、电话和金额，用 Entity Match 衡量关键值有没有被完整保留。两套模型词错率都在 10% 左右，实体匹配率却差 8.5 个百分点——WER 漂亮不代表它记对了你的会员号。",
+          "quote": "词错率一样好看，账号照样给你记错",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/voice-code-bench",
+          "published": "2026-12-09",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "9a0752ca76ac5c85332af7f8be511e87",
+          "title": "Hugging Face Hub 轮换 SSH 密钥，顺手把后量子加密上了",
+          "content": "Hugging Face Hub 开始轮换 SSH 主机密钥，并在新密钥集里加入后量子主机密钥，用户也可选用后量子 SSH 密钥；密钥交换用混合后量子方案，RSA、Ed25519、ECDSA 老密钥继续可用。受影响的是用 SSH 访问仓库或 CI 的人：known_hosts 里的旧指纹会触发 REMOTE HOST IDENTIFICATION HAS CHANGED 警告，需先装官方新密钥。",
+          "quote": "量子计算机还没来，SSH 密钥先换了",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "8de91f4a3b220d32bae8a81feca99446",
+          "title": "PaddleOCR-VL-1.8 发布：四套文档基准综合分第一，A100 并发 160 还更准",
+          "content": "百度飞桨更新 PaddleOCR-VL-1.8：保留两阶段框架与 0.9B 视觉语言识别模型，换上 PP-DocLayoutV4 处理拍照、形变文档的版面与阅读顺序，并重建长尾文字识别数据。官方称在四套公开文档解析基准上综合分超过所有专用 OCR 与通用多模态模型，单张 A100、并发 160 时吞吐与精度同样领先。",
+          "quote": "OCR 卷到最后，拼的是版面和长尾字",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "22091f8b204475820c2655a346585aaf",
+          "title": "港大开源 Game-Anything：把任何知识点变成能玩的浏览器游戏",
+          "content": "港大数据智能实验室开源 Game-Anything：把想学的知识点描述给 AI 编程助手，它生成浏览器小游戏，胜负规则本身就编码了概念，靠决策和即时反馈来学。项目提供 ga 命令行工具、Agent API 与 GameHub 上 16 个首发游戏，MIT 许可，12 月 6 日首次发布，两天多涨到 3.4k star。",
+          "quote": "寓教于乐这事，被 agent 做成了流水线",
+          "source": "GitHub Trending",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "8da020da6a323495c3ecbc46390ff078",
+          "title": "MiniMax 开源 MFlashKV：GPU kernel 直接读写 NVMe 上的 KV 缓存",
+          "content": "MiniMax 开源 MFlashKV：让加速器 kernel 直接读写 NVMe SSD 上的 4 KiB 块，每个 IoLink 独占一对 NVMe 队列，提交与完成两阶段跑在同一条 stream 上。支持 NVIDIA CUDA（经 DOCA GPUNetIO 走 RoCEv2）和昇腾 950 AIV 两条路径，把 KV 缓存从显存挪到 SSD，MIT 许可，5 天 2.2k star。",
+          "quote": "显存不够？把 KV 缓存扔进 SSD",
+          "source": "GitHub Trending",
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "published": "2026-12-09",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "4663b8c3b4a820809222d541434a37c4",
+          "title": "1.7 MB 的纯 Rust 建模引擎 Sculta：替掉 953 MB 的 headless Blender",
+          "content": "Sculta 用约 1.7 MB 的纯 Rust 单文件替掉 953 MB 的 headless Blender，专给 AI Agent 做三维建模：自带声明式管道语言、语义化边面选择器、严格流形布尔运算、事务快照和零 GPU 渲染器。冷启动加导出 GLB 从 1306 毫秒降到 15 毫秒，12 个模型平均省 3.49 倍 token，通过率 95.5% 起，还能当 MCP server 用。",
+          "quote": "953 MB 的 Blender，被 1.7 MB 干掉",
+          "source": "GitHub Trending",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "published": "2026-12-09",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "6ed8b8bf496336ad4b218007bdda0e78",
+          "title": "tela：给 MiniMax-H3 写的零 Python 推理引擎，54B 模型压进 3 GB 显存",
+          "content": "tela 是给 MiniMax-H3 写的零 Python 推理引擎：单个 C++20/CUDA 二进制，跑文生视频、图生视频、音频和 16.8 MP 静帧。RTX 4090 上冷启动比 ComfyUI 0.45 快 2.7–4 倍，推理快 1.38–1.6 倍；靠 roofline 显存流式加载与 NVMe 分片，整个 54B 栈压在 2.82 GiB 显存内跑完，不用再拖节点图。",
+          "quote": "节点图拖半天，人家一个二进制跑完",
+          "source": "GitHub Trending",
+          "url": "https://github.com/sfumato-ai/tela",
+          "published": "2026-12-09",
+          "direction": "研究/论文"
+        }
+      ]
+    }
+  }
+}
