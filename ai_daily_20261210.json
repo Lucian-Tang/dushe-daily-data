@@ -1,0 +1,169 @@
+[
+  {
+    "title": "Google 发布 Nano Banana 3：选中物体单独改，其余画面不动",
+    "source": "Hacker News",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "content": "Google 12 月 8 日发布 Nano Banana 3，主打精准可控的图像编辑：可单独选中画面里的任意物体修改，其余场景保持不变；支持透明背景、最高 8K 放大、按十六进制色值精确换色，以及多轮对话中保持人物与版式一致。即日起在 Gemini App、Google AI Studio、Gemini API 及 Adobe、Figma 等工具中上线。",
+    "quote": "修图不用重画，抠图党先失业一半",
+    "published": "2026-12-10",
+    "uid": "ff3d671b2afcac863929971a9c2b0169"
+  },
+  {
+    "title": "OpenRouter 年度报告：Agent 吃掉 79% token，人类聊天成零头",
+    "source": "Hacker News",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "content": "OpenRouter 发布《State of AI 2026》：平台全年处理 3.1 千万亿 token，2026 年 11 月最后一周达 250 万亿，而 2025 年 12 月初仅 5.4 万亿。Agent 请求已占 79% token，单次平均 8.62 万 token，是人类的 24 倍；开源权重模型拿下 73%–78% token，但闭源模型仍拿走约四分之三支出。",
+    "quote": "人类聊天是零头，Agent 才是吞金兽",
+    "published": "2026-12-10",
+    "uid": "cd91faae6209e4a6bbd0863df7e8e497"
+  },
+  {
+    "title": "Theta：首个直接以神经网络权重为数据的 3B 基座模型",
+    "source": "Hacker News",
+    "url": "https://weightspacelabs.ai/theta/",
+    "content": "Weight Space Labs 发布 Theta：首个直接以神经网络权重为数据的 3B 基座模型。它从 320 万个开源模型中精选 5 万个、共 170B 权重 token 训练，可把网络编码进平滑可微潜空间再解码回权重。ResNet-50 压缩 2 倍后 top-1 为 60.4%，精修 10 步升到 67.4%；CIFAR-10 小 CNN 用比 Adam 少 2.8 倍步数达到 66%。",
+    "quote": "以后训练模型，可能只是在 latent 里挪两步",
+    "published": "2026-12-10",
+    "uid": "99d77236b46f29ff7cf6ac648edd47e3"
+  },
+  {
+    "title": "【前沿论文】Armil：让模型改自己的基建，但每版都要过数值体检",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.11567",
+    "content": "Armil 提出可验证递归自我改进（VRSI）：自托管优化器可改进自己的执行栈，但每个新版本必须先通过独立算子 Aritheia 的数值验证才能上线，防止聚合指标掩盖静默数值错误。实测 DeepSeek V4.1 Flash 在 8 卡集群上自主迭代 11 个版本，保持 100 万上下文，吞吐从每分钟 75.4 提升到 766.5 个正确答案（10.17 倍），重放时间降 88.5%。",
+    "quote": "自己改自己可以，先过完体检再说",
+    "published": "2026-12-10",
+    "uid": "31a6f4dc3b656242ee7e13ef03e9f26c"
+  },
+  {
+    "title": "【前沿论文】RSI-Exam 1.0：80 道隐藏题考 AI 会不会真进步",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.12838",
+    "content": "RSI-Exam 1.0 用 80 个可执行研究任务测「递归自我改进」：6 个领域、35 个公开题、45 个隐藏题，每题给 agent 最多 12 小时改进一个已能跑的方法，再用隐藏输入验证提升是否真的泛化。题目由 50 家机构 130 多位专家贡献，起始分 0、参考解 60、上限 100。19 套模型-框架组合中，GPT-6.2 Astra 配 Codex 最高仅 48.7 分。",
+    "quote": "会跑不算本事，换个输入不崩才行",
+    "published": "2026-12-10",
+    "uid": "d39f4126d1aafd209c5ee81c6b782949"
+  },
+  {
+    "title": "【前沿论文】边想边说：27B 全双工语音模型先开口、后下结论",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.12517",
+    "content": "Sophon-Realtime v2 把新闻主播与制片人的分工塞进一个 27B 全双工语音模型：单卡运行，一边判断用户是否说完，一边在内部推理，再按从句逐步开口。其承诺策略允许主播先铺垫，但在制片人给出依据前不说结论和数字。1000 道 Big Bench Audio 上，口语答案准确率从 83.1% 升到 97.6%，撤回率从 11.6% 降到 2.2%，只多 0.34 秒首音延迟。",
+    "quote": "先开口后思考，终于不用把话吞回去",
+    "published": "2026-12-10",
+    "uid": "f11329b946d5e36278e9c75ef7a871ae"
+  },
+  {
+    "title": "【前沿论文】MetroMesh：几张稀疏航拍图，生成整座城市网格",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.13005",
+    "content": "MetroMesh 从稀疏航拍视图生成城市级网格：先按重叠分块生成体素占用，再在占用体素内生成带纹理网格，最后拼成完整城市。核心的掩码体素补全让模型从可见 token 恢复被高楼遮住的区域，几何锚定捷径把观测几何喂给解码器。在三座训练中未见的城市、极稀疏设置下，倒角距离比最佳基线低 26%–66%，蒸馏版比 2DGS 快 1.2–2.0 倍。",
+    "quote": "几张航拍图，就把整座城糊出来了",
+    "published": "2026-12-10",
+    "uid": "f0c243589b1fd598209b530dda799c7b"
+  },
+  {
+    "title": "【前沿论文】EdenLive：游戏引擎管世界状态，AI 只管实时渲染",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.11880",
+    "content": "EdenLive 是面向交互应用的实时生成式视频渲染器：输入可以是代码 agent 或游戏引擎生成的简化代理视频，也可以是实拍视频，再加目标首帧和文本提示。它把世界状态交给上游程序维护，自己只负责把参考视频渲染成精细画面，从而让状态可检查、可修改、可测试。模型用视觉编码器统一不同几何粒度的参考，再蒸馏成少步分块自回归模型以实现流式生成。",
+    "quote": "游戏引擎管逻辑，AI 只管把画面拍好看",
+    "published": "2026-12-10",
+    "uid": "89e8a203fccb3427159cb278b4bb1ab8"
+  },
+  {
+    "title": "IBM 开源 CUGA：给 agent 装上耳朵和嘴，没人提问也会自己醒来干活",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "content": "IBM 开源 agent 框架 CUGA 补上事件与通道两层：事件层支持 CRON、42 个内置 PUSH 触发器和 webhook、POLL 轮询，通道层把结果发进 Discord、Slack、Telegram、WhatsApp。示例 GitHub Watcher 只读仓库，无变化时 1.5 秒查完且不调模型；agent 只有三个 YAML 加一个小工具。",
+    "quote": "agent 不该只在聊天框里等指令",
+    "published": "2026-12-10",
+    "uid": "823a1f35c5dbaea0fe34941c7252a7e6"
+  },
+  {
+    "title": "recall-eval 开源：676 道题专治「agent 记忆看起来能用」",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "content": "Hugging Face 开源 recall-eval：676 道题、6 套真实编码 agent 会话、英中葡三语，覆盖 funes、pi、SWE-chat 与 ShareGPT。问题刻意不复述答案，且与金标消息不共享四个连续词，只能靠检索历史作答。自带零依赖打分器和 BM25 基线：pi 会话集 hit@1 为 38、found@8 为 87，MRR 0.543。",
+    "quote": "记忆工具行不行，不能只报命中率",
+    "published": "2026-12-10",
+    "uid": "0c444d2783b1add8dc4bfeb7ba4e4b35"
+  },
+  {
+    "title": "Ai2 发布 SPECTER3：32000 token 全文嵌入，顺手把专利检索也吃了",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "content": "Ai2 发布 SPECTER3 科学文献与专利嵌入模型家族，含 270M、0.6B、4B 等四个尺寸，同时开放 SPECTER-Bench 数据集与评测代码。上下文从 SPECTER2 的 512 token 提升到 32000，用任务指令取代适配器，并首次把专利纳入训练；训练信号来自引用、点击、被引段落等真实检索反馈。前代下载量已超 1200 万次。",
+    "quote": "只读 512 token 的嵌入模型，早该换了",
+    "published": "2026-12-10",
+    "uid": "8d5e00338e0e72ac199c3eecf3375d1c"
+  },
+  {
+    "title": "Qwen4-35B-A3B 上架：350 亿总参数只激活 38 亿，100 万上下文",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/qwen4",
+    "content": "阿里 Qwen4-35B-A3B 上架 Hugging Face：原生多模态 MoE，256 个路由专家、约 350 亿总参数、每 token 激活 38 亿，另有 205 亿逐层 n-gram 嵌入，总计约 560 亿；支持文本、图像、视频输入与 100 万 token 上下文，Apache-2.0。transformers、llama.cpp、vLLM、SGLang、MLX 均已支持。",
+    "quote": "350 亿参数只激活 38 亿，卷的是稀疏",
+    "published": "2026-12-10",
+    "uid": "b41f08f488b637f02a568688c7ffd5e9"
+  },
+  {
+    "title": "VisionPsy2：850M 端侧视觉模型，26 项基准平均 69.3 分压着 4B 打",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "content": "Tether AI 发布端侧视觉模型 VisionPsy2。850M 版在 26 个多模态基准平均 69.30 分，自称 4B 以下最强，手机上用 1.2GB 内存、4 秒内作答；490M 版靠深度、MLP 宽度与词表裁剪砍掉 Qwen3.5-0.8B 的 44% 参数，得分反而从 59.70 升到 60.98。两版均为 Apache-2.0 并放出 GGUF。",
+    "quote": "850M 压着 4B 打，端侧开始内卷",
+    "published": "2026-12-10",
+    "uid": "0ac63e0ae002c43420f679cc895dd461"
+  },
+  {
+    "title": "Hugging Face 秋季开源报告：开源只落后闭源几个月，价格差一个零",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "content": "Hugging Face 秋季开源报告：平台已有 300 万模型、100 万数据集、150 万 Space，十个月新增约 200 万仓库。Qwen3.8-27B 首月 1.3 万赞创纪录；GLM-5.2 在 Design Arena 超过 Claude Fable 5，输出价每百万 4.4 美元对 50 美元；DeepSWE 上 GLM-5.3 与 Kimi K3 解 69%。",
+    "quote": "开源只差几个月，价格却差一个零",
+    "published": "2026-12-10",
+    "uid": "192e97361d7c894c072d5bb037dc389c"
+  },
+  {
+    "title": "Unsloth 变成桌面应用：一个界面跑模型、训模型、接 coding agent",
+    "source": "GitHub Trending",
+    "url": "https://github.com/unslothai/unsloth",
+    "content": "Unsloth 从训练库长成桌面应用：Windows、macOS、Linux 原生安装包，一个界面里跑和训 LLM、扩散、决策、嵌入、音频模型，支持 GGUF、MLX、NVFP4、FP8，覆盖 Qwen4、DeepSeek-V4、Gemma 4。可把本地模型接进 Claude Code、Codex 与 MCP 做工具调用，也能让模型操作桌面。Apache-2.0，8.2 万 star。",
+    "quote": "训练框架改行做桌面应用，还挺顺",
+    "published": "2026-12-10",
+    "uid": "4242e51e337ac7d2b441ce2b2791926d"
+  },
+  {
+    "title": "context-mode：把工具输出挡在上下文外，中位数省 99.4%",
+    "source": "GitHub Trending",
+    "url": "https://github.com/mksglu/context-mode",
+    "content": "context-mode 是给 11 种编码 agent 用的本地插件：把读文件、跑命令、抓网页的原始输出留在沙箱，全文进本机 SQLite FTS5 索引，只把 agent 要的那段回填上下文。官方 36 组基准里，10KB 以上输出的回填中位数比原文小 99.4%；一次完整会话从 1015.5KB 压到 3.7KB。零遥测，3.5 万 star。",
+    "quote": "上下文省 99%，账单也跟着省",
+    "published": "2026-12-10",
+    "uid": "1bcf0237559db521129d10a8e1776196"
+  },
+  {
+    "title": "LangBot：一套代码把 agent 接进十个 IM 平台",
+    "source": "GitHub Trending",
+    "url": "https://github.com/langbot-app/LangBot",
+    "content": "LangBot 是开源的多平台 IM 机器人平台：一套代码接 Discord、Telegram、Slack、LINE、QQ、微信、企业微信、飞书、钉钉、KOOK，内置多轮对话、工具调用、多模态、流式输出和 RAG 知识库，并能对接 Dify、Coze、n8n、Langflow。带权限控制、限流、敏感词过滤和监控。Apache-2.0，2 万 star。",
+    "quote": "接十个 IM 平台，一套代码够了",
+    "published": "2026-12-10",
+    "uid": "3b662f9e64a3e51bf44e3760c72e95d6"
+  },
+  {
+    "title": "Locally Uncensored：聊天、画图、生成视频、写代码塞进一个本地 App",
+    "source": "GitHub Trending",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "content": "Locally Uncensored 把本地 AI 塞进一个桌面应用：聊天、编码 agent、图像和视频生成同窗，装完选模型就能用，不需要 Docker、终端或配置文件。聊天 8GB 内存可跑，图像建议 6-8GB 显存，大视频模型要 12GB 以上；显存不够可切到按量付费的云 GPU。AGPL-3.0，Windows、macOS、Linux、Android 均有安装包。",
+    "quote": "本地 AI 终于不用碰终端和 Docker",
+    "published": "2026-12-10",
+    "uid": "7d21b207d76171966501a32114f49df4"
+  }
+]
