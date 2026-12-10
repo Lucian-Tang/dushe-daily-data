@@ -1,0 +1,169 @@
+[
+  {
+    "title": "Meta 一个模型读五种脑信号：EEG、MEG、fMRI 全包了",
+    "source": "Hacker News",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "content": "Meta 开源 Universal Brain Model，用同一个基础模型处理 EEG、MEG、颅内 EEG、fMRI 和 fNIRS 五种脑信号，各设备经独立输入层切成 token。模型在 11.3 万小时记录上预训练，通过重建被遮挡的脑信号、预测对应文字/语音/图像/视频学习表征；在 NeuralBench 的 74 项任务、60 个模型对比中，每一类设备都排第一，性能随模型规模继续上涨。",
+    "quote": "脑子只有一个，模型也终于只用一个",
+    "published": "2026-12-11",
+    "uid": "3e8e64fb9c83cc30328a9512d51c80da"
+  },
+  {
+    "title": "【前沿论文】31 个视觉模型看脸：情绪能读，心率基本靠猜",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.13820",
+    "content": "新基准 PsyPhys-Bench 用 21 个公开数据集、10110 道题，同时考面部表情与心率、呼吸等生理信号。31 个视觉语言模型对情绪、睁眼判断明显高于随机，但生理估计与接触式传感器几乎不相关（r≤0.17），模型规模和思考模式都救不了。把心率直接写成文字后，三个大模型又能判断刚运动过，说明问题卡在视觉编码器丢了微弱肤色变化。",
+    "quote": "看表情挺准，一量脉搏就只剩瞎蒙",
+    "published": "2026-12-11",
+    "uid": "e789a78fd78d5bdfcba8f41ebaebb809"
+  },
+  {
+    "title": "【前沿论文】腾讯全模态嵌入：0.9B 小模型也敢压大个子",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.15097",
+    "content": "腾讯发布 WeMM-Embedding-Omni 系列，覆盖 0.9B 到 35B-A3B，支持文本、图像、视觉文档、纯音频、原生音视频以及任意交错输入，输出维度可调。三阶段训练结合大规模全模态对齐与多教师蒸馏，把闭集决策任务也塞进同一个双编码器。35B-A3B 在 MMEB-v3 拿到 65.4，音频与音视频基准比现有基线高近 10 分，0.9B 版本也超过多数更大模型。",
+    "quote": "小模型上了桌，大模型开始尴尬了",
+    "published": "2026-12-11",
+    "uid": "3c4cbf11e675272098d35181c7f78b0d"
+  },
+  {
+    "title": "【前沿论文】让 AI 上台做光学实验，最强模型只过一半",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.13082",
+    "content": "智源等提出 OpticsLab，用四层前向物理引擎模拟桌面光学，注入加工公差、支架偏移、执行器回差、热漂移、探测器噪声和不可逆损伤六类真实缺陷，覆盖 20 个实验主题，答案由隐藏物理状态确定性判分。光学专家审过的流程能解 92%–100% 的题；18 个闭源与开源模型中，最强的 Claude Opus-5.5 在严格校准下也只过约一半，最难题从零搭装置直接零分。",
+    "quote": "论文写得再漂亮，上台手一抖就废",
+    "published": "2026-12-11",
+    "uid": "336593b6d3e9512a028b234b1ecdb629"
+  },
+  {
+    "title": "【前沿论文】两个 token 表示一个物体，字节把分割塞进语言模型",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.14240",
+    "content": "字节跳动 SAMTok-v2 用灵活提示把点、框、掩码统一映射成两个离散 token，让不改结构的多模态大模型通过下一 token 预测学会区域理解与掩码生成。团队构建 DenseWorld-v2，为 1120 万张 SA-1B 图像补上物体掩码和密集描述；再经专家冷启动与多教师在线蒸馏融合分割、区域描述、稠密描述和 VQA。4B 模型在 GRES 达 79.5 gIoU，DGC 召回 65.5。",
+    "quote": "两个 token 认一个物体，参数省着花",
+    "published": "2026-12-11",
+    "uid": "080dbcb81bb22a54c53f5a298e2f4b48"
+  },
+  {
+    "title": "【前沿论文】只给行为说明书，让编程 Agent 从空目录造仓库",
+    "source": "HuggingFace Papers",
+    "subcat": "前沿论文",
+    "url": "https://huggingface.co/papers/2612.13254",
+    "content": "Spec2Repo 把「从零造软件」变成可判分基准：只给行为规格和空工作区，Agent 自行决定模块布局和设计，覆盖 5 种语言、150 个任务、16597 个测试，按公共接口逐项验证，并拆成 1962 项能力。结果显示最强模型通过 73.2% 的受测能力，但完整解出的任务只有 8.7%，组件交接处仍是主要失分点。",
+    "quote": "能写函数不算本事，拼成仓库才算",
+    "published": "2026-12-11",
+    "uid": "900832debaa499a5b0e897ac302cd9a1"
+  },
+  {
+    "title": "Qwen4 塞进笔记本：LiteRT-LM 单文件跑 100 万上下文",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+    "content": "Google 的 LiteRT-LM 让 Qwen4-35B-A3B 在笔记本上跑起来：单个 .litertlm 文件通吃 Mac、Windows、Linux，默认 256K 上下文、最高 100 万 token 且能塞进 36GB 内存的 Mac；支持图像理解与工具调用，还能起一个本地 OpenAI 兼容端点（9379 端口），直接接 Antigravity SDK 或 Open WebUI。",
+    "quote": "百万上下文塞进笔记本，云厂商要少赚了",
+    "published": "2026-12-11",
+    "uid": "4f7f68921fafd6445aafed75e14de658"
+  },
+  {
+    "title": "37.9GB 单文件跑在纯 CPU：35B 推理模型缩掉三分之二",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/FINAL-Bench/a-35b-reasoning-model-that-answers-on-a-plain-cpu",
+    "content": "FINAL-Bench 把 GPQA Diamond 拿 88.89 分的 Darwin-35B-ZTC-ColdWeight 压成 37.9GB GGUF，缩小 66%，无 GPU 也能跑。公开 Space 用 8 线程 CPU、32GB 内存实测：首 token 1.3 秒、13.1 tok/s；文件比内存还大，靠 MoE 只唤醒约 3B 参数、其余专家留在 SSD 按需读取。",
+    "quote": "37.9GB 塞进 CPU，显卡厂沉默了",
+    "published": "2026-12-11",
+    "uid": "4a4cb457396b099567fbcdbb685add20"
+  },
+  {
+    "title": "Darwin-35B 学会自我怀疑：只给不确定的题加算力",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight",
+    "content": "VIDRAFT 的 Darwin-35B-ZTC-ColdWeight 基于 Qwen4-35B-A3B，只进化 130 个注意力张量，专家与路由不动。ZTC 从内部状态读出置信度，约 0.11 秒、不生成额外 token，再只对不确定的 67/198 道题加算力，GPQA Diamond 从 86.9 提到 88.89；韩语推理 token 少 17%-25%。",
+    "quote": "该想的时候才想，这才叫真省算力",
+    "published": "2026-12-11",
+    "uid": "5fd738c81cdb501daee56af7e48d79d6"
+  },
+  {
+    "title": "5500 美元悬赏攻破 agent 安全内核，漏洞清单全公开",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/FINAL-Bench/try-to-break-an-ai-agents-security-kernel",
+    "content": "FINAL-Bench 办了一场公开红队赛，悬赏 5500 美元攻破 AI agent 的安全内核 ViKernel，还配免费扫描器，一分钟就能给自己的模型打分。文章公开了已收到的漏洞类型与修复方式：桌面版既是防火墙也是安全操作系统，官方把红队、扫描器、运行时三件套串成一条防线。",
+    "quote": "agent 的安全，不能靠提示词祈祷",
+    "published": "2026-12-11",
+    "uid": "fa20144ac086414102a74d127824dc8a"
+  },
+  {
+    "title": "200 美元训 gpt-oss-20b 管家：会开门，也学会先问一句",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/rick00767/homeguard",
+    "content": "两个人花 200 美元 Modal 额度，用 GRPO Halo 在两张 B200 上训 gpt-oss-20b 300 步，教它安全操作 Home Assistant。环境与官方 2026.12.0 在 1521/1521 项自动化检查上一致；未见过的房子里任务成功率从 40% 升到 61%，安全违规从 2.9% 降到 0.9%，代价是 ARC-Challenge 从 96% 掉到 86.8%。",
+    "quote": "会开门的模型，先学会问一句再动手",
+    "published": "2026-12-11",
+    "uid": "df4a5c5c81d9c17717c7aa2974a8c938"
+  },
+  {
+    "title": "Tether 开源 TranscribePsy2：25 种语言全压 Parakeet",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "content": "Tether AI Research 发布 TranscribePsy2 语音识别家族：0.6B 版覆盖 25 种欧洲语言，在 Open ASR Leaderboard 全部 25 个测试集上超过 NVIDIA Parakeet-TDT-0.6B-v3，英语错误少 19%；254M 小模型覆盖 8 种语言。两者都有 16bit 到 4bit 的 GGUF，可在手机、笔记本上离线跑。",
+    "quote": "语音识别卷到手机，还要什么云端",
+    "published": "2026-12-11",
+    "uid": "97b2d5c69774ee9c3fe1393c617519e6"
+  },
+  {
+    "title": "Phonon TTS 扩到 15 种语言：40M 参数在浏览器里开口",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "content": "gradium 的端侧 TTS Phonon 新增阿拉伯语、日语、韩语等 10 种语言，总数达 15 种，模型下载已破百万。每个语言约 40M 参数，可在手机、笔记本甚至浏览器标签里用 CPU 运行；盲测中九种语言 78%-97% 的票投给它，MacBook M5 Pro 单核生成速度约为实时的 35 倍。",
+    "quote": "40M 参数开口，云端 TTS 有点贵",
+    "published": "2026-12-11",
+    "uid": "5274b539b7c4f8c30eb5c3f3ea7ec3ce"
+  },
+  {
+    "title": "下一代 Olmo 借 3072 块 TPU：72.6B MoE、算力省七成",
+    "source": "HuggingFace Blog",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "content": "Ai2 在 NeurIPS 放出下一代 Olmo 结果：72.6B 总参数、每 token 激活 4.1B 的 MoE，用 3072 块 Cloud TPU v4、17.8 天预训练 14 万亿 token。初步评测与 Olmo 3 32B 持平或更好，训练算力少约 70%；架构、Dolma 数据与配方由 Ai2 负责，Google Cloud 提供 TPU 与 JAX/MaxText 协同设计。",
+    "quote": "开源模型换 TPU，照样能打能省",
+    "published": "2026-12-11",
+    "uid": "705a57f97bcd4576f68d3ab0e13236a2"
+  },
+  {
+    "title": "Salesforce 开源 sf-skills：把 Apex、Flow 全拆成 agent 技能",
+    "source": "GitHub Trending",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "content": "Salesforce 开源 sf-skills：把 Apex、Flow、SOQL、LWC、权限集、对象字段等开发流程拆成可执行 skill 与插件，另带示例应用，给 Agentforce Vibes 和任何支持 skills 的 AI 工具用。配 Claude Code、Codex 插件清单，从一句自然语言需求生成并部署 Lightning 应用到 Salesforce，仓库明确标注仍在快速演进。",
+    "quote": "大厂也开始给 agent 发说明书了",
+    "published": "2026-12-11",
+    "uid": "a12a554de577051ff115b2fdd52e6c40"
+  },
+  {
+    "title": "Nous 开源 Hermes Agent：会自己造技能、记性还越用越好",
+    "source": "GitHub Trending",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "content": "Nous Research 开源 Hermes Agent：自带学习闭环，会从经验里创建技能、在使用中改进、主动提醒自己存知识，还能检索历史会话、跨会话建模用户。单网关接入 Telegram、Discord、Slack、WhatsApp、Signal 和 CLI，支持语音转写与定时任务；可跑在 5 美元 VPS、GPU 集群或无服务器环境，模型随意切换。",
+    "quote": "会自己长本事的 agent，才叫 agent",
+    "published": "2026-12-11",
+    "uid": "978e35c607178533f1fd8aa67a68a1a7"
+  },
+  {
+    "title": "World Monitor：开源全球情报面板，31 国动荡指数实时看",
+    "source": "GitHub Trending",
+    "url": "https://github.com/koala73/worldmonitor",
+    "content": "World Monitor 是开源实时全球情报面板：聚合新闻、地缘冲突、军事飞行、航运咽喉、市场、网络与气候数据，用 AI 生成简报。提供 Web、Tauri 桌面端、终端面板、CLI、六种语言 SDK 和 MCP server；双地图引擎（3D 地球 + WebGL 平面），内置 31 个一级国家的动荡指数，也能全本地 Ollama 运行。",
+    "quote": "把地球塞进一块面板，情报宅狂喜",
+    "published": "2026-12-11",
+    "uid": "56d33226bf40d76947bd2d1d79c17cd8"
+  },
+  {
+    "title": "MiniMax Code 开源：少 57% token 追上 Claude Code",
+    "source": "GitHub Trending",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "content": "MiniMax 开源编码 harness MiniMax Code（mcode v0.8.5）：终端 TUI、无头 CLI、TypeScript/Python SDK、ACP 服务，Bunny 多工作线协调器。报告：同一 M4 模型跑 8 个 harness、230 个任务，顶级分数接近，单任务 token 成本差近 3 倍；少 57% token 追上 Claude Code，MIT 许可。",
+    "quote": "省 token 才是真本事，别装忙",
+    "published": "2026-12-11",
+    "uid": "2e57f17a56cc726db0bf81bca14cc66f"
+  }
+]
