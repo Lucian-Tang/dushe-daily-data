@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-12",
+  "total": 17,
+  "vendors": [
+    "alibaba",
+    "anthropic",
+    "amazon",
+    "other"
+  ],
+  "models": {
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "f665a6e1b8d4e5941c89e0205c78f924",
+          "title": "【前沿论文】多 LoRA 微调不必等所有人：MintZero 拆掉 GPU 同步墙",
+          "content": "多租户同时微调 LoRA，现有系统被流水线气泡、变长序列和分片并行拖住。MintZero 抓住一个事实：主干冻结、适配器彼此独立，每张卡各跑各的。它取消 GPU 间集合通信，从对等节点读主干分片，把适配器梯度卸到主机内存异步更新；空闲卡接就绪会话的下一个 microbatch。Qwen3.5-9B 与 3.8-27B 上，吞吐最高达 FSDP2 的 5.58 倍，GPU 利用率 98.2%。",
+          "quote": "各练各的 LoRA，何必互相等",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.15016",
+          "published": "2026-12-12",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "d4262722286faa0832cdd94736ff4e77",
+          "title": "语音伴侣 Color：8.68MB 小模型专听「停顿」",
+          "content": "AI 伴侣 Color 的语音管线基于 HF speech-to-speech 框架：Silero VAD 把关，Pipecat Smart Turn v3.2 用声学特征判断一句话说完没有，ONNX 仅 8.68MB，比 LiveKit 多语言端点模型小 98%；回复由 vLLM-Omni 跑 Qwen3-TTS，再用 Charsiu 对齐音素驱动口型，全部开源权重。",
+          "quote": "听懂一句犹豫，比听懂字面难得多",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/color-speech",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "32bf340ccf771209507f0804073bcf48",
+          "title": "9B 决策模型：40.6 涨到 64.3，压到 5GB 只掉 0.3",
+          "content": "Turintech 把 Qwen3.5-9B 训成 Artemis-Decision-9B：在公开 Decision Index 的 11 万条请求上从 40.6 提到 64.3，用 8 张 H200、约 1500 GPU 小时、130 多个模型；KernelBench 上挑优化点的 lift 从 0.145 翻到 0.316。压到 5GB 以下只掉 0.3 分，方便嵌进 agent 决策。",
+          "quote": "决策也要预判，别拿 GPU 试错",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/turintech/artemis-decision",
+          "published": "2026-12-12",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "1099470033900faf8fb0ffab4076ca5e",
+          "title": "66 分钟做出无审查 Qwen4：只改 78 个张量",
+          "content": "OpenUncensored 每 30 分钟扫一次 HF，Qwen4-35B-A3B 发布 66 分钟后放出无审查权重，17 分钟后上 API。做法是定位拒绝方向，在注意力输出、共享专家与 256 个路由专家上定向编辑，只动 78 个张量；100 条有害请求拒答从 97 降到 2，MMLU 反从 70.0 升到 71.3，胡编率基本不变。",
+          "quote": "删掉一句「我不能」，只要一小时",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/OpenUncensored/qwen4-35b-a3b-uncensored",
+          "published": "2026-12-12",
+          "direction": "政策/合规"
+        }
+      ]
+    },
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "f4636e0c11615c7e918168e0e303364c",
+          "title": "欧盟 AI 办公室的操纵评估，把评测细节全公开",
+          "content": "欧委会 12 月 9 日发布《评估 AI 模型的有害操纵》，覆盖 10 类场景 19 个基准；Every Eval Ever 把其中 16 个的运行细节按统一 schema 公开，包括任务子集怎么选、重复几轮、谁当模拟用户与裁判。主测 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash，多数只给最小系统提示，不开联网与记忆。",
+          "quote": "分数不写清怎么来的，基本等于没测",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "5e65b2558606680ba97b2128505be8aa",
+          "title": "50ms 选模型：Weave Router 号称省 40-70% 成本",
+          "content": "Weave Router 是模型路由代理，兼容 Anthropic、OpenAI、Gemini 接口，按每个请求用 HMM 分类器挑模型，支持流式、工具调用与视觉。官方称每次路由决策低于 50ms，只换 endpoint 就能把成本降 40% 到 70%；可托管可自建，一条 npx 命令改写 Claude Code、Codex、Copilot、OpenCode 的配置，Apache 2.0 开源。",
+          "quote": "路由选对模型，账单立马瘦一大圈",
+          "source": "GitHub Trending",
+          "url": "https://github.com/weave-os/router",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "amazon": {
+      "displayName": "Amazon/AWS",
+      "icon": "📦",
+      "items": [
+        {
+          "uid": "831fea8e766d706bdcf6cc13a891777b",
+          "title": "PB 级数据搬家：hf-s3ream 从 S3 直灌 HF 存储桶",
+          "content": "Hugging Face 发布 hf-s3ream：把 AWS S3 桶的数据流式复制进 HF Storage Bucket，任务跑在 HF Jobs 上按分钟计费，数据不经过本地机器。最大测试跨 1170 万个文件搬了 1000 TiB，不到 6 小时完成，每 TiB 成本低于 1 美元；写入走 Xet 分块，重跑只补缺失块，支持 CLI 与网页 Space。",
+          "quote": "一千 TB 搬家，笔记本可以歇了",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "7d5ec4245dfbdaf1b6d7635b1b78c535",
+          "title": "挂了一整晚的 Agent 任务，被 Windows 自动更新重启一锅端",
+          "content": "V2EX 网友睡前给 Agent 安排了一整夜的全自动任务，期待醒来看到项目上线页面，结果开机先看到 Windows 登录界面——系统自动更新重启，把跑了一半的会话和进度全掐了。帖子拿到 33 条回复，大家吐槽桌面系统把「稳定长跑」当空气：自动更新、登录锁屏、休眠策略都能随时打断长任务。有人建议改用 Linux 小主机或云服务器，把重活挪出主力机。",
+          "quote": "AI 愿意熬夜，Windows 不同意",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1257008",
+          "published": "2026-12-12",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "63f5ee971d02ac277f82b8dc71b1edd0",
+          "title": "【前沿论文】3D 生成缺的不是模型，是「可执行的结构」：一篇综述把话挑明",
+          "content": "综述指出，现在的 3D 生成模型能做出逼真的网格、辐射场和高斯泼溅，但产物缺少可编辑、可仿真、可制造的结构。作者把「3D 编码」定义为用可执行程序表达空间与动态内容，覆盖草图、参数化 CAD、过程几何、着色器、关节物理、交互动画和世界状态转移，并梳理代码预训练、监督微调、执行反馈强化学习与多轮编码 Agent 的关系。文章收录 50 个数据集、71 个基准，指出四类让分数无法横比的因素。",
+          "quote": "模型会捏模型，却写不出一份说明书",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.17181",
+          "published": "2026-12-12",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "ddd029327a98bc87eaa260dbdc1405e9",
+          "title": "【前沿论文】Object Anchor：给每个物体发一个世界坐标锚点，视频不再变脸",
+          "content": "生成式渲染能把粗糙 3D 画面变成照片级视频，但几何条件只控制物体出现在哪，不保证跨视角、跨时间的对应关系，物体一动就容易换脸。Object Anchor 给每个物体在世界坐标里固定锚点，把实例身份和 6-DoF 相机到锚点的变换塞进旋转位置编码 InstRoPE。团队构建了 HyperScene 数据集，在 MiniMax-H3 和 Wan2.1 上验证，开源模型里一致性与跟拍达 SOTA。",
+          "quote": "给每个物体钉个锚点，总算不换脸了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.14777",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "25e29be06f90cc21c7e45a24eabbdac3",
+          "title": "【前沿论文】模型知道的比说出来的多：这篇综述专门研究「潜在知识」",
+          "content": "大模型学到的知识并不总能稳定表达：换个问法就答错，或者看图答对题却压根没用图。综述把这类在特定任务和访问条件下无法可靠调用的信息定义为「潜在知识」，梳理它如何形成、存在哪里，并与参数知识、隐式知识、蒸馏里的暗知识做区分。作者强调，行为对比只能看到答案变化，要归因于知识访问还得看每种条件提供了什么证据；探针能挖出答案里没有的信息，干预则能测试模型是否真的用了它。",
+          "quote": "不是不会，是关键时刻根本调不出来",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.17246",
+          "published": "2026-12-12",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "07fe8f11a020e9b92849e6774f9772c3",
+          "title": "【前沿论文】27B 机器人 Agent 只学仿真：代码当动作，单轮推理约 1 秒",
+          "content": "机器人 Agent 难兼顾实时与开放世界泛化。论文认为显式推理是文本动作表示的包袱：换成可执行代码，空间、时序和组合逻辑本就写在程序里。团队提出残差上下文推理 RCR，用行级注释补足代码外的上下文，做出纯仿真训练的 27B 开源 Agent。五个仿真基准上比同尺寸推理 Agent 省 18–45 倍 token，RoboTwin 2.0 成功率 57.1%，零样本可跑在没见过的真实双臂机器人上。",
+          "quote": "少想多做，让代码去当机器人的嘴",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.17172",
+          "published": "2026-12-12",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "2e7622819152eabcba61b4bbca93c5aa",
+          "title": "让 agent 开个会再投票：多烧的 token 到底值不值",
+          "content": "Hugging Face 用 60 道题、7200 次模型调用对比三种花法：一个 agent 吃满预算、四个独立投票、四个 agent 加留言板再投票。线索分散时留言板比独立投票多解 10 题，线索全员可见时多解 11 题；把留言板一关，成绩从 29 题掉到 17 题，说明 agent 既会吸收新事实，也会被提醒已有证据。",
+          "quote": "开会不产出结论，就是烧 token",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "published": "2026-12-12",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "6def0ecf69168ed247569e64f106b428",
+          "title": "Nemotron 把训练数据摊开：72 个数据集随便下",
+          "content": "NVIDIA 梳理 Nemotron 3 与 3.5 的开源数据：七个模型共 72 个 HF 数据集公开，3 Ultra 预训练约 20 万亿 token，其中 Nemotron-CC 占 9.1 万亿；RL 侧连 prompt 与环境的配比都放出，3 Ultra 七个 blend 约 33.8 万条。开放度指数拿 83 分，Mozilla 称 16 个开源模型里只有它给了训练数据。",
+          "quote": "开源开到底层训练数据，这才算数",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "167321b408e0b918bc47970e06d3383f",
+          "title": "不改权重：35B 事实题从 20 分抬到 56 分",
+          "content": "VIDRAFT 的 ColdWeight 把知识挪出模型：权重一个字节不动，只在提问时把检索到的证据一并喂进去，Darwin-35B 在 MultiLoKo 韩语 250 题上 exact-match 从 20.0 升到 56.0。作者强调这不是用检索替代推理：HotpotQA 多跳题只给金标句子，模型仍得自己串起来；管线闭源，只放了推理核心。",
+          "quote": "知识放外面，模型才不用替它背锅",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a",
+          "published": "2026-12-12",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "27db7d1f877074c60269e475c302047f",
+          "title": "MiniMax M4 背后：万卡集群上跑 agent RL",
+          "content": "MiniMax 公开 Forge V2.0：M4 训练期每天有几十个领域专家 RL 与多教师蒸馏任务并行，跑在万卡集群、3T 参数、100 万上下文规模。预测式 rollout 调度把有效吞吐提 51%；Semi-Async 配 Fast MegaEngine 把长尾轨迹推理时间砍约 60%，端到端 rollout 快 1.2 到 1.3 倍；3T 模型专家热切换压到 10 秒内。",
+          "quote": "万卡不是堆出来的，是靠调度省出来的",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "published": "2026-12-12",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "dbc76199fd7460539112fe7095d76c34",
+          "title": "Hindsight 开源 agent 记忆：不只回忆，还要会学",
+          "content": "Hindsight 是 MIT 许可的 agent 记忆系统，主打「学习」而不只是检索历史：提供 retain、recall、reflect 三种操作，以及 memory bank 与 decision model，两行代码接入，也有 MCP server 和编码 agent 集成。官方称 LongMemEval 上达 SOTA，成绩被 Virginia Tech 与华盛顿报复现。",
+          "quote": "记忆不是回放，是下次别再犯同样的错",
+          "source": "GitHub Trending",
+          "url": "https://github.com/hindsightai/hindsight",
+          "published": "2026-12-12",
+          "direction": "模型发布"
+        }
+      ]
+    }
+  }
+}
