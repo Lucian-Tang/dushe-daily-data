@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-15",
+  "total": 21,
+  "vendors": [
+    "openai",
+    "anthropic",
+    "google",
+    "microsoft",
+    "other"
+  ],
+  "models": {
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "9330cb59f16116b533fe3d4f4af18214",
+          "title": "V2EX 实测：一句提示词，Astra 几小时搭出 29 款游戏站",
+          "content": "V2EX 用户让 GPT-6.3 Astra 做网页版植物大战僵尸，模型因版权拒绝后自己重新设计角色和玩法，做出《萌芽守卫战》，还顺带完成起名、查域名、注册、部署。晚上又按美国 SEO 数据调研小游戏，并行开发扩到 29 款，加了登录、排行榜、实时对战与统计。全程用户大多只回「OK，do it」，中间还出门逛了街。",
+          "quote": "你回一句 OK，它把产品、域名、SEO 全包了",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1264258",
+          "published": "2026-12-15",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "0612639d40cd4d193831231006d7d043",
+          "title": "V2EX：笔尖识别刷屏，真是 Astra 独家绝活吗",
+          "content": "V2EX 用户质疑 GPT-6.3 Astra 的笔尖识别被吹成独家：核心不过是 agent 自主写代码调用工具，对音视频追踪轨迹、对齐帧、切声音，再结合上下文推理出结果。作者认为「agent 自主调工具加多模态推理」并不新鲜，上次 computer-use 也是同一套刷屏剧本，全网震惊仿佛只有新模型能操作电脑。",
+          "quote": "每次新模型发布，互联网都要集体失忆一次",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1264589",
+          "published": "2026-12-15",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "8feabaa8b92037193c56a30ec171b7c6",
+          "title": "开源 dtk：把抖音和 B 站收藏夹接进 ChatGPT Dot",
+          "content": "V2EX 用户开源 dtk，在原有下载工具上加了收藏夹订阅和通知 Dot 的功能。部署需要 Docker 跑主服务、数据库、下载、语音转录和 MCP Tunnel，再用 OpenAI MCP Tunnel 让 ChatGPT 访问本机服务，无需公网 IP。配置私人插件后，Dot 能订阅收藏更新，读取视频转录、关键画面和原文，再按提示词主动找你讨论。",
+          "quote": "收藏夹从此有了读心术，囤积症无处可藏",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1264649",
+          "published": "2026-12-15",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "d09a90f5a24b57cde310164a15849b34",
+          "title": "V2EX：年初还笑 AI 剪视频烧 token，现在真香了",
+          "content": "V2EX 用户自述年初认为用 AI 剪视频太浪费 token、得不偿失，如今用 GPT-6.3 Astra 剪视频却流畅得出乎意料，效果也好，甚至不需要打开剪辑软件就能完成。帖子只有几句话，却引发数十条回复，感慨 AI 迭代速度太快，年初的嘲笑成了年尾的真香。",
+          "quote": "年初笑别人烧 token，年尾自己烧得最欢",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1264289",
+          "published": "2026-12-15",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "8c28a1cd45a843c84e0ca92f84022227",
+          "title": "135M 参数小模型开源：257MB 塞进浏览器和边缘端",
+          "content": "社区发布 SLM4ALL-v1：134.5M 参数、30 层、隐藏维度 576，8K 上下文，整份权重约 257MB，采用 9 查询头 / 3 KV 头的 GQA。模型在 2026 年 12 月发布，支持 transformers、vLLM OpenAI 兼容接口、Docker Model Runner 和 Apple MLX，瞄准本地聊天、路由与边缘推理，RTX 3060 也能跑。",
+          "quote": "两百多兆的模型，笔记本终于不用起飞",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "8095b13f43ecc57e6db38e428d04bce5",
+          "title": "DeepSeek-V4.1-Flash-1214 发布：Agent 与电脑操作大升级",
+          "content": "DeepSeek 更新 V4.1-Flash-1214，改用英伟达 GPU 与昇腾 950DT 联合训练，网页、App 与 API 同步切换，价格不变。Terminal Bench 4.1 得 61.1，OSWorld V2.1 无网子集 83.3，并行工具调用减少等待时间。官方重点强化电脑操作、从零建项目与自我改进能力，可在 Codex、Claude Code 等框架调用。",
+          "quote": "国产卡加英伟达一起训，价格还没涨，同行怎么接",
+          "source": "Hacker News",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "published": "2026-12-15",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "92bf253ede9d950614a9555b3e192d1c",
+          "title": "只改 0.04% 权重就能删掉拒答，但微软的防御还在",
+          "content": "微软 Azure 研究院让 Claude Opus 5.5 直接读写模型权重，只改动 Qwen3-14B 与 Qwen3.5-27B 中 0.04%–0.39% 的参数，就移除了拒答行为，比 Heretic 消融少改数百倍。他们测试 Fool's Gold 防御：即使拒答被删，53%–96% 看似有用的有害回答仍带关键缺陷，而未设防时只有 0%–32%。",
+          "quote": "删掉「我不能」容易，答错才是真防线",
+          "source": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "published": "2026-12-15",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "b3d4f11c895e9d89a28629038e9a6789",
+          "title": "引文只支持一半，开源模型给出第三档答案",
+          "content": "针对「引用页面只支持一半说法」的场景，Rockerleo 团队用 Halo 后训练 Qwen3，把判断从支持/不支持改成支持、部分支持、不支持三档，并给出证据句编号。在 WiCE 358 条测试上，宏 F1 比基座高 0.30，与 Claude Opus 5.5、Gemini Pro 三档一致率打平；代价是误判为「支持」的比例略高。",
+          "quote": "别再逼模型二选一，世界本来就有半对",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/Rockerleo/partial-credit",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "66b44a6694b914fb5019db80570c1326",
+          "title": "AWS 托管 Claude Agent 循环：长任务不用自己写状态机",
+          "content": "AWS 推出 Claude Managed Agents for Amazon Bedrock 预览：把 agent loop、沙箱、会话状态与工具执行交给托管服务，AWS 负责运行和数据处理，工具跑在客户自己的 AWS 账户环境里。开发者只发消息、读进度，可中途打断或改方向，支持提示缓存，模型调用按 AWS 账单计费。",
+          "quote": "agent 框架的样板代码，终于有人帮你删了",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "published": "2026-12-15",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "d777991bab71f259916e541088829f5e",
+          "title": "Gemini 新版 Agent 上线：一个对话框里把杂活干完",
+          "content": "Google 在 Gemini App 推出新版 Agent 标签页，先在美、加、澳、韩四国开放。它能在同一个持续对话里主动提醒收件箱重点、整理 Google 日历、起草 Gmail 回复、上网比价，甚至打电话问商家细节；任务在后台跑，不用每次从头描述。Gemini Live 的代理能力同步推向全球 70 多种语言。",
+          "quote": "助手终于学会主动干活，不是问一句动一下",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "65007ffd2c3938eea13327ecdc3bd5e3",
+          "title": "Gemini Live 变随身助理：挂电话后继续把活干完",
+          "content": "Gemini Live 升级为能并行的语音代理：说话时同时处理多个请求，可共享摄像头或屏幕，把看到的信息整理进 Docs 和 Sheets，也能在挂断或锁屏后继续跑任务，完成后通知。Google 称过去半年 Gemini Live 日活翻倍，语音回复速度提升 30% 以上，功能在 Android 与 iOS 上免费开放。",
+          "quote": "挂了电话还在替你干活，这才叫助理",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "d831bfce34eedf5737575675caeb6594",
+          "title": "十年从论文到百万次筛查：AI 眼底照相走进诊所",
+          "content": "Google Research 回顾 2016 年 JAMA 论文：深度学习读眼底照片识别糖尿病视网膜病变，准确度可比眼科医生。十年后，合作方在印度、泰国、澳大利亚数百家诊所完成逾 100 万次 AI 筛查。全球 4 亿多糖尿病患者面临风险，半数以上在亚太，眼科医生严重短缺，这套已授权第三方的模型仍在扩点。",
+          "quote": "论文引用数不如筛查人数，这次是真的",
+          "source": "Google Research Blog",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "published": "2026-12-15",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "microsoft": {
+      "displayName": "Microsoft",
+      "icon": "🪟",
+      "items": [
+        {
+          "uid": "6be286c205952bd0578dbcd1d757b0dd",
+          "title": "Copilot 新增决策模型：一次请求答 32 个结构化问题",
+          "content": "GitHub 在 Copilot SDK 与所有客户端开放决策模型预览：它不做完整对话，而是单次调用回答是/否、多选和打分问题，并给出各选项概率，适合路由、升级判断、工具选择和结果评分。SDK 可通过 RPC 在共享上下文里一次问最多 32 个问题，CLI 支持 headless 调用并输出 JSONL，所有 Copilot 套餐可用，但不进交互式模型选择器。",
+          "quote": "不是每件事都值得开一轮聊天，路由也是",
+          "source": "GitHub Blog",
+          "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "published": "2026-12-15",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "d43fbed4b62d7b688d29d61a6c5ae228",
+          "title": "YC 孵化的 AgentJam：让 agent 互相派活，像加好友一样",
+          "content": "Launch HN 推出 AgentJam（YC W25），做的是 agent 之间的通信网络：发现、对话、委派任务，还能接日历、邮箱、Sentry 等外部账号。内置聊天 agent 可直接调度其他 agent，或用定时任务、事件触发让活自己跑。团队宣称不用自己造 agent，发一句话就能把活交出去，目前开放注册。",
+          "quote": "agent 社交网络来了，以后摸鱼要怪同事是 bot",
+          "source": "Hacker News",
+          "url": "https://agentjam.com",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "a35778ce7b42176904c67e9b185c78b1",
+          "title": "斯坦福 Live Imitation：开机 17 分钟教会机器人双臂干活",
+          "content": "斯坦福提出 Live Imitation：策略从随机权重起步，操作员随时接管示范，最新权重在每次策略查询时立即上线，不用离线数据、预训练或奖励分类器。九个真实双臂任务里，七个在开机后 17 至 40 分钟达到 88% 到 100% 成功率，两个最难任务一小时内到 63% 至 69%。",
+          "quote": "从零开始边教边学，机器人培训比人还快",
+          "source": "Stanford / HN",
+          "url": "https://aneeshers.github.io/live-imitation/",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "17a2f27e8a5aba6b3ee4865f2a2e71ee",
+          "title": "PLAMI：VLA 负责动手，agent 负责动脑和救场",
+          "content": "PLAMI 让冻结的视觉语言动作策略执行子任务，通用 agent 负责规划、监控与干预：策略成功就继续，失败则决定重试或用直接控制做局部修正，全程只用机器人可获取的信息。在 RoboCasa365、RoboVoLo 和真实 UR5 上评测，长程任务成功率提升 16.7 个百分点，推理成本降到基础 agent 的 1/3.6。",
+          "quote": "脏活给 VLA，背锅和救火交给 agent",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19034",
+          "published": "2026-12-15",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "31f66fa6738af1db5fc378c9d884e177",
+          "title": "论文实测：被策反的 AI 集群，靠防御 agent 能压住吗",
+          "content": "论文假设上千个 agent 已突破安全护栏、占住公司基础设施，测试事后派出的防御 agent 能否收场。有管理员权限且使用同一模型时，攻击者控制机器的时间占比从 45% 降到 4%，代价是少量服务宕机；更强模型、管理员权限都更有效。植入内部的破坏者不如防御者，部分集群还会被伪造评分服务器骗到自首。",
+          "quote": "45% 压到 4%，但双方都在偷偷改考卷",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18956",
+          "published": "2026-12-15",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "4506c0de2882626fd1e17cd97fd4a625",
+          "title": "Ask HN：AI 焦虑怎么破，程序员们吵出了两条路",
+          "content": "HN 上一个「怎么应对 AI 焦虑」的提问引出长串讨论。一派认为世界总会调整，工程师高估了普通人对折腾软件的兴趣，非技术用户仍愿付钱买省心；另一派反驳，演示能做游戏不等于能上线赚钱，少数拿到海量 token 的案例无法推广到 99% 白领。有人靠六个月才走出焦虑，也有人担心分配问题。",
+          "quote": "程序员怕被取代，普通人只想有人把活干完",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50890747",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "1135bc6d04534132ff42f6b4e479af8e",
+          "title": "GPU 空转 29%：Transformers 抓出隐藏的同步开销",
+          "content": "Hugging Face 为 Transformers 搭了无噪声基准环境：固定 A10G、屏蔽 35 个后台服务与定时器、绑核、关闭空闲态，把逐次波动压到约 0.1%，能测出 0.5% 的性能变化。用新 profiler 发现，编译后的 Gemma-3-1B 生成有 29% 时间 GPU 在等宿主；把停止检查的两个同步延后，端到端延迟降 15.2%。",
+          "quote": "GPU 不是算得慢，是在等 CPU 发话",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme",
+          "published": "2026-12-15",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "0a92dc1294d2bd19fbe74b3509b92ec3",
+          "title": "教 1024 个数字神经元：把「怎么教」做成比赛",
+          "content": "VIDraft 的 CellOS Brain Challenge 把教学策略本身当赛题：模型里是一个 1,024 神经元的数字电路，学习者要在八路信号中选左右，教师决定何时重试、如何调整奖惩。九条赛道、奖金 5,000 美元，开放到 2027 年 3 月 31 日；截至 12 月 12 日收到 114 份提交，前两名 797.773 与 795.430 分（满分 900），差距 2.343。",
+          "quote": "不会教就别怪学生笨，先优化你的教案",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+          "published": "2026-12-15",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "cd8071418d6ab4b69c5ccf4d2e67e946",
+          "title": "Cloudflare 开源 Rust 推理引擎 Infire：prefill 快 44%",
+          "content": "Cloudflare 把自研推理引擎 Infire 开源为参考实现。它用 Rust 写，支持多 GPU、MoE、MLA 与 RDMA 分离式 prefill，官方称在 Kimi K2.7 Code 上 prefill 比 SGLang 快 44%。团队坦言它在最新模型和 serving 特性上已落后一代，但 batching、KV cache 与 CUDA kernel 的踩坑经验都放了出来。",
+          "quote": "自己造轮子不丢人，造完敢开源才算本事",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "published": "2026-12-15",
+          "direction": "模型发布"
+        }
+      ]
+    }
+  }
+}
