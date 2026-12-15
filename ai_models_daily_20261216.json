@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-16",
+  "total": 21,
+  "vendors": [
+    "openai",
+    "anthropic",
+    "google",
+    "amazon",
+    "alibaba",
+    "other"
+  ],
+  "models": {
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "7f95edc1fb2b37c5d13519223cb16eea",
+          "title": "OpenAI 发 Skydive：说句话就能操控电脑，速度快 10 倍",
+          "content": "OpenAI 发布 Skydive，macOS 版 ChatGPT 桌面端可调用：对着屏幕说话或打字，它就能看见界面并完成点击、输入和跨应用跳转，速度比现有 computer use 快 10 倍以上。用户可以随时插话纠正方向，它还能在屏幕上叠加标注和简图解释操作。官方称依托 GPT-6 系列在速度、准确率与对齐上的进展，目前分批开放。",
+          "quote": "盯着屏幕说句话就能干活，鼠标厂要沉默了",
+          "source": "Hacker News",
+          "url": "https://openai.com/index/meet-skydive",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "cc689e2cf5a3d9c491f4748d16fb5083",
+          "title": "Simon Willison 实测 GPT-6.3 Astra：视频与 3D 建模强得离谱",
+          "content": "Simon Willison 发文称，GPT-6.3 Astra 上线约 48 小时，最惊艳的是 2D 与 3D 动画建模能力。他用让人制作最像 AI 垃圾视频的提示词测试，Astra 先用图像工具生成参考图，再用代码合成动画，还自己写出小猫生日无人点赞、哭到淹没迪拜的剧本。Sora 退役后，OpenAI 的视频能力改走代码加图像生成路线。",
+          "quote": "没有视频模型，硬是用代码拼出大片感",
+          "source": "Hacker News",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "c2b057da1406996a156a57329a99d9c2",
+          "title": "Nubank 给 AI 开 MCP 接口：查账、发起 Pix 付款都能聊",
+          "content": "巴西数字银行 Nubank 推出面向 AI 的 MCP 服务，用户授权后可让 ChatGPT 等助手查询账户与信用卡、统计消费、确认 Pix 到账，也能让 AI 比价并准备付款。付款请求会推送到 Nubank App，用户核对收款方与金额后输入密码确认。银行强调授权在 App 内完成，AI 只能发起、不能私自把钱转走。",
+          "quote": "AI 能帮你花钱了，密码还得自己按",
+          "source": "Hacker News",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "c688841d8c149547079b02774b7eb9b1",
+          "title": "Raschka 做了个 LLM 显存计算器：填显卡就能挑模型",
+          "content": "Sebastian Raschka 上线 LLM Memory Calculator，可按模型结构与推理设置估算显存占用和生成速度，也能反查某块 GPU 能跑哪些高分模型。内置从 GPT-2、DeepSeek V4、GLM-5 到各家新模型的长列表，支持并列对比。页面同时公开计算公式与假设，不开 JavaScript 也能照着手算。",
+          "quote": "买卡前先按两下，省得回家发现装不下",
+          "source": "Hacker News",
+          "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "8539fa880647486782f664807f5cd372",
+          "title": "HiDream Video：视频模型不只拼画质，还要懂物理因果",
+          "content": "HiDream 发布视频模型系列报告，含 HiDream-O1-Video 与 HiDream-A1。前者从结构、分布与偏好三层做因果绑定，支持原生文本、视频、音频同步生成，可自适应生成 5 至 20 秒 1080p 视频，VBench 总分 89.74 排名第一。后者把同一目标延伸到可编程、可交互世界：代码智能体搭建环境并修改实体状态与物理参数，语义推演引导视频扩散。",
+          "quote": "视频模型开始补物理课，五毛特效要失业",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.22396",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "59b3a083abc81ee67fe848b91f272cff",
+          "title": "企业 AI 差距拉大到 8.1 倍，Agent 占输出 76%",
+          "content": "OpenAI 文章称 2026 年企业 AI 用量普遍翻倍，但前沿公司与中位数公司的差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。Agent 产品已占企业输出 token 的 76%，半年前还是 38%；Asana 用 4 个并行 Codex 把原计划 5 年的测试系统迁移压到两周。",
+          "quote": "前沿公司用 Agent，普通公司还在用表格",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "published": "2026-12-16",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "e8ccb5ccac79bbe2929a82b50bde6365",
+          "title": "Anthropic 和 OpenAI 的 Go SDK 把二进制撑大 75MB",
+          "content": "开发者 Joseph Liu 吐槽：一个调用 LLM API 的小 Go 项目编译后竟超过 100MB，其中 75MB 来自 Anthropic 与 OpenAI 的 SDK。他索性删掉两个 SDK，用约 100 行代码直连 API，体积缩小 4 倍、构建安装快多了。文章还解释为何 Go 的死代码消除救不了场，并顺带吐槽 Anthropic SDK 构建要占 2GB。",
+          "quote": "调个接口背 75MB 包袱，卖 SDK 还是卖硬盘",
+          "source": "Hacker News",
+          "url": "https://jo3-l.dev/posts/chonky-sdk",
+          "published": "2026-12-16",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "428e345fdeadd07644340e8f24727bd9",
+          "title": "Copilot Fusion 省 41% 能耗，跑分还赢了 Opus",
+          "content": "GitHub 与微软 AI for Good Lab 测算：Copilot Fusion Max 在 Terminal-Bench 4.1 上每条任务耗能约 471 Wh，比 Opus 5.5 Max 配 Claude Code 少 41%，成本低 58%，成功率 71.2% 对 65.8%。Fusion 会在会话中动态选模型，并让第二个模型复核草稿后再决定是否升级。",
+          "quote": "省电四成还更准，环保和老板都满意",
+          "source": "GitHub Blog",
+          "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "23f217161e181cd72c6ca88b8b934176",
+          "title": "科学家怎么用 AI：近八成每周省下 8 小时",
+          "content": "Google、DeepMind 与 MIT FutureTech 发布 AI in Science: Early Insights：分析 100 万次 Gemini 科学对话、18.5 万个 Antigravity 科研工作流、2.2 万个专业模型与工具，并问卷 1600 余名科学家。近八成称每周省下约 8 小时，三分之二表示敢碰过去认为不现实的问题。",
+          "quote": "八成科学家说省时间，剩下两成在写本子",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "df0c9ea85bde782deb2e5a55a75337bc",
+          "title": "6000 万次 AI 对话：九成聊的是日常琐事",
+          "content": "Google 的 AI & Economy ATLAS 2.0 分析 151 个国家、6000 万次去标识化对话：年轻人采用速度是年长者的两倍；覆盖全球 90% 就业的岗位都在用 AI 写文档、分析数据和做计划；九成对话围绕家务、本地工作与个人学习等日常事务，研究者称 AI 正变成普通人的日常帮手。",
+          "quote": "AI 用得最多的不是写代码，是修车和做饭",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+          "published": "2026-12-16",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "amazon": {
+      "displayName": "Amazon/AWS",
+      "icon": "📦",
+      "items": [
+        {
+          "uid": "601a9627f61d7a7c2c128ee7f1a0249e",
+          "title": "AWS Quick 聊天 Agent：从答问题到把退款办完",
+          "content": "AWS 发文比较知识库问答与聊天 Agent：后者能记住上下文、跨 CRM 与订单系统取数，并调用注册好的动作完成退款、查物流与发确认邮件。文章提醒真正的工程量在于权限、动作注册与成本结构，而知识库 Q&A 只是「会说话的搜索框」，不是能办事的同事。",
+          "quote": "搜索框会说话了，但还是不会替你退款",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
+          "published": "2026-12-16",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "a749706ab98934b5e8a0427cc58a65d6",
+          "title": "把 Agent 送进生产：harness 工程才是真门槛",
+          "content": "AWS 以多 Agent 系统 Deep Insight（CSV 进、DOCX 报告出）为例讲 harness 工程：把推理与执行环境分开，用外部存储保存会话状态，并做分层权限与工具隔离。文章称生产可靠性靠的是工作负载隔离、持久化与最小权限，而不是换一个更强的模型。",
+          "quote": "模型再强，环境没搭好照样得翻车",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
+          "published": "2026-12-16",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "d1355085d711e768500c37af01cc98e1",
+          "title": "SENS：模型自己出题自己练，9 轮把数学均分拉高 24 分",
+          "content": "SENS 让模型用自身 RL 副本暴露能力缺口：以 token 级 KL 散度找出教师与学生分歧，再合成针对性题目，通过在线策略蒸馏与强化学习迭代。基座分叉为师生两份，先在 1024 道外部数学题上冷启动，此后不再依赖外部题库。Qwen3-4B 连跑九轮自生成，六项数学基准均分较冷启动教师提高 24.28 个百分点至 68.05%，AIME2024 从 28.96% 升到 60.42%。",
+          "quote": "自己出题自己卷，题库公司要失眠",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.20551",
+          "published": "2026-12-16",
+          "direction": "行业动态"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "84931b768e3ee8d7b3f1ae93759725ab",
+          "title": "V2EX 热议：面试者满口 AI 名词，组长拿保洁阿姨反问",
+          "content": "V2EX 帖主称和组长面试一位毕业一年多的后端，对方技术一般却全程强调自己会用 AI。组长忍不住问旁边拖地的阿姨：你用 AI 给孙子做的网站咋样？阿姨说一下午就做好了。组长随后反问面试者，你和保洁阿姨的区别在哪。帖子引来百余回复，多数人认为不合适直接拒绝即可，拿职业贬低求职者并不体面。",
+          "quote": "拿保洁阿姨当标尺，这面试官先该被面",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1264729",
+          "published": "2026-12-16",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "7c01ca8ee31aff50b525aef468f44329",
+          "title": "V2EX：RSCode 用 Rust 重写后直接闪退，质量没人管了？",
+          "content": "有开发者发帖称 RSCode 用 Rust 重构后性能很好，但最新版一打开目录就闪退，感叹 AI 时代没人关注软件质量。跟帖分成两派：一派认为交付速度压过稳定性，晚几小时就可能出局；另一派认为旧时代质量也未必好，如今 AI 写的测试反而更多。还有人吐槽 Codex 更新后也频繁崩溃，连浏览器都连不上。",
+          "quote": "抛开稳定性不谈，你就说快不快吧",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1264768",
+          "published": "2026-12-16",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "bc5d238f6b59d643d4c57449d86ae773",
+          "title": "AuxGeoWAM：给机器人策略加几何监督，真机抓取成功率 75%",
+          "content": "论文提出 AuxGeoWAM，针对世界动作模型只看画面、缺少 3D 位置约束的问题，增加辅助几何扩散 Transformer，对当前与未来 XYZ 点图去噪，并用非对称注意力只让几何分支读取视觉特征。训练时几何梯度监督主干，推理时可直接移除分支。LIBERO 成功率 99.25%，RoboTwin 2.0 达 93.17%，四项真机抓放任务 75%，比最强基线高 22.5 个百分点。",
+          "quote": "差几厘米就抓空，那就把 3D 坐标焊进策略",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.21728",
+          "published": "2026-12-16",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "f2cc550cf54d9a5c257758774f1d4060",
+          "title": "8GB Jetson 上开机械臂：Ash 用仿真学会抓笔",
+          "content": "Multiverse 让 Ash-Droid 在 8GB 的 Jetson Orin Nano Super 上直接驱动 SO-101 机械臂：抓笔放进杯子、把零食递到人手里。模型 1.51B 参数，比 π0.5 少 58%，单次决策 230 毫秒、约 5 焦耳。训练数据全部来自 MuJoCo 仿真与脚本专家，真机零遥操作。",
+          "quote": "8GB 小盒子开机械臂，云端少一单生意",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "published": "2026-12-16",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "d027c1ff9cab9e939310f7786ead2215",
+          "title": "只用 0.1% 数据，表格基础模型涨 10.8 个点",
+          "content": "IBM Research 在 NeurIPS 2026 提出 RAD-TFM：按模型弱点与业务分布合成训练数据。归一化 AUC 最多高 10.8 个百分点，只用了原始预训练数据量的 0.1% 以下；把前沿表格模型在难例上的胜率从 12% 拉到 92%，并已用于医疗与企业金融场景。",
+          "quote": "数据不必多，合成得巧才叫真本事",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "published": "2026-12-16",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "34fbc57fd9d62d653e485e2054d2b274",
+          "title": "Phonon 把 TTS 压到 11.5MB，玩具也能开口",
+          "content": "Gradium 开源三款超小英文 TTS：Phonon 4.5M / 6.8M / 13M，q8 下载最小 11.5MB，比 10 月的 31M 版小 5 倍以上，编解码器从 10.3M 缩到 2.7M。13M 版在数字、日期、货币等难句上词错率 1.83%，低于 31M 的 2.08%，盲听 Elo 1563 对 1512。",
+          "quote": "十几兆就能开口，玩具厂先坐不住了",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "3cfd6ae5176ec4e5066abc0ccdc19d68",
+          "title": "MLflow 上线 Issue Detection：Agent 自己找茬",
+          "content": "Databricks 在 MLflow 推出 Issue Detection：定期分析生产 trace，聚类同类失败并按严重度排序，覆盖正确性、延迟、执行、遵循、相关性、安全、成本、体验八类。它可结合 GitHub 代码定位根因并直接提 PR，修复后自动生成 scorer 持续监控回归。",
+          "quote": "Agent 自己写 PR 修自己，审查员要加班",
+          "source": "Databricks Blog",
+          "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+          "published": "2026-12-16",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "b7cb973603850cb6d81cbf6dd1d8ea1b",
+          "title": "NVIDIA：模型越强，越该拿自家数据做后训练",
+          "content": "NVIDIA 认为模型每隔几个月换代，企业真正的资产是自家数据、评测与工作流，应持续对开源模型做后训练。Glean 把后训练的 Nemotron 与前沿模型混用，延迟降约 50%、token 少 25%；CrowdStrike 用 Nemotron 3 Ultra 编排安全 Agent 工作流。",
+          "quote": "别追新模型了，先把自己家的数据管好",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+          "published": "2026-12-16",
+          "direction": "研究/论文"
+        }
+      ]
+    }
+  }
+}
