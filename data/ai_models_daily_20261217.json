@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-17",
+  "total": 23,
+  "vendors": [
+    "openai",
+    "google",
+    "anthropic",
+    "amazon",
+    "other"
+  ],
+  "models": {
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "98459c707ed28f62ad3db8fc127cfa44",
+          "title": "Opensky 开源：Skydive 的免费替代，可以全离线跑在本地",
+          "content": "开发者放出 Opensky，号称 OpenAI Skydive 的最佳开源替代：支持 macOS、Windows、Linux，用语音或文字开应用、指按钮、点击滚动和输入。可走 Codex 用 ChatGPT 订阅、用 Gemini Live 共享屏幕，也能接 Ollama 与 Whisper 全离线运行，MIT 协议。0.8.0 版 Mac 与 Windows 已签名，不登录也能先用本地命令试用。",
+          "quote": "闭源卖订阅，开源直接把桌面搬走",
+          "source": "Hacker News",
+          "url": "https://github.com/saadkamal/opensky",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "d270f1b1fec651bbd0cb805ae1326558",
+          "title": "OpenAI 演示「动态怪机器编程」：模型边看内存边改载荷",
+          "content": "OpenAI 安全团队发布动态怪机器编程（dynamic weird machine programming）：让推理模型在攻击现场读取泄露的堆内存，按目标实际状态动态改写载荷，而不必预先写一套通吃所有配置的利用。对 NGINX HTTP/2 漏洞测试时，GPT-6 Cyber 每次试验都拿到代码执行，传统利用方式则稳定失败。OpenAI 提醒，以往被判定「难以利用」的漏洞可能要重新评估优先级。",
+          "quote": "漏洞还是那个漏洞，只是现在它会长脑子",
+          "source": "Hacker News",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "a49829347296e86d464522940b02eb56",
+          "title": "清华张凯翼发预印本：椭圆曲线离散对数做到 L[1/2] 时间",
+          "content": "清华大学张凯翼在 GitHub 发布 37 页预印本，宣称给出最坏情况 L_q[1/2,√12] 的椭圆曲线离散对数算法，并称早先版本带完整 Lean 4 证明。README 写明：研究目标由他设定，OpenAI Codex 对算法设计、数学论证、形式化与写作贡献很大，论文主要由 AI 生成，目前尚无任何部分被人类核验并理解。作者也强调所有时间估计均为渐近结果。",
+          "quote": "密码学家先别慌，作者自己都还没看懂",
+          "source": "Hacker News",
+          "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+          "published": "2026-12-17",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "c5d86fbf6fdb6c0720ca939298a8fb60",
+          "title": "V2EX：想给 ChatGPT 付钱，招行万事达和公司运通都被拒",
+          "content": "V2EX 用户吐槽，被 Astra 震撼后想趁官网首月免费活动订阅 ChatGPT，结果招行万事达、公司运通商务卡在网页支付、美区 App Store 与 Google Pay 全被拒。跟帖给出几条路子：走 App Store 或 Google Play 内购最省事，难点只在免费试用；有人用日区 Google Pay 绑农行 Visa 或招行万事达成功；也有人直接找代充，或买美区 iOS 礼品卡。",
+          "quote": "AI 都进门了，付款这关还卡在海关",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1265164",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "991797d075e8dace7fbce5ac39d31d9a",
+          "title": "Brex 实测 Daybreak：安全告警误报少了",
+          "content": "Brex 信任负责人 Eileen Filmus 分享对 OpenAI Daybreak 的测试：先选应用安全场景，在一个已知存在问题的代码库里验证告警准确度。她称误报明显减少，资深工程师能把时间花在复杂调查上，而不是逐条排查噪音，所依据的仍是「AI 提建议，人拍板」原则。",
+          "quote": "AI 说这里有洞，最后背锅的还是人",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "published": "2026-12-17",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "2698f3451717584773910f2e53b37c3c",
+          "title": "德国电信把实时翻译塞进电话：不用装 App",
+          "content": "OpenAI 发布德国电信案例：其 Magenta AI Assistant 将实时语音翻译直接集成进移动网络，用户打电话即可跨语言沟通，无需额外 App 或特殊手机。系统由 OpenAI 模型驱动，部分工程用 Codex 开发，已于 2026 年 12 月上线，Codex 主要用来加速测试与迭代。",
+          "quote": "以后打越洋客服，终于不用装复读机",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "0dc695fb327ba232d620e686e1c4d501",
+          "title": "Hugging Face 发政策备忘录：开源安全也要发声",
+          "content": "Hugging Face 宣布推出 Memo 系列政策简报，为决策者提供开源视角的简明解释与政策建议。首篇聚焦开源与闭源模型在安全上的收益和风险，背景是 HF 与 OpenAI 的安全事件后外界对网络攻击的担忧。文中认为两类模型风险相当，关键在防滥用、开放权重和研究透明度。",
+          "quote": "开源闭源都说自己安全，先打一架",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "710555aff98c0adee78f43da625b43ff",
+          "title": "谷歌发 Gemini Titanium：48 小时帮研究员挖出 100+ 零日",
+          "content": "Google DeepMind 推出网络安全模型 Gemini Titanium，主打漏洞发现、利用验证、渗透测试、打补丁与 AI 红队。内测交给 5 位研究员用 48 小时，在关键系统上提交 100 多个零日漏洞。模型经新设的 Fairwind Beacon 层级向关键基础设施与授权红队开放，需额外审查。官方称它在 SEC-bench Pro 拿到 92.2%。",
+          "quote": "给防守方开挂，顺手把进攻门槛也抬了",
+          "source": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "53ab293f9b46ccff6305e4391327a295",
+          "title": "Gemini Notebook 音频概览升级：能加配乐和多人",
+          "content": "Google 为 Gemini Notebook 的 Audio Overview 推出沉浸式格式测试版，保留 Deep Dive 与 Brief 两种旧模式。用户可自定义音乐、音效、多位说话人、语言与口音，Notebook 也会根据资料推荐格式。官方称用户已生成超 2.5 亿条音频概览，新功能数周内上线 Web 与移动端，限 18 岁以上合资格账号。",
+          "quote": "播客听完发现是 AI 念的，笔记还没翻",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "6b850a89c20ef7c69b03b62333a23100",
+          "title": "Google Vids 放大招：AI 视频免费生成 25 条",
+          "content": "Google 宣布到 2027 年 1 月 31 日，个人 Google 账号与 Workspace 用户可免费在 Vids 生成最多 25 条 AI 视频，此前每月仅 4 条。默认使用 Omni 2.1 Flash 和 Lyria 3.5 模型，可套模板、数字人、字幕与配乐，官方建议用它做年终回顾和 2027 内容排期。",
+          "quote": "先送你 25 条，剩下的订阅费慢慢聊",
+          "source": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer",
+          "published": "2026-12-17",
+          "direction": "行业动态"
+        }
+      ]
+    },
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "892b3e4ceb7adaf90ba4fd82db0719a0",
+          "title": "Cloudflare 年报：机器人请求首超人类",
+          "content": "Cloudflare Radar 2026 年度回顾显示：全年约五分之三的 HTML 请求来自机器人，人类总流量仍在增长；搜索爬虫占验证机器人流量约 19%，AI 训练爬虫约 18%。Google 验证机器人份额从 1 月 37% 降至 11 月 26%；Claude 自 9 月反超 ChatGPT，四季度平均占 AI Agent 请求 50%。",
+          "quote": "互联网大半是机器人，剩下的是审核员",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "28a688146c0eee3f0d9674efd0444e58",
+          "title": "Vercel HarnessAgent v2：崩了能接着跑",
+          "content": "Vercel 发布 AI SDK 的 HarnessAgent v2，原生支持 durable execution：给定稳定 agent id 并传入 durable World 后，运行可从中断和瞬时错误中恢复，会话能跨进程延续，适配器覆盖 Claude Code、Codex、fx、OpenCode 与 Pi。World 支持 Vercel、本地和 Postgres，不传则退回普通非持久模式。",
+          "quote": "终于不用 Agent 一崩，重头再骗一遍",
+          "source": "Vercel Changelog",
+          "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "a9690528ba665540156174f5f36a3f57",
+          "title": "Cloudflare 给 Worker 发 OIDC 绑定：密钥看不见",
+          "content": "Cloudflare 推出 OIDC bindings，让 Worker 以零静态密钥方式访问 AWS、Google Cloud、Anthropic 和 OpenAI。平台签发的 OIDC token 与换取到的短期凭证都不进 Worker 代码、日志或依赖，改由运行时能力绑定完成注入，思路与 Agent 沙箱的凭证代理一致，但边界直接建在运行时里。",
+          "quote": "看不见的 token，才是好 token",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "amazon": {
+      "displayName": "Amazon/AWS",
+      "icon": "📦",
+      "items": [
+        {
+          "uid": "8b420f994a42d5bfe4f4ab6be7f860b1",
+          "title": "AWS Greenlight：给 Agent 的权限上数学证明",
+          "content": "AWS 副总裁 Shawn Bice 发文介绍 Trust in Depth 框架：通过 AWS Greenlight、面向 Agent 的 IAM 及 Agent 外部的强制检查，把「重新订票」这类难撤销动作的规则从提示词挪到 Agent 改不了的地方。文章强调安全是系统属性、信任来自可核验的证据，目标是在多 Agent 交接链上也守规矩。",
+          "quote": "提示词写的规矩，Agent 当然当没看见",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "6dc81d13d884a8253e8dc47a844ef4e0",
+          "title": "Allstate 承认被 AI 工具「几乎持续」攻击，部分服务中断",
+          "content": "美国保险公司 Allstate 的服务更新页挂出公告，标题直言公司「几乎持续不断地遭到 AI 工具攻击」，部分客户无法访问服务。公司称已撤销滞纳金、恢复因运营中断而失效的保单，若客户因此进一步受损将予赔偿。HN 讨论里有不少人点赞这种坦率，觉得比「系统升级」式公关强；也有人反驳这本质是安全问题，不该单独归为 AI 问题。",
+          "quote": "AI 攻击还在续费，客服电话先排到明年",
+          "source": "Hacker News",
+          "url": "https://www.allstate.com/serviceupdate",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "0eb02c85fc4266e550220f72f410f0bd",
+          "title": "谷歌 10 亿美元和解 FTC：学校可选择退出搜索 AI 模式",
+          "content": "路透社报道，谷歌同意支付 10 亿美元，与 FTC 就 AI 相关指控达成和解，其中一条是允许学校选择退出搜索里的 AI 模式。HN 讨论很快拐到教育：老师抱怨学生用聊天机器人写作业，网络过滤又挡不住；也有人质疑，让下一代把搜索当成过时工具，才是谷歌最怕的事。罚款与退出权能否换来真正的选择，评论里并不乐观。",
+          "quote": "一亿美元买不到信任，那就先买张和解书",
+          "source": "Hacker News",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "1fbfab81d93db90c35c491eb23615b72",
+          "title": "V2EX：用 Skydive 隔着远程桌面操作微信，号还保得住吗",
+          "content": "V2EX 帖主称让 Skydive 直接操作 UU 远程里的微信，实际动作落在远程那台电脑上。回复分成两派：一边觉得这思路天才，一边提醒微信有风控，过去会静默限制或直接踢下线。还有人调侃，这套要真跑通，卖茶爷爷的账号生意又能升级了。帖子没贴操作录像或结果，几十条回复多是围观、警告和「小心号没了」。",
+          "quote": "自动化进微信，风控比产品经理先到",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1265069",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "3fb4421c022a4d3f377593018e71ebc6",
+          "title": "360°-JEPA：不用 3D 标注，1.5 张卡时让编码器看懂全景",
+          "content": "论文提出 360°-JEPA，只用潜空间预测适配全景图：球面上相机旋转不产生遮挡，同一视线方向变形后仍是同一物理射线，于是让模型预测沿对齐射线的动量教师表示。仅用 85k 张全景图、1.5 GPU 小时，部署推理成本不变，DINOv3-L 深度精度提升 10 个点以上，极区语义保持翻倍；16 个预训练主干里 15 个的旋转分割变好，并开源 360RepBench。",
+          "quote": "把球面摊成网格，模型终于不晕了",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.22573",
+          "published": "2026-12-17",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "7a155dea40c7ea0c2e499471facf0232",
+          "title": "JiT-World：边跑边长的世界模型，agent 搭盒子视频填画面",
+          "content": "论文提出 JiT-World，把世界生成做成即时供应：编程 agent 按需搭 3D 盒子与 NPC 程序，世界引擎执行后按当前相机投影成 2D 框，流式视频模型只凭这些框和按位姿检索的历史片段生成画面。关键洞见是 agent 只需给物体级空间意图，几何、外观与运动交给视频先验；2D 框可从野生视频跟踪，省掉昂贵 3D 标注。实验展示按需扩图、持久交互与视野外动态。",
+          "quote": "世界不必预加载，走到哪就长到哪",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.22951",
+          "published": "2026-12-17",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "323caf480386c029866347a1cc622f40",
+          "title": "TAM：把 3D 点跟踪器改造成机械臂策略，零样本上真机",
+          "content": "论文提出 Track Action Model，把预训练视频扩散 3D 点跟踪器改成操作策略：给定单帧 RGB-D 与指令，先预测锚定初始场景的稠密 3D 运动，再由动作头在任务相关点读取运动潜变量，输出整段机械臂位姿与夹爪指令。只在合成数据上训练，就能零样本迁移到有遮挡、干扰物和倒水的真机任务，胜过视频生成管线与仿真训练的 VLM 策略；加 10 次示范即可学新任务。",
+          "quote": "不学抓取，先学会预判东西往哪飞",
+          "source": "HuggingFace Papers",
+          "url": "https://huggingface.co/papers/2612.22942",
+          "published": "2026-12-17",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "dfb5a6f8b519c0f672c320b973b21ca1",
+          "title": "Databricks 发布 Unity Ontology：给 AI 补上下文",
+          "content": "Databricks 发布 Unity Ontology，把 Genie Ontology 升级为开放、受治理的上下文层，与 Unity Catalog 中的表、非结构化数据和 AI 资产共用域、标签与权限。其引用 Turing 企业基准称 Genie 答题正确率 91%，高于两个前沿 Agent 的 45% 和 58%，且 token 消耗不到一半，并采用 OWL 与 RDF 标准。",
+          "quote": "模型不缺脑子，缺的是知道客户叫啥",
+          "source": "Databricks Blog",
+          "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "412cc97aeed771a08e923779f0a45e1d",
+          "title": "Cloudflare：三分之一爬取在重复劳动",
+          "content": "Cloudflare 研究发现约三分之一的爬虫请求抓的是自己已持有的内容，页面并无变化却让站点反复重建响应。团队称问题不止浪费：试点还发现大量有用页面根本没被索引。他们希望站点通过变更提示，让爬虫在内容更新时再来、没变就别白跑；该计划 7 月启动，10 月试点已帮助发现数亿新页面。",
+          "quote": "爬虫天天来打卡，页子一根毛没变",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/crawler-waste-freshness",
+          "published": "2026-12-17",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "588ba285b0b80d49ea5c34befc6143b2",
+          "title": "tokenizers 1.0 发布：比 0.23 快 50 倍",
+          "content": "Hugging Face 发布 tokenizers 1.0.0：单线程编码速度最高比 0.23 提升 50 倍，99.99% 的编码结果 token id 完全一致。新版本采用 SIMD 位流、PtrHash 词表查找、首字节扫描匹配与 BPE 合并缓存，并支持 Python、Rust 和 JavaScript，官方称要做开放的 tokenizer 参考实现。",
+          "quote": "提速 50 倍，省下的钱不够买显卡",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "published": "2026-12-17",
+          "direction": "模型发布"
+        }
+      ]
+    }
+  }
+}
