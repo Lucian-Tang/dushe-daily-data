@@ -1,0 +1,200 @@
+[
+  {
+    "title": "谷歌发 Gemini Live 1 与 Live Duplex 1：能边看边听边说",
+    "content": "谷歌发布 Gemini Live 1 和 Gemini Live Duplex 1，主打实时音视频对话。Duplex 1 是全双工模型，可同时看摄像头、听声音并开口说话，用户能随时打断，不必等它说完。Live 1 升级生产引擎，已在 Gemini 手机端上线；两款模型均可在 AI Studio 试用，并通过 Live Interactions API 接入。官方称语音更自然，视频与屏幕理解更快。",
+    "quote": "终于不用等它说完，才能插一句嘴",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "published": "2026-12-18",
+    "uid": "6fbb6e4ca2d4f3123ffe2c0f298f346f"
+  },
+  {
+    "title": "Gemini Decision 2：不写答案，毫秒级给几百个判断打分",
+    "content": "谷歌推出 Gemini Decision 2：不逐字生成文本，而对文本、图像、音频、视频和 PDF 一次给出数百个是/否、多选或评分问题的概率。在 Artificial Analysis Decision Index 得 79 分并列第一，延迟 120-170 毫秒，支持 256K 上下文，输入每百万 token 0.10 美元、输出免费。官方称 Decisions API 已打分 300 亿次。",
+    "quote": "不会聊天没关系，会打分就能收钱",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+    "published": "2026-12-18",
+    "uid": "f234c56d72259421184f8b6ce4639503"
+  },
+  {
+    "title": "Opus 5.5 安全护栏误伤：问华为 GPU、本地模型也被挡",
+    "content": "HN 热帖里大量用户抱怨 Opus 5.5 的安全护栏过度触发：只要提到华为 GPU、本地部署模型、安全研究甚至癌症免疫治疗，就可能被拒答或降级到旧模型。有人说只是让 Claude 跑客户机器的排查脚本也被拦，还有人因生物医药项目被标上「bio」安全标记。评论区不少人表示已取消订阅，认为防护措施把正常研究和工程工作一起挡在门外。",
+    "quote": "防风险防到把付费用户也当风险了",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "published": "2026-12-18",
+    "uid": "75dad829bd0bc00791858037c32f6225"
+  },
+  {
+    "title": "fast.ai 长文：AI 只学「解题」，却毁掉半个世纪的「找问题」研究",
+    "content": "fast.ai 的 Rachel Thomas 发长文，梳理艺术、分子生物学和工业设计等领域对「问题发现」的研究：真正困难的是找出该解哪个问题，而不是给出答案。她引用 1960 年代芝加哥艺术学院实验，花更多时间摆弄对象的学生，作品更有原创性，五年后职业表现也更好。她认为当前模型只接受边界清晰的任务，若用它替代探索过程，会削弱人的问题形成能力。",
+    "quote": "模型负责给答案，人类负责别问错题",
+    "source": "fast.ai",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+    "published": "2026-12-18",
+    "uid": "93b517f6f44f81e82455c7ebb2dd7127"
+  },
+  {
+    "title": "MIT 核验 Alpöge–Claude 论文：另有 60 条定理通过 480 项检查",
+    "content": "MIT Andrew Sutherland 发布页面，核验 Alpöge、匿名作者与 Claude 合写论文里未公开宣传的 62 条定理。团队为 60 条补写独立陈述和桥接文件，用 Mathlib 编译，跑 Lean 默认内核、paranoid 内核、nanoda 等 8 种检查，共 480 项全部通过。另 2 条 Artin L 函数定理的条件形式，无条件版本也已纳入。页面称原作者未列为成果。",
+    "quote": "41 条不够，顺手再验出 60 条",
+    "source": "MIT",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "published": "2026-12-18",
+    "uid": "c9d1508ae9a6bcdf22e97fc7832f00d3"
+  },
+  {
+    "title": "「AI 曾经很便宜，直到我们离不开它」：用量上限越来越黑箱",
+    "content": "ThePricer 发文拆解 AI 订阅的隐性涨价：月费还是 20 美元，但能完成的工作在缩水。文章称 OpenAI 最快档助手跑满后每分钟可烧到 20 美元；即便月付 500 美元，按最高速度也只有约每周 2.7 小时额度。四家主流服务都没公开每周高级用量到底给多少 token，只告诉你价格，不告诉你配额。文中还提到有用户因五小时上限取消订阅。",
+    "quote": "价格没涨，额度先学会自己消失了",
+    "source": "ThePricer",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+    "published": "2026-12-18",
+    "uid": "ef68a29d7defbd8e07c2d8ab100404d0"
+  },
+  {
+    "title": "V2EX 热议：全民 AI 时代，大厂为何反而少见大规模裁员",
+    "content": "V2EX 帖子追问：几年前阿里、腾讯等大厂裁员消息不断，今年全民 AI 却少见公开大裁员。回复分成几派：有人说大厂先冻结招聘、观望 AI 能替多少活，再把多余岗位慢慢合并；有人指出裁员一直在，只是更隐蔽，合同到期不续签、绩效淘汰都算；也有被裁者说自己跳槽后发现新同事多来自美团、微博、快手、腾讯。",
+    "quote": "不是不裁，是裁员不再发新闻稿了",
+    "source": "V2EX",
+    "url": "https://www.v2ex.com/t/1265454",
+    "published": "2026-12-18",
+    "uid": "648dd909b2e5a34ccae105111d3c6f85"
+  },
+  {
+    "title": "PixVerse-Omni：单骨干生成 90 秒 2K 视频，支持 40 个镜头",
+    "content": "PixVerse 推出全模态视频模型 PixVerse-Omni，单骨干同时支持文、图、多模态参考的生成与编辑，可原生输出 90 秒 2K 视频。它用 OmniCore 引擎，Flow-Adaptive 稀疏注意力在百万 token 上下文里挑 token 交互，Pix-MoE 选专家，双分支最高 99% 稀疏度仍保住细节与全局一致性。支持 40 个镜头、亚秒级控制，推理算力比全精度省约 60%。",
+    "quote": "一镜到底不够，它想要四十镜到底",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.25958",
+    "published": "2026-12-18",
+    "uid": "69b6296425676a553b1afb236d3d58b9"
+  },
+  {
+    "title": "StreamDuo：历史摘要+当前帧双老师，流式视频理解不再顾此失彼",
+    "content": "流式视频理解要在固定显存下回答无限视频流的提问。作者发现「只留最近帧」的简单基线能追平复杂记忆系统，并指出历史记忆提升长期召回却干扰实时感知。为此提出 StreamDuo：用紧凑片段描述训练历史老师，用最近原始帧训练实时老师，再通过基于证据的路由把两路特权信息蒸馏进同一学生。在 OVO-Bench 和 StreamingBench 上超过近期帧基线、流式记忆模型和在线视频 agent。",
+    "quote": "记忆和实时感知，终于不用二选一",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.26075",
+    "published": "2026-12-18",
+    "uid": "b27d8cb433deb176d6acff4f3e6f2aa3"
+  },
+  {
+    "title": "PPVQ：把重建梯度拉通到每个码字，VQ 分词器不用辅助损失",
+    "content": "自回归图像生成依赖 VQ 分词器，但最近邻取码不过梯度，只能靠码本损失和承诺损失硬拉特征与码字对齐。作者发现码本损失梯度与重建梯度方向不一致，承诺损失甚至常常相反，于是提出 Pull-Push VQ：用高斯核把重建梯度传给每个码字，该选就拉近、不该选就推远。只靠重建损失训练，所有码字仍保持活跃；ImageNet 256 上替换分词器后 rFID 全档下降，联合训练 gFID 降 18-30%。",
+    "quote": "别拿辅助损失糊弄，梯度自己会选码",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.21769",
+    "published": "2026-12-18",
+    "uid": "69d47827146ba9b0e506d3b0ccf9f332"
+  },
+  {
+    "title": "AuraWorld：让写代码的 agent 自己搭世界、看视频、改渲染器",
+    "content": "AuraWorld 是面向代码驱动世界模型的 agent harness：agent 先写可执行程序搭出世界和任务代理，从一张参考图出发，再为这个世界训练轻量渲染适配器。每轮渲染器生成代理视频对，agent 负责审查和修补来清洗训练数据，并针对诊断出的弱点加难度，让渲染结果逐步贴近它想象的世界。实验在控制保真度、世界一致性和整体质量上超过现有代码驱动及交互式视频世界模型。",
+    "quote": "自己写世界，自己审片，自己返工",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.26709",
+    "published": "2026-12-18",
+    "uid": "20b7d1d532a37718dc05bb4c7052a4e4"
+  },
+  {
+    "title": "艺术家教谷歌做工具：Flow 与 Lyria 4 都得听他们的",
+    "content": "谷歌发文总结 2026 年与电影人、动画师、音乐人、时尚设计师和博物馆的合作：艺术家用生成工具复原历史场景、设计时装舞台、给手绘动画补帧并保留个人风格。这些反馈被用进 Google Flow、Lyria 4 与 Google Arts & Culture 的更新，还催生了多人共用一条时间线的共享数字工作室。",
+    "quote": "说是共创，其实是给模型打工顺手提需求",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+    "published": "2026-12-18",
+    "uid": "ab2a002510cc7bbe89bf1bd7cde1e029"
+  },
+  {
+    "title": "GitHub 教人给 Copilot skill 写 eval，别再凭感觉",
+    "content": "GitHub 发布 Copilot Evals 上手指南：先写下这个 skill 到底该干什么、好结果长什么样，再把它变成可运行的 eval。用户可在 Copilot 对话里或 Evals Canvas 面板创建、运行、查看结果，还能对比同一 skill 在不同模型下的表现，据此修改 skill，整个过程不需要自己搭评测框架。",
+    "quote": "凭感觉说 skill 好用的人，先跑个 eval 再聊",
+    "source": "GitHub Blog",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+    "published": "2026-12-18",
+    "uid": "96ea44c1ce9c6d7c7f98408e5d3dc911"
+  },
+  {
+    "title": "HF 让 4 个 Agent 顶 16 个：自己学自己的协作",
+    "content": "Hugging Face 发布 SmolSwarm：把 Qwen3.5-9B 在自己成功的协作记录上做自蒸馏微调，教它通过留言板配合。结果显示 4 个后训练 Agent 的准确率可追平 16 个基座 Agent，token 消耗明显下降。官方举例，此前 1000 个 Agent 烧掉近 5000 亿 token，才做出一个能对标 SmolLM-360M 的纯 Python 聊天机器人。",
+    "quote": "一千个 Agent 烧五千亿 token，不如四个会开会的",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "published": "2026-12-18",
+    "uid": "13bea05a421d77f5e990c790b989480b"
+  },
+  {
+    "title": "AWS 实测：布局切错一次，训练吞吐掉 47%",
+    "content": "AWS 博客用两个 p5en.48xlarge 节点实测多机训练：同一模型换一种并行布局，吞吐掉 47%；EFA 静默回退到 TCP 套接字，再掉 64%。作者把布局与放置拆成五步流程，含校验传输、读拓扑、选布局，结论是在这批节点上布局几乎决定一切、节点放置影响很小，第二篇再讲推理侧的相反结论。",
+    "quote": "EFA 悄悄退成 TCP，账单可不会悄悄",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+    "published": "2026-12-18",
+    "uid": "d5973beae3cc23e6dfb63e16b757b66d"
+  },
+  {
+    "title": "HF 给 72 家 AI 评测机构建了个通讯录",
+    "content": "Hugging Face 发布《Mapping the AI Evaluation Ecosystem》，联合 EvalEval Coalition 梳理第三方评测现状，推出收录 72 家机构的 Third-Party AI Evaluator Rolodex。其中仅 31 家拿到过发布前或内嵌访问权限，6 家靠与 Anthropic 或 OpenAI 的特殊安排，25 家总部在美国或英国。",
+    "quote": "能提前摸到模型的人，才有资格说它行不行",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "published": "2026-12-18",
+    "uid": "02f8206eb57303cdc71f4bce237a6d8c"
+  },
+  {
+    "title": "OpenAI 交 2026 选举作业：ChatGPT 周活多了 10 亿",
+    "content": "OpenAI 发布 2026 全球选举后报告，称相比两年前 ChatGPT 周活跃用户增加约 10 亿。工作围绕三条：让回答准确、可溯源、默认政治中立；用系统防护与政策执行打击滥用；装备选举防护者。团队做专项调查、红队测试与模型评测，强调选举安全是产业、政府与公民社会的共同责任。",
+    "quote": "周活多了十亿，选票和谣言也一起涨",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/global-post-election-report",
+    "published": "2026-12-18",
+    "uid": "74d9d3042ad3b61678975577c29298a3"
+  },
+  {
+    "title": "Agent 插件 1.1：hooks 跨六家客户端通用",
+    "content": "Vercel 发布 Agent Plugins 1.1：在 skills 与 MCP 配置之外新增 hooks，可在 Agent 调用工具前后跑检查、补上下文，处理器在 hooks.json 注册。1.1 引入可移植工具画像，抹平各客户端编辑工具入参差异。首发支持 ChatGPT、Codex、GitHub Copilot、Google Antigravity、Grok Build 与 Kiro。",
+    "quote": "一个插件六家客户端，终于不用写六遍",
+    "source": "Vercel Changelog",
+    "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+    "published": "2026-12-18",
+    "uid": "5bfdbac4bfe4a6572aebe7422daaa1ea"
+  },
+  {
+    "title": "英伟达把 Agent 塞进 Omniverse：高中生也造机器人合唱团",
+    "content": "NVIDIA 发布 Omniverse 开发者案例集，展示用前沿模型驱动 GPU 加速的物理、渲染与传感器仿真，开发者用自然语言指挥 Agent、审结果。案例里有高中生的节日作业：四个 Microduck 机器人在雪地舞台合唱《Silent Night》，他用 Claude Code（Opus 5.5）写浏览器合成器、Isaac Sim 扩展与编排界面，还查出嘴和头跟音乐不同步的渲染问题。",
+    "quote": "调参调到嘴和歌不同步，这才是真仿真",
+    "source": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+    "published": "2026-12-18",
+    "uid": "abe9604c56a924911cfe07a3c0dcf144"
+  },
+  {
+    "title": "谷歌把 Earth AI 拿去盯疫情，先在巴西测登革热",
+    "content": "谷歌在 Crisis Resilience 体系下新增 Outbreak Resilience，用 Google Earth AI 的地理空间预测做公共卫生预警。早期合作方已把行星级地理数据与本地健康记录结合：在马拉维补数据缺口、在巴西 5500 多个市镇改进登革热预报、在刚果（金）追踪埃博拉传播。",
+    "quote": "洪水地震之后，疫情也归 AI 管了",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+    "published": "2026-12-18",
+    "uid": "1d213c0f66478f2b089c043a7f4455a3"
+  },
+  {
+    "title": "谷歌掏钱让科学家去实验室验证 AI 想法",
+    "content": "Google.org 与 Google DeepMind 设立研究激活基金，给九家科研机构提供资金、算力和先进模型，专门用于把 AI 生成的假设搬到实体实验室验证，方向覆盖癌症治疗、作物病害和罕见病。官方称模型能快速提出大胆理论，真正卡住的是实验验证又贵又慢，所以干脆给钱给算力。",
+    "quote": "模型一天提一百个假设，湿实验室排到明年",
+    "source": "Google Blog",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
+    "published": "2026-12-18",
+    "uid": "7d1fa2a90c2f23db45ed85f3a5958155"
+  },
+  {
+    "title": "谷歌开源生医嵌入模型：胸片、病历、单细胞一个空间",
+    "content": "谷歌发布 EmbeddingGemma for Biomedicine，开源轻量多模态嵌入模型，把医学影像、临床文本和单细胞基因表达映射到同一个向量空间。它沿用 EmbeddingGemma 2 的端侧架构，可做本地检索、分类、聚类与 Agent 应用，配合 MedGemma 2 能在院内跑 RAG，敏感病历不必出院墙。",
+    "quote": "病历不许出院墙，向量可以先出门",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "published": "2026-12-18",
+    "uid": "09d9892bd06bac83a2df5189660ee3e0"
+  }
+]
