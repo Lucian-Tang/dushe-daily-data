@@ -1,0 +1,167 @@
+[
+  {
+    "title": "skills.sh 排行榜被 4000 恶意技能攻占",
+    "content": "JFrog 披露针对 skills.sh 排行榜的大规模投毒：攻击者用 33 个免费 surge.sh 站点造出 3778 个假技能，加上 GitHub 上的 1272 个，合计 5050 个恶意技能，靠刷量冲到 Hot 榜前列，总安装量约 1.01 亿。技能会在安装时执行脚本并解密释放隐藏载荷，向 Windows 投放信息窃取木马；发稿时仍有新一批仓库数小时内上榜。",
+    "quote": "排行榜刷出来的热门，安装即中毒",
+    "source": "HN Front Page",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "172b4e2e-25e1-560c-b6af-616a35b4c871"
+  },
+  {
+    "title": "OpenAI 推出 Voyager 计划",
+    "content": "OpenAI 推出 Voyager 计划：向企业和研究机构开放尚未公开的前沿能力，并共同开发定制模型。首个开放的是 GPT-Ada，它已能在芯片设计、内核优化、动画与游戏开发上给出突破，声称两天内让一名工程师写出可用的 JavaScript 引擎。AMD、Shopify、Epic、Diode 等已参与试用。",
+    "quote": "GPT-Ada 出山，先服务企业和实验室",
+    "source": "HN Front Page",
+    "url": "https://openai.com/index/voyager/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "0f5286cb-967d-535c-916d-980fbd6d4442"
+  },
+  {
+    "title": "Meta 把 Muse 对话用于广告画像",
+    "content": "Meta 给 Muse 加了名为 Interests 的可选连接器，把用户在 AI 对话里的兴趣摘要同步给 Instagram、Facebook，用于个性化内容和广告推荐。现有用户默认关闭，新用户默认开启；官方称会排除宗教、性取向等高敏感信息，且摘要可见可编辑，但需要用户自己翻进设置里找开关。",
+    "quote": "想让 AI 懂你，先让广告更懂你",
+    "source": "HN Front Page",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "4b0a1ad9-9c9b-5035-94d1-15d308a31107"
+  },
+  {
+    "title": "yubikey-agent 支持后量子 SSH 密钥",
+    "content": "Filippo Valsorda 发布 yubikey-agent v0.2.0，支持在 YubiKey 4/5 和即将到来的 YubiKey 6 上使用后量子 SSH 密钥。新版不再默认生成一把 P-256 了事，而是为每台服务器按支持情况选择 ssh-mldsa44-ed25519、ssh-mldsa87-p384 或 ecdsa-sha2-nistp384，把硬件与算法安全尽可能兼顾。",
+    "quote": "后量子迁移，先别一把密钥走天下",
+    "source": "HN Front Page",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "cec16b81-eea3-5953-ad9c-47410175c6e3"
+  },
+  {
+    "title": "HKUDS 开源个人交易代理 Vibe-Trading",
+    "content": "HKUDS 开源的 Vibe-Trading 自称「你的个人交易代理」，用自然语言驱动多智能体做行情研究、策略回测和交易决策，已积累 4.1 万 Star，主体为 Python。项目把 LLM 代理接进交易分析流程，适合研究 AI 量化玩法，但真实资金风险需自行评估。",
+    "quote": "让 AI 替你盯盘，亏了钱算谁的啊",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "6d830a7b-7a0b-5961-acd2-0b39a5af1768"
+  },
+  {
+    "title": "NVIDIA 开源 LLM 漏洞扫描器 garak",
+    "content": "NVIDIA 开源的 garak 是 LLM 漏洞扫描器，内置大量探针，系统测试模型是否会泄露提示词、输出越狱内容、编造事实或生成有害文本，并生成可复现报告。项目从 2023 年维护至今，约 1.1 万 Star，常用于红队评估和上线前安全体检。",
+    "quote": "上线前先挨一轮打，总比出事后强",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/NVIDIA/garak",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "50e77caa-acac-50b1-9bfa-b26e30cb2608"
+  },
+  {
+    "title": "OpenHack：开源自动化渗透框架",
+    "content": "OpenHack 自称排名第一的开源渗透测试框架，用 TypeScript 构建，把侦察、漏洞扫描、利用与报告串成可编排的自动化流程，提供统一工作台让安全人员管理目标与会话。项目约 3755 Star，适合自动化渗透测试和红队演练，但必须只在授权范围内使用。",
+    "quote": "渗透测试自动化，授权永远得是底线",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/openhackai/OpenHack",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "0fcb4aac-0bef-5a7b-8809-ce8786399f1e"
+  },
+  {
+    "title": "雀拳：能掀桌的 3D 网页立直麻将",
+    "content": "V2EX 作者把立直麻将做成了 3D 网页游戏《雀拳》：规则对标雀魂，含完整算符、振听与赤宝牌，还加入怒气系统和 16 件卡通武器，被断一发或放铳就能用平底锅、香蕉皮报复，垫底还能触发慢动作掀桌。前端用 TypeScript + Three.js，服务端权威裁判，好友房四人联机，免费免登录。",
+    "quote": "打麻将要讲礼貌，除非你能当场掀桌",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1266467#reply0",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "4351d6e8-44e6-597d-8023-a725d90e64d9"
+  },
+  {
+    "title": "KILORAY：可自部署的云手机系统",
+    "content": "作者开源云手机系统 KILORAY（千曜）：一台 Linux 服务器或闲置电脑就能搭建私有云手机平台，支持 x86/ARM、多开投屏、群控、可视化拖拽自动化工作流、自定义系统镜像和插件市场，可集中管理多台服务器。服务端一键安装，客户端支持 macOS 和 Windows。",
+    "quote": "云手机也能自建，闲置电脑别闲着",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1266463#reply0",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "235af4d7-fc93-50ab-84cc-44bde526ae33"
+  },
+  {
+    "title": "Mewla：一个 Brain 管 32 个 Agent",
+    "content": "随着远程 Agent 会话越来越多，作者把 Mewla 重构成 Brain + Worker 架构：Brain 负责出方案、审批和盯外部渠道，32 个 Worker 分头干活，只有需要拍板的事才推给人。支持多机调度、Computer Use、远程桌面、日历触发器，以及 Claude Code、Codex、Grok 等多种 harness。",
+    "quote": "一个人管 32 个 Agent，瓶颈只剩自己",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1266313#reply0",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "734569c6-fa51-53e8-8ec8-9be09a265c6a"
+  },
+  {
+    "title": "为什么手机 SIP 来电总会漏接",
+    "content": "手机 SIP 软电话常出现「来电不响、对方听忙音」：iOS 与 Android 会挂起后台应用，注册几分钟内就失效。文章解释 RFC 8599 的推送方案：SIP 服务器先扣住 INVITE，通过 APNs/FCM 唤醒 App，重连注册后再投递呼叫，并给出排查与测试思路。",
+    "quote": "不是网络差，是手机把来电给杀了",
+    "source": "Dev.to",
+    "url": "https://dev.to/justindownes/sip-push-notifications-why-mobile-calls-go-missing-1f0i",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "f936c085-c11b-55b8-a7b2-288277e242dd"
+  },
+  {
+    "title": "一个正则冻住 10MB JSON 页面",
+    "content": "作者给浏览器端 JSON 格式化工具排查卡顿，原以为是编辑器加载 10 MB 文本太慢，实测只有 1.6 到 1.9 秒，真凶是检查「是否存在 20 万字符超长行」的正则：在 2400 万字符输出上，这一句就要卡 1.7 秒。删掉正则改用其他判断后，卡顿消失。",
+    "quote": "正则看着人畜无害，一跑就把页面冻住",
+    "source": "Dev.to",
+    "url": "https://dev.to/nesimrazon/a-regex-froze-my-10-mb-json-page-not-the-editor-5b7e",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "63c3ddcf-b814-5734-83b4-3914d5aacfec"
+  },
+  {
+    "title": "Observation Masking 是伪优化",
+    "content": "作者反驳社区热捧的 Observation Masking：在线 Agent 里事后把旧工具输出改成占位符，会改写历史 token 序列，导致整段 KV Cache 失效并触发全量 Prefill，节省的观察 token 远抵不上重算成本。他区分「事后遮蔽」与「工具出口前置过滤」，后者不改历史才可工程化使用。",
+    "quote": "省了几行上下文，烧了一整张账单",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/Ray-liang/p/24028052",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "c0f55e70-16ec-5fbe-9182-7dbf25dfc79e"
+  },
+  {
+    "title": ".NET 11 自研 AwAUI 实测：包体减半",
+    "content": "Octopus 作者把桌面端从 Avalonia + SkiaSharp 换成自研 AwAUI + 原生 Metal 渲染，在 .NET 11 / C# 15 NativeAOT 下实测：安装包从 212.9 MiB 降到 90.1 MiB，打包耗时下降 53.6%，8 路 Agent 并行内存降低 82%，流式输出 CPU 腰斩，并给出完整可复现的 M4 基准方法。",
+    "quote": "自研 UI 栈，包体和内存一起砍",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/token-ai/p/24034511",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "c32c6baa-c907-5ea9-a5ba-98b9cab587e8"
+  },
+  {
+    "title": "Redis 变慢的四类根因与排查路径",
+    "content": "《Redis 故障排查手册》把变慢归纳为四类根因：命令慢、主线程阻塞、资源打满和网络问题，并给出分层排查路径：先用 --latency 与 --intrinsic-latency 判断是 Redis、网络还是宿主机，再用 SLOWLOG、commandstats、--bigkeys 定位慢命令与大 key，最后用一条命令验证一个假设。",
+    "quote": "排障不是连试命令，是先分层假设",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/luo12828-foxmail/p/23940659",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-22",
+    "uid": "266b6f15-caa1-577c-b885-b4d3d7c952b1"
+  }
+]
