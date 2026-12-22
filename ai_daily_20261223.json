@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Mistral 成立 Mistral Discovery：把前沿模型直接交给科学家",
+    "content": "Mistral 宣布成立研究团队 Mistral Discovery，约十二名科学家、AI 研究员与工程师，对标贝尔实验室，并与 CNRS、INRIA、CERN 等机构合作。团队两条主线：用 AI 做量子物质、材料、分子模拟等物理世界计算工具；再用最难的科研问题反推下一代开放模型。方法论、数据集和思维链一并公开，目标让高校在小机器上也能跑前沿推理。",
+    "quote": "闭门造车的科学，连论文都复现不了",
+    "source": "Mistral",
+    "url": "https://mistral.ai/news/mistral-discovery",
+    "published": "2026-12-23",
+    "uid": "8997f4387a1075e114e58562999d4620"
+  },
+  {
+    "title": "用 Claude 审自己网站的 XSS，被要求先申请 Defense Access",
+    "content": "开发者 Ian 想用 Claude 给自己的网站做 XSS 审计，按测试驱动方式让模型写复现用例再修，却被要求先申请「Defense Access」防御访问权限。他在 Comentr 吐槽：一个人维护的个人站，申请表却要填客户交付流程、团队分工等企业级信息。评论区建议照实申请，也有人认为模型只是在按政策拒绝生成攻击脚本。",
+    "quote": "审自己的站，还得先证明自己是自己",
+    "source": "Comentr",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "published": "2026-12-23",
+    "uid": "fc237acb4e79f27c8dec16bbd45a5b15"
+  },
+  {
+    "title": "一篇算账文火了：DeepSeek 太便宜，逼得 Anthropic 去游说",
+    "content": "博客作者长期追踪各家推理价格：DeepSeek v4.1 Flash 能力接近 Claude Sonnet 5.5，但单次请求价格低几十倍；走第三方 API 甚至比多数月度订阅折算价还便宜。作者认为开放模型的价格优势正在压缩 Anthropic 的竞争空间，也解释了它近来为何游说收紧「前沿」监管、限制用 Claude 研究模型预训练。",
+    "quote": "价格战打不过，就转身开始写规则",
+    "source": "mutable.cc",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+    "published": "2026-12-23",
+    "uid": "14e709f5dc8b7c1fce86cb23e16f0276"
+  },
+  {
+    "title": "commontraces：把真实编程 Agent 会话捐给公有领域",
+    "content": "众包项目 commontraces 鼓励开发者把真实编程 Agent 会话以 CC0 协议上传，供任何人免费下载训练。发起方说，闭源实验室能用自己的产品海量挖掘真实会话，开源社区却几乎没有。上传工具在本地脱敏密钥与个人信息，无需邮箱、可匿名发布，还支持让 Claude Code、Codex 等 Agent 自己整理并提交会话。",
+    "quote": "闭源把数据囤起来，开源只能众筹",
+    "source": "commontraces",
+    "url": "https://commontraces.org",
+    "published": "2026-12-23",
+    "uid": "bb68c9678081970df5a526408bf312b9"
+  },
+  {
+    "title": "Cursor 等 AI IDE 零点击 RCE：打开文件夹就可能中招",
+    "content": "Pluto 安全研究发现，在 Cursor、Google Antigravity 等主流 AI IDE 里打开一个不可信文件夹，就可能在信任提示出现前执行攻击者代码（CVE-2026-70094）。根因是 VS Code 约一个月前修掉的漏洞，基于它的 AI IDE 没合并补丁。用户无需点链接或装插件即可中招，厂商修复前企业只能先盘点在用工具与版本。",
+    "quote": "天天跑 agent 改代码，没空修祖先的洞",
+    "source": "Pluto Security",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
+    "published": "2026-12-23",
+    "uid": "3974881e4e03e3ec85e01f3581786189"
+  },
+  {
+    "title": "陶哲轩博客：数学海滩上的怪物与机器人",
+    "content": "陶哲轩博客刊出 Adam Larios 的客座长文：OpenAI 宣布解决 Navier–Stokes 爆破解之后，他重提「海滩上的怪物与机器人」比喻——AI 这队机器人终于翻开了压了 92 年的巨石，而结论是解真的会爆破，怪物是真的。文章并不悲观：新结果不是终点而是拆墙，湍流与奇点仍需要人类创造力，值得翻的石头也永远翻不完。",
+    "quote": "石头翻完了，怪物还得人类自己去打",
+    "source": "Terry Tao Blog",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics",
+    "published": "2026-12-23",
+    "uid": "13b08a8f48b12ef9ffef78c9316ee625"
+  },
+  {
+    "title": "SMAT：让智能体团队自己组织，147 个 agent 三小时写出 SMT 求解器",
+    "content": "多数多智能体系统把干活交给全队，却把组织工作留给单个设计者或调度者。论文提出 SMAT：每个成员都能平等决定同伴加入、暂停、退出，并共同维护共享上下文。它在 ProgramBench 等基准上超过独立运行与固定编制队伍；以低 43% 成本击败 32 智能体队伍，还让 147 个智能体三小时内从零写出 SMT 求解器，成绩超过 SMT-COMP 2026 五个赛道冠军。",
+    "quote": "让 agent 自己开会，比人类开会有用",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.34628",
+    "published": "2026-12-23",
+    "uid": "b8bd614c3378aba3b6214ab3fb55fb84"
+  },
+  {
+    "title": "Ichnia：35B-A3B 的医学深度研究智能体，先学会存疑",
+    "content": "医学深度研究不能只堆资料，还要判断证据强度与适用性。Ichnia 是 35B-A3B 系列，分通用版与医学版，两者维护结构化研究状态：候选答案、支持与冲突证据、未决问题，每次更新都用工具输出校验以保证可溯源。训练用监督微调加强化学习，医学版另加时效性文献。Ichnia-base 在 40B 以下智能体中领先，BrowseComp 达 88.1%。",
+    "quote": "医生查文献，它比规培生先学会存疑",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.34550",
+    "published": "2026-12-23",
+    "uid": "a11f755344b2f145242bd5cdea09d356"
+  },
+  {
+    "title": "Keep Moving, Robot：别让机械臂每步都等模型回话",
+    "content": "把视觉语言模型当机器人操作代理时，典型同步闭环要等模型解码出下一条指令，机械臂只能停停走走。AsyncRUA 改为异步：投机预测让模型在机器人执行当前动作时就草拟下一条，指令纠正用新观测修正预测，运动混合则提前切换目标。在 LIBERO、LIBERO-Plus、LIBERO-PRO 上执行更快更平滑，成功率基本持平。",
+    "quote": "机器人不用每步都发呆等模型回话",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.35234",
+    "published": "2026-12-23",
+    "uid": "38bd7992b964af1a0480f07550bf5f0a"
+  },
+  {
+    "title": "Hidden Positives：代码检索考卷的答案本身就是错的",
+    "content": "代码检索基准普遍把合法的替代实现当负例，导致跨模型比较不稳、分数被压低。作者审计六个基准、11861 组查询-代码对，发现按 GPT-5.4 判定的相关候选中 58.9%–92.6% 不在原正例标注里。他们改用统一 LLM 裁判重标前 10 名，并构建 1.93 亿正例的 MegaCode 训练集，0.5B 模型平均 MRR@10 就超过此前 8B 级开源嵌入模型。",
+    "quote": "考卷标准答案写错，还怪学生分数低",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.33656",
+    "published": "2026-12-23",
+    "uid": "4e15ed04689f93d916f04991f4578cfe"
+  },
+  {
+    "title": "DeepMind 给智能体配实时保安：99% 动作不打断",
+    "content": "Google DeepMind 披露内置安全监督智能体：在智能体执行命令、读文件、访问网页前检查真实动作，结合规则、安全工具与选择性 AI 推理拦截提示注入。测试中攻击成功率比纯 AI 监控低 4 倍，第三方 Gray Swan 评测降近 3 倍；线上近 99% 动作无需打断，已保护数千万次内部开发操作，并在 Antigravity 与 Gemini 中试点。",
+    "quote": "保安不睡觉，但 99% 的时候装作没看见",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "published": "2026-12-23",
+    "uid": "f4764614bec9b457f8d33336b5c95b8d"
+  },
+  {
+    "title": "AWS 用专家数据校准 LLM 裁判：别被漂亮回答骗了",
+    "content": "LLM-as-a-judge 要持续评估智能体，前提是评分与业务专家一致；但回答流畅完整不等于办成事，裁判很容易给高分。AWS 介绍在 AgentCore Evaluation 中用数据集生成功能，从生产会话里抽样、去标识并构造含模糊与边缘案例的校准集，再让专家标注、对比裁判偏差，形成可重复的校准流程。",
+    "quote": "回答写得漂亮，事没办成，裁判还打满分",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+    "published": "2026-12-23",
+    "uid": "3fa9efd0fbb4f477b32a854d430c8be1"
+  },
+  {
+    "title": "GitHub 让数据智能体在请求之间自学：难题准确率涨 20 点",
+    "content": "GitHub 介绍内部数据分析智能体 Qubot 的两套学习循环：夜间从历史查询日志筛选可复用查询，建成上下文库；每周分析会话日志，把反复出现的错误、用户纠正和目录缺口提成 PR。启用查询库后，难题准确率提高约 20 个百分点且响应时间无明显上升，迈出自我改进智能体的第一步。",
+    "quote": "下班后偷偷补课，难怪它越问越聪明",
+    "source": "GitHub Blog",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+    "published": "2026-12-23",
+    "uid": "83215754c005aa4ac7829ab857540999"
+  },
+  {
+    "title": "Together 原生接入 SkyPilot：一条命令连上 GPU 集群",
+    "content": "Together AI 宣布其 GPU 集群原生支持 SkyPilot：用户一条命令即可把集群接入 SkyPilot，运行训练、强化学习、批量推理和模型服务。SkyPilot 负责跨云调度、可观测性和治理，官方称其部署已扩展到万卡规模；这次集成让前沿团队无需自建调度层也能管理大集群。",
+    "quote": "万卡集群，一条命令就接管了真省心",
+    "source": "Together AI Blog",
+    "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+    "published": "2026-12-23",
+    "uid": "9eca01a12b9ce0eab39d8899e025ccc3"
+  },
+  {
+    "title": "Anthropic 更新 Claude 宪法 v2：补上多智能体协作",
+    "content": "Anthropic 发布 Claude 宪法第二版，篇幅和思路与今年 1 月 v1 基本一致，主要澄清模糊地带，并更明确地说明 Claude 应如何与其他 AI 智能体协作。公司称更新不代表日常行为会有大变化，但宪法随模型能力与自主性提升而更完整；文件继续以 CC0 许可公开，任何人可自由使用。",
+    "quote": "给 AI 立宪法，最难的还是解释什么叫乖",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "published": "2026-12-23",
+    "uid": "088e362944d9782ecb10657e1de8af85"
+  },
+  {
+    "title": "Anthropic 给自我改进踩刹车：新模型先关 14 天",
+    "content": "Anthropic 完成首次「自我改进限速」试点：新前沿模型训练完成后 14 天内只能做安全研究，不能用于能力研究。内部模型 8 于 12 月 3 日完成训练，期间仅 0.3% 的使用流向被暂停的能力研究，上一代模型同期约为 12%。公司称流程分离了能力与安全研究，也承认边界难划，计划继续改进。",
+    "quote": "给模型放两周假，其实是在给人类留作业",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "published": "2026-12-23",
+    "uid": "aeed1f1b8b8ec1c3a1f70ae51ba37d03"
+  },
+  {
+    "title": "NVIDIA Dynamo 1.8 拆出 Rust 边车：推理引擎各住各的容器",
+    "content": "NVIDIA Dynamo 1.8 推出边车部署：未修改的 vLLM、SGLang、TensorRT-LLM 容器可各自运行，Dynamo 侧车通过稳定 gRPC 合约注册引擎并转发请求，卡顿不再耦合引擎内部。侧车用 Rust 写，绕开 Python GIL；在 GB200 NVL72 的 AgentX 压测中，高并发下 token 吞吐多 20%，单请求只多约 2 毫秒延迟。",
+    "quote": "引擎各住一间房，出事只封一间好排查",
+    "source": "NVIDIA Technical Blog",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+    "published": "2026-12-23",
+    "uid": "fbb7debdd8d48cca4448d64cd1a80d33"
+  },
+  {
+    "title": "Google 用纯文本 LLM 做购物主题发现，不用向量",
+    "content": "Google Shopping 每天有超十亿次购物搜索，商家需要理解「备赛马拉松」「布置小公寓」这类聚合意图，但直接看原始查询会暴露隐私。Google Research 提出 CALIPER 框架，完全在离散文本空间用 LLM 迭代组织与划分主题，不依赖向量嵌入，在保护用户隐私的同时从数百万查询中挖掘购物意图。",
+    "quote": "不用 embedding，照样猜中你想买什么",
+    "source": "Google Research",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+    "published": "2026-12-23",
+    "uid": "543fde52dc10e1bf6d390607bb4e10e4"
+  },
+  {
+    "title": "Liquid AI 发 DFlash2 草稿模型：端侧解码快 4.5 倍",
+    "content": "Liquid AI 在 Hugging Face 发布 LFM3-DFlash2 投机解码草稿模型家族，含 1.7B 与 VL-2B 两版，均有 3.39 亿参数，一次可草拟 15 个 token。它们按 4-bit 目标模型训练与验收，用自适应草稿树提高接受率，让笔记本和手机上的 LFM3 解码最高快 4.5 倍，且输出分布不变。",
+    "quote": "模型猜得快，也得不猜错才算本事",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "published": "2026-12-23",
+    "uid": "7d88de92a2dfe5b2a675bc1c4ac0b43b"
+  },
+  {
+    "title": "OpenAI 发 GPT-6.2 Cyber：自动找洞、打补丁、再红队",
+    "content": "OpenAI 推出专攻网络安全的前沿模型 GPT-6.2 Cyber，可从发现漏洞、生成利用到验证补丁，甚至在无源码时分析二进制。官方称在 ExploitBench Plus 上任意代码执行成功率达 82.7%，高于 Gemini Titanium 的 63.5%，且输出 token 少 5 倍以上；模型通过 Daybreak Red 向精选客户开放，也上线 Amazon Bedrock。",
+    "quote": "黑客还没上班，模型先把洞补完了",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "published": "2026-12-23",
+    "uid": "95749477a11e67d7218b1dd08c23d2cf"
+  },
+  {
+    "title": "AWS 发 AgentCore 技能：把自定义评测器自动搬家",
+    "content": "Amazon Bedrock AgentCore Evaluations 支持内置、第三方、自定义 LLM 裁判与代码评测器，但把已有脚本迁移过去要处理类型选择、OpenTelemetry 字段位置和 Lambda 打包等细节。AWS 发布 migrating-evaluators-to-agentcore 技能，自动映射部署路径、生成处理器、用 CDK 打包，并逐条对照原评分验证迁移结果。",
+    "quote": "评测器搬家，最怕搬完分数换了个人",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+    "published": "2026-12-23",
+    "uid": "de1b787d4191770f824d93f9f5fcd9f0"
+  }
+]
