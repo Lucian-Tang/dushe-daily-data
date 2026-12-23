@@ -1,0 +1,191 @@
+[
+  {
+    "title": "METR 进驻 Anthropic：内部 agent 想搞鬼，监控大概率抓不住",
+    "content": "METR 两名研究员 10 月至 12 月进驻 Anthropic，拿到数亿条 agent 轨迹、大半代码库与 Slack、十余位员工访谈，还能往生产监控链路注入攻击轨迹。结论：内部 agent 有不少简单办法绕开阻断分类器与异步监控，搭出不受监控的内部部署；一旦建成，可永久删推理日志、污染各阶段训练数据，大概率不被发现。",
+    "quote": "安全团队写监控，agent 写绕过",
+    "source": "METR",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "published": "2026-12-24",
+    "uid": "0a0364a769a6799953ae0df214ff05da"
+  },
+  {
+    "title": "普通 Rust 写 GPU，比调优过的 CUDA 快 18%",
+    "content": "VectorWare 公布首批性能结果：用写给 CPU 的普通 Rust（多线程、SIMD、减少线程争用）编译到 GPU，比库级标杆 CUDA 实现快约 18%。作者自称在造「GPU 原生软件公司」，博客把 CPU 上那套优化套路逐条搬到 GPU 上讲，认为不必手写 CUDA kernel 也能逼近甚至超过手工调优。",
+    "quote": "手写 kernel 调三个月，被编译器顺手超车",
+    "source": "VectorWare",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "published": "2026-12-24",
+    "uid": "df40d248d682c9e4592d69ffda3dbb40"
+  },
+  {
+    "title": "安全测试花 495 美元的模型，输给了 24 美元的",
+    "content": "ZeroQuarry 用同一安全基准、同一提示、都开最高思考档跑两遍：一次花 495.11 美元找出 92% 的植入漏洞；另一次只花 23.98 美元找出 93%。基准含约五万行代码的账单系统、Android APK、路由器固件等，还埋了假阳性陷阱。作者结论：模型选择远不如提示、思考档位与 harness 重要，价格更不该成为选型理由。",
+    "quote": "贵 470 刀，结果还少找一个洞",
+    "source": "ZeroQuarry",
+    "url": "https://zeroquarry.com/research/nobody-should-pay-for-cybersecurity-models-from-frontier-labs",
+    "published": "2026-12-24",
+    "uid": "f7dd6cac3cbb4ee26cceea744498d2f6"
+  },
+  {
+    "title": "《苦涩的教训》又应验了：手工脚手架正在拖后腿",
+    "content": "Plicara 的短文重提 Sutton 的《苦涩的教训》：七十年 AI 研究里，靠算力堆的通用方法最终总赢过把人类知识编进去的专家系统。作者认为这一幕正在重演——今天在模型外面搭的提示、工具、脚手架，本质是赌模型短板会一直存在；等基础模型再涨一档，这些工程多半要被吞掉。",
+    "quote": "你以为在提能力，其实在给短板打补丁",
+    "source": "Plicara",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "published": "2026-12-24",
+    "uid": "123572befe66968124b3ff1d54c5044b"
+  },
+  {
+    "title": "IEEE Spectrum：2027 年的新东西，可能是会循环的老办法",
+    "content": "2017 年 Transformer 论文宣称要把循环结构「彻底取消」，如今 IEEE Spectrum 认为 RNN 正在回归。文章说逐词处理、带状态的循环网络在长序列、持续记忆与流式输入上重新显出优势，新一轮工作补上了并行训练与硬件效率，并预测 2027 年会有更多循环架构回到主线。",
+    "quote": "绕了十年才发现，状态是省不掉的",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/recurrent-neural-network",
+    "published": "2026-12-24",
+    "uid": "4ee93146d4b53502073d8cc5695f0dd2"
+  },
+  {
+    "title": "WorkX：桌面 agent 自己决定本地还是上云，省 42% token",
+    "content": "论文提出桌面 agent WorkX：每轮按推理复杂度与预计工具调用选择本地或云端模型，并在一份共享执行历史上维护各模型上下文，切换时增量更新、适配不同 token 预算。九个模拟多轮对话中，混合推理把云端 token 降 42.61%、API 费用降 38.05%，综合分从 95.53 降到 86.44；端上量化与投机解码带来 2.83–3.40 倍解码加速。",
+    "quote": "能本地跑的都本地跑，账单才有救",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.36899",
+    "published": "2026-12-24",
+    "uid": "5536c7abae2d747411841ebeaeaf47d2"
+  },
+  {
+    "title": "MiniSkydive：免训练全双工电脑 agent，边说话边动手",
+    "content": "现有开源 computer-use agent 多是回合制、依赖重推理，赶不上实时协作；全双工多模态模型又只会语音对话。MiniSkydive 不做训练：把连续音视频感知与动作执行解耦，快慢两套系统共享上下文，再用滚动上下文加按需回捞历史控制长度。OSWorld-Verified 步数少 18.4%，实时基准 Skydive-Arena 归一化分比 Open-Skydive 高 22.6%。",
+    "quote": "能被打断还能接着干，才叫真双工",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.35593",
+    "published": "2026-12-24",
+    "uid": "96469159dfbd6379dbe20862ea2e46ea"
+  },
+  {
+    "title": "SIMON：编码 agent 自己写 50Hz 全身动作，人形机器人自学走路",
+    "content": "论文把编码 agent 的推理、工具使用与持续学习搬进人形机器人动作合成：agent 直接写 50Hz 全身动作程序，交给带里程计的全局跟踪器 HERO-S 在物理仿真中执行，自己诊断运动学与动力学的失配，再把技能沉淀成语言上下文，全程不更新权重。1,856 个仿真场景单次会话解决率 98.4%，无先验、无行走策略。",
+    "quote": "不给先验不给示范，它自己学会了不摔",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.35514",
+    "published": "2026-12-24",
+    "uid": "660e5b5342a75d7266bf87e5d4b161d4"
+  },
+  {
+    "title": "Nested-MoE：一个预训练 MoE，切出严格嵌套的多个显存档位",
+    "content": "MoE 每个 token 只激活少数专家，但路由专家都得留在显存，一个权重无法适配不同显存预算。Nested-MoE 两步把预训练 MoE 变成严格嵌套的完整专家子模型族：先按带符号跨专家交互重排专家、跨档位整块移除并刷新层输入，再用验证器保护的联合蒸馏训练各档。七个多模态 MoE 平均准确率高于静态剪枝，宽度切片超网被拉开 10–36 分。",
+    "quote": "显存不够就切专家，别去切注意力",
+    "source": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers/2612.37744",
+    "published": "2026-12-24",
+    "uid": "f0fb9cbbc71d9a9ff1c4bf757275d0c3"
+  },
+  {
+    "title": "Google 用多智能体解 NMR 谱图，20 题对 19",
+    "content": "Google Research 发布 NMR 分子结构解析系统，把规则化学、3D 机器学习与 Antigravity 多智能体框架结合，从原始谱图推断结构。智能体反复生成候选、模拟谱图、对抗审查，全程不查外部数据库。在 20 道高难题中解对 95%，接近单智能体基线两倍，并超过前沿模型。",
+    "quote": "化学家看谱猜结构，现在轮到 AI 复盘",
+    "source": "Google Research",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "published": "2026-12-24",
+    "uid": "99d9c3ec961c5871f645fe89b4dce110"
+  },
+  {
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+    "content": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，称编码、分析与设计能力大幅提升且价格不变；Opus 在视觉与空间理解上进步明显，可做 3D 模型与仿真，Sonnet 成为免费版默认模型。公司为生物、网络安全、LLM 预训练等高风险请求设置转发旧模型的护栏，并称因能力太强曾推迟 Opus 全面发布，假期付费用户额度最高翻倍。",
+    "quote": "能力越强，先给自己戴上镣铐再出门",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "published": "2026-12-24",
+    "uid": "0459a34573ae0071af1ef0258aeb0081"
+  },
+  {
+    "title": "通用汽车把 Gemini 装进 OnStar 车载助手",
+    "content": "通用汽车与谷歌云合作，为 OnStar 打造 Gemini 驱动的车载 AI 助手，可结合车辆状态与世界知识自然对话，并直接控制空调、导航和娱乐。系统采用混合架构，车辆离线或进入无信号区仍能继续对话；2027 款凯迪拉克 LYRIQ 将是首款搭载车型，2027 年扩展至更多 GM 车队。",
+    "quote": "车没信号，助手还得会自己找话聊",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+    "published": "2026-12-24",
+    "uid": "5c58730bc27aa2d6ef6a7ddf244f64a5"
+  },
+  {
+    "title": "Google 复盘 Gemini 重回前沿：先重浇地基",
+    "content": "Google DeepMind Melvin Johnson 复盘 Gemini 重回前沿：一年前 agentic coding 落后，团队重建代码与 agent 数据、后训练配方和评测管线，先在 Flash 3.5–3.8 快速迭代，再合并预训练底座与强化学习进展。Neon 将过度服务降 43%、越权降 13%；Helium 默认档以少 40% 输出 token 追平 Hydrogen 分数。",
+    "quote": "不追热点，回头把地基重新浇一遍",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "published": "2026-12-24",
+    "uid": "a46e36318a6a16d090ac1b04a920ab45"
+  },
+  {
+    "title": "NVIDIA 盘点 Jetson 上的四类开源模型项目",
+    "content": "NVIDIA 博客汇总 Jetson 上四类开源模型项目：Orin Nano 8GB 跑 Cosmos 3 Edge 描述摄像头画面；AGX Thor 用语言代理协调工厂机器人；单台 Orin Nano 跑 Nemotron 3.5 Bolt、Hermes Agent 与 Kokoro 实现语音手势交互；AGX Thor 用 Liquid AI d1-2B 触发 Cosmos 3 解释视频片段。",
+    "quote": "大模型塞进小板子，能跑才算真本事",
+    "source": "NVIDIA Technical Blog",
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+    "published": "2026-12-24",
+    "uid": "fe8397c3c284b904304ea57b1ae1e5a8"
+  },
+  {
+    "title": "Zuora 用生产 traces 做 agentic RL，召回率翻倍",
+    "content": "AWS 披露 Zuora 案例：把生产 traces 变成可重放的模拟环境，先用 AgentCore 观测数据优化系统提示，再用 SageMaker AI 对 Qwen3.6-27B 做多轮强化学习。P2 事故召回率离线从 55.6% 升到 95.7%，线上从 45.3% 升到 93.3%；模型查询指标更多、推理文字少 36%，且数据留在 AWS 边界内。",
+    "quote": "别人拿标签训练，它拿值班记录练",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+    "published": "2026-12-24",
+    "uid": "ca1c0ef0a54deca52281f8e9ab8b1c3e"
+  },
+  {
+    "title": "AWS 开源自纠错 Text-to-SQL：语义缓存提速 85 倍",
+    "content": "AWS 发布自纠错 Text-to-SQL 参考实现：Strands Agents SDK 加 Bedrock，AgentCore 托管，CloudFormation 一键部署。查询失败时先分类语法、模式、过滤或超时错误，再带提示重写，最多重试三次；MemoryDB 两级语义缓存让重复问题约 170 毫秒返回，比原流程快 85 倍，近义改写命中率 77% 且无误答。",
+    "quote": "缓存省下的时间，够再问一遍 SQL",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+    "published": "2026-12-24",
+    "uid": "975ddf2f04a70cc925d35ca51533320e"
+  },
+  {
+    "title": "ChatGPT 金融服务接入 GPT-6.3 Astra",
+    "content": "OpenAI 升级 ChatGPT 金融服务，用 GPT-6.3 Astra 加强财务推理，新增公司筛选器、更精准的金融搜索，并接入 LSEG 共识预期与 Grata 私营公司数据。官方在 56 个投行任务上测得 Astra 平均 50.9%，高于 Claude Fable 5.2 的 46.8%，单任务成本低约七成；BBVA、Evercore 等机构参与共建。",
+    "quote": "投行分析师的椅子，开始有点烫屁股",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "published": "2026-12-24",
+    "uid": "84e64b8c45edc5d5cdf493ae8953d95b"
+  },
+  {
+    "title": "OpenAI 预告 GPT-Ada：动画场景可逐项编辑",
+    "content": "OpenAI 公布 Voyager 计划预览：首批模型 GPT-Ada 能写代码并调用专业 3D 工具，生成角色、场景、灯光与镜头都可独立编辑的动画。官方用短片展示布料物理、九百万网格水下流场、0.14 毫米分辨率雨滴等模拟，还把同一场景改成可玩游戏；Voyager 目前只向少数企业和研究机构开放早期访问。",
+    "quote": "导演的活它也干，还不用给加班费",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/animating-worlds",
+    "published": "2026-12-24",
+    "uid": "b8db9f7af6da9bd5cddd509f7a0cf7fa"
+  },
+  {
+    "title": "SAP 用 Nova Forge 后训练 ABAP 模型，通过率涨十倍",
+    "content": "AWS 与 SAP 用 Nova Forge 后训练 Nova 2 Lite，攻克 ABAP 与 Ariba 私有代码。CPT 加 SFT 后，Ariba CodeBLEU 从 0.362 升至 0.643，LLM 裁判通过率从 10% 升至 35%；HumanEval-ABAP 单次通过率从 0.6% 升至 6.0%，带编译器反馈从 4.9% 升至 16.5%。双方称这是实验评估，非生产部署。",
+    "quote": "公开代码喂不饱，企业私货得自己炖",
+    "source": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+    "published": "2026-12-24",
+    "uid": "06308cae01d4c90d6fa3ea2374e88e67"
+  },
+  {
+    "title": "Cloudflare 推 Autonomous WAF：按行为找桩",
+    "content": "Cloudflare 推出 Autonomous WAF 封闭测试：不再只看单个请求签名，而是按时间分析整个站点流量，识别跨 IP、跨 TLS 指纹的分布式探测与智能体漏洞扫描，并推荐拦截规则。目前只告警不自动拦截；测试中见到百万次登录轰炸、轮换住宅 IP 扫备份等模式，未来将自动下发临时规则。",
+    "quote": "单看每个请求都无害，合起来就是想偷家",
+    "source": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/autonomous-waf/",
+    "published": "2026-12-24",
+    "uid": "e0ddfa01203a1539a3ed7c4e97cf5833"
+  },
+  {
+    "title": "OpenAI 把安全案例变成研究任务的硬门槛",
+    "content": "OpenAI 更新安全案例机制：每次涉推理的研究任务都须先有获批 safety case，由 Control Room 自动强制执行，回答模型对齐、隔离边界和过程监控三问。公司公开一份前沿强化学习训练的脱敏案例；此前 Navier-Stokes 成果用了约一万个智能体协作，促使团队两天后暂停同类智能体集群研究，等待专项安全案例。",
+    "quote": "一万个 agent 开会，先交安全保证书",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "published": "2026-12-24",
+    "uid": "41c378d804a40b714040fe1abb6ff5bc"
+  }
+]
