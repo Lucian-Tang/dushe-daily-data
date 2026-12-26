@@ -1,0 +1,167 @@
+[
+  {
+    "title": "Bookworm：把 PDF 读成 3D 实体书",
+    "content": "Bookworm 是开源的 3D 阅读器，能把 PDF、EPUB、FB2、TXT、CBZ 变成一本可以翻开、翻页、批注的立体书：书页会随抓取位置弯曲，书堆厚度随进度变化，还有书签丝带标记位置。纯浏览器运行（WebGL 2），支持划词高亮与笔记，已上线 GitHub Pages 演示。",
+    "quote": "PDF 终于有了纸书的翻开手感",
+    "source": "HN Front Page",
+    "url": "https://github.com/resarytrew/bookworm",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "46103723-af8b-52a3-8806-5175999ce9b7"
+  },
+  {
+    "title": "nami：不依赖 Nix 的声明式包管理器",
+    "content": "nami 是 Rust 写的声明式包管理器，用一份 user.nami 文件管软件包、dotfiles、环境变量和系统设置。它不自建仓库，直接复用 nixpkgs、Homebrew、Flathub、AUR 等现有来源的预编译包，不依赖 Nix 语言；支持 Linux/macOS，主打比 Nix 更简单、更快。",
+    "quote": "想学 Nix 又怕掉坑，现在有平替了",
+    "source": "HN Front Page",
+    "url": "https://namios.dev/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "51dd3871-0221-5659-be8e-8109131b6d00"
+  },
+  {
+    "title": "glibc 的 cbrt 居然不单调",
+    "content": "作者排序时发现，两个极接近的 double 满足 x<y，但 glibc 的 cbrt(x) 可能大于 cbrt(y)，导致按原值排序、按立方根输出时顺序错乱。他给出最小复现，并翻出 glibc 手册：其数学函数只承诺误差界，并不保证单调性。问题只出现在千亿分之一级别的差值上。",
+    "quote": "数学课本说单调，glibc 说没承诺",
+    "source": "HN Front Page",
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "4c2e354b-306c-5b13-b1d5-eaf41f1e2b8b"
+  },
+  {
+    "title": "软件业旧时代结束：Agent 正在改写一切",
+    "content": "开发者 Nick 回顾 2026 年 agent 编码的跃迁：GPT-6 一波发布后，游戏反编译移植、iOS 跑上安卓、macOS 跑上树莓派、FairPlay 被桌面端秒破，接连出现。他感叹传统软件分发与加密的护城河正在被抹平，自己也从写代码转为指挥 agent，行业规则面临重写。",
+    "quote": "护城河还在，只是里面的水被抽干了",
+    "source": "HN Front Page",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "9de48a2f-3f76-5627-ad22-15765c1c5be7"
+  },
+  {
+    "title": "用了一年 GrapheneOS：离开 iOS 之后",
+    "content": "作者一年前把 iPhone 15 换成 Pixel 10 Pro 并刷入 GrapheneOS，同时把笔记本换成 Kicksecure、推理服务迁到开源模型、用 Hetzner 自托管。文章复盘这一年作为唯一主力机的体验：刷机门槛不高，隐私与权限控制更细，但部分应用兼容性和生态便利仍需取舍。",
+    "quote": "折腾一个周末，换回一整年的清净",
+    "source": "HN Front Page",
+    "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "fc686f82-1a47-59f0-b62f-4bee533e8dc4"
+  },
+  {
+    "title": "agent-sprite-forge：一句话生成 2D 游戏",
+    "content": "0x0funky/agent-sprite-forge 是一组给 AI Agent 用的技能：把一句需求变成 2D 游戏美术，产出角色、动作、地图，甚至能在浏览器里直接玩的完整小游戏。项目 Python 编写，今日登上 GitHub Trending，已获约 7800 星，适合拿来快速验证游戏原型。",
+    "quote": "一句话生游戏，美术师先别急着辞职",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "9fe24488-338b-546a-83ed-f96394842511"
+  },
+  {
+    "title": "Horizon：自托管的 AI 新闻雷达",
+    "content": "Horizon 是一个开源的 AI 新闻雷达，自动抓取、筛选并生成中英文每日简报。支持按兴趣定制信源与排序，输出网页、终端、飞书、微信、邮件等多渠道；新版本加入自定义 Profile。项目 Python 编写、MIT 协议，日更工作流已跑在 GitHub Actions 上。",
+    "quote": "自己给自己推日报，居然还自带排序",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/Thysrael/Horizon",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "f7e95de4-071a-5fe2-bc75-8db4e4d42d82"
+  },
+  {
+    "title": "OpenUI：让模型直接吐出界面",
+    "content": "OpenUI 是一个框架无关的生成式 UI 框架，核心是紧凑、流式的 OpenUI Lang，比 JSON 最多省 67% token。官方提供 React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose 运行时，还能把同一份输出渲染成 Slack、Teams、Discord、Telegram 等平台的原生互动消息。",
+    "quote": "以后 prompt 返回的不是字，是按钮",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/thesysdev/openui",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "92545f53-88b8-507c-abdc-a1af95eb124f"
+  },
+  {
+    "title": "Agent Doctor：离线排查 MCP 配置",
+    "content": "Agent Doctor 是给 Codex、Claude Code、Cursor 等用的离线 CLI，专门排查 MCP 与技能配置问题：同名技能装重复、node 已装但 MCP 起不来、路径指向已移动脚本等。默认只读，不执行配置命令也不连服务；支持 --verbose、--redact，需要 Node 20+，可先用内置 demo。",
+    "quote": "配置看着都没错，可它就是跑不起来",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1267862",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "8b3e0a71-d73e-534d-a442-2b04cc59592d"
+  },
+  {
+    "title": "Baitbox：用假凭据试探 MCP 服务",
+    "content": "Baitbox 是 Go 写的开源安全工具（MIT，无第三方依赖）：一边在临时 HOME 放假凭据、经代理观察 MCP Server 的外联与文件改动；一边静态扫描 Agent Skill 和仓库并输出 SARIF。内置 4 个模拟攻击与 1 个正常对照的离线 demo；作者提醒它只是当前用户权限下的检测工具，不是沙箱。",
+    "quote": "先放好假诱饵，再看它偷不偷东西",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1267850",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "6e595d9f-c84d-521c-97ad-3cd9f74b6d62"
+  },
+  {
+    "title": "41% 印度 SEO 站对 GPTBot 限流",
+    "content": "一家团队在 Google 12 月核心更新后，只读探测了 17 家印度 SEO 与数字营销机构网站：41% 对 GPTBot 返回 429，12% 拦截 ClaudeBot，PerplexityBot 则 17 家全可访问；65% 缺 HSTS 等安全响应头，59% 没有 CSP，平均就绪分 72.4。",
+    "quote": "拦 AI 爬虫很积极，安全头一个不配",
+    "source": "Dev.to",
+    "url": "https://dev.to/nikky_dhale/41-of-indian-seo-agency-sites-we-probed-rate-limited-gptbot-dec-2026-data-28b3",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "abeaf92a-e096-5ed4-8f40-a86be0f4096b"
+  },
+  {
+    "title": "Opus 5.6 强制 30 天留存，击穿 ZDR",
+    "content": "Anthropic 12 月 21 日把 Claude Opus 5.6 列为 Covered Model，在直连 API、Bedrock、Foundry、Google Cloud 与 GitHub Copilot 上强制 30 天数据留存；未获批准的零留存（ZDR）调用会直接返回 400 或 403。文章梳理官方文档矛盾与六种替代方案。",
+    "quote": "签了零留存，模型却说这单不算数",
+    "source": "Dev.to",
+    "url": "https://dev.to/databasin/claude-opus-56-30-day-retention-overrides-zdr-4fel",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "5ff56fcf-8700-5217-b0f4-6cc53eae89ab"
+  },
+  {
+    "title": "Vane.Rpc：一个端口打通 Web API",
+    "content": "博客园文章介绍 Vane.Rpc 的 HTTP 端点设计：同一个端口同时提供 REST、JSON-RPC 2.0、二进制帧、OpenAPI 3.1、静态文件、CORS、Range 与条件请求，共享一份路由表；内建 ProblemDetails、压缩与 405+Allow。作者也划清边界：Identity、CSRF、Cookie Session 仍需 ASP.NET Core。",
+    "quote": "一个端口全塞下，中间件省了一抽屉",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/netcasewqs/p/24087167",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "18ae07cb-bcae-597b-96e9-af0dc31d2ac2"
+  },
+  {
+    "title": "接口返回下单成功，断电后订单没了",
+    "content": "文章用一个断电丢单的事故解释 write 与 fsync 的差别：write 只把数据交给内核 Page Cache，进程被杀未必丢，但整机断电照样没。实测只 write 约 2 微秒，等落盘约 4 毫秒；Java 要调 FileChannel.force，新建文件还要连目录一起 fsync，并对比 MySQL 与 Redis 的三档刷盘策略。",
+    "quote": "write 说成功了，硬盘还没听说",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/leikooo/p/24085529",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "950c5b28-2132-5906-b5fc-6ed4916711cc"
+  },
+  {
+    "title": "Tessera：给 Home Assistant 做触屏",
+    "content": "Show HN 项目 Tessera 用 ESPHome + LVGL 给 Home Assistant 做房间触控屏，覆盖 2.8 到 10.1 英寸多种 CYD/Guition 设备，灯光、音乐、温控、门锁、窗帘、扫地机都能在一块屏上控制，配一个可视化编辑器，支持明暗主题；作者正在寻求赞助维持开发。",
+    "quote": "墙上那块屏，终于不再只是个开关",
+    "source": "HN Show HN",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-27",
+    "uid": "267e6fa6-2e9b-56a4-9659-02e34327c218"
+  }
+]
