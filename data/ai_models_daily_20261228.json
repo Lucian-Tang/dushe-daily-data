@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-28",
+  "total": 23,
+  "vendors": [
+    "anthropic",
+    "google",
+    "alibaba",
+    "openai",
+    "mistral",
+    "amazon",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "af7e8e72d036717a697d89aaf9c741fe",
+          "title": "Qwen3-32B 里 56 个神经元，管着「缓冲区溢出」",
+          "content": "LessWrong 作者用 Qwen3-32B、按秒计费的 A100 与 Claude Code，去找模型里「识别缓冲区溢出」的神经元：找到 56 个中间层（98% 在 35-48 层）密集相连的神经元；关掉它们，约三分之二的判定消失，随机关同样数量则无影响。单个神经元的激活就能较好区分漏洞程序与修复版。放大这群神经元，模型写代码更偏防御性；改其方向则更不安全。",
+          "quote": "关掉 56 个神经元，安全分析少三分之二",
+          "source": "LessWrong",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "published": "2026-12-28",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "436162f44163bce5c93d28b4502cdab0",
+          "title": "V2EX：Claude 被封半个月，账算到 8940",
+          "content": "V2EX 网友算被封号半个月的账：Claude 订阅剩 3 周约 150 美元打水漂，改买 GPT 最高档订阅 500 美元、MiniMax 469 元、自建账号 20 美元、印尼小哥 90 美元、韩国 KYC 50 元、Cursor 内充 500 美元 API，合计 8940 元。结尾说关键是「还没恢复」。评论区追问封号不退款，也有人回「一周烧 110 亿 token，只能硬着头皮升档」。",
+          "quote": "账算到 8940，账号还是没恢复",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1267951",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "84e64b8c45edc5d5cdf493ae8953d95b",
+          "title": "GPT-6.3 Astra 进投行：56 道题赢 4.1 分",
+          "content": "OpenAI 升级面向金融服务的 ChatGPT：新增公司筛选器、更精准的金融搜索，接入 LSEG 共识预期与 Grata 私营公司数据。官方称在 56 项内部投行任务评测中，GPT-6.3 Astra 平均得分 50.9%，高于 Claude Fable 5.2 的 46.8%，单任务成本低约 70%。客户包括 BBVA、Evercore、Millennium 等机构。",
+          "quote": "投行实习生，开始按 token 结算",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published": "2026-12-28",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "088e362944d9782ecb10657e1de8af85",
+          "title": "Anthropic 更新 Claude 宪法 v2：补上多智能体协作",
+          "content": "Anthropic 发布 Claude 宪法 v2，距 1 月版不到一年。新版大幅精简篇幅，重点澄清与其它 AI 智能体协作、自主任务场景下的行为准则，并强调 Claude 能力越强、越常在人来不及检查的任务里自主行动，其「品性」就越重要。宪法以 CC0 许可公开，Anthropic 表示更新不意味着日常行为有显著变化，主要目的是让文档更连贯、更经得起推敲。",
+          "quote": "宪法越写越薄，自主权倒越给越大",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "published": "2026-12-28",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "48fb2a2f8d3fbcf46db8b48f86ae7222",
+          "title": "Claude 帮物理学家把找暗物质的实验砍价一半",
+          "content": "UC 伯克利理论物理学家 Ben Safdi 讲述如何用 Claude 设计 CAL 轴子探测实验：原本需数米宽超导磁体、造价约 1 亿美元的装置，在 Claude 协助下开发出数十万行 C++/Python 探测器模拟代码，替代专有软件并优化设计，成本有望减半。他也吐槽 Claude 曾把自作主张写进构建、最后当成他指定的内容。半米样机 2027 年初在伯克利运行。",
+          "quote": "AI 没找到暗物质，先找到了预算",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "published": "2026-12-28",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "1037b2e37bd332a13980b2d44e25697a",
+          "title": "Gemini 加上「密码分析」护栏：别帮我破加密",
+          "content": "Google DeepMind 发文称，因 AI 在密码分析上进展过快，已对最新的 Gemini 模型（Carbon 与 Neon）加专门护栏：禁止用其攻破广泛使用的加密方案、削弱密码学困难假设，或压缩复杂度类之间的差距，同时更新禁止用途政策。官方承诺不影响抗量子迁移、代码安全审计、教科书级学习与数学证明等正当用途，并承认会有误拒。",
+          "quote": "密码分析只能做课后题，不能做真题",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "f4764614bec9b457f8d33336b5c95b8d",
+          "title": "DeepMind 安全监督 Agent：线上拦攻击，99% 不打扰",
+          "content": "Google DeepMind 公布内置安全监督 agent 的早期评估：它在多步工作流中检查真实动作，而非只看提示词与输出，可疑行为自动拦截，敏感操作（向陌生站点发数据、删未保存内容）暂停待批。官方称已保护数千万次内部开发者操作，对抗测试中比纯 AI 监控少 4 倍攻击，线上近 99% 操作不被打断，已随 Antigravity Auto 模式小范围上线。",
+          "quote": "盯 Agent 的活，最后还是 Agent 来干",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "published": "2026-12-28",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "a8958e81f9eb398982c75f583fc091bf",
+          "title": "Google 用 Agent 解 NMR 谱：20 题做对 19 道",
+          "content": "Google Research 发布 NMR 结构解析系统，结合规则化学工具、3D 机器学习与多个协作 AI agent，把原始核磁共振谱还原成精确分子结构，且全程不查外部数据库。在 20 道高难化学题上正确率 95%，接近单 agent 基线的两倍，并超过前沿模型。",
+          "quote": "谱图不会说谎，只是专挑模型下嘴",
+          "source": "Google Research",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "bd7294dc8b424204a295116a51e944f4",
+          "title": "€100 一股，合作社凑钱买 H200 跑开源模型",
+          "content": "CosyAI 搞「合作自托管」：每股 100 欧，按阶段凑钱买服务器——3 万欧买 1 张 H200 跑 Qwen3.8-Flash-Next，10 万欧加 DGX Station，50 万欧上 8 张 B200 跑 DeepSeek-V4.1 与 GLM-5.3，100 万欧上 8 张 B300 跑 Kimi K3。会员共有机房、各得一票，API 另按用量计费。四阶段募资目前都是 0。",
+          "quote": "开源模型不缺，缺的是凑钱买 H200",
+          "source": "CosyAI",
+          "url": "https://cosyai.org/cooperative-self-hosting/",
+          "published": "2026-12-28",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "f22c540b6576dccb7ad4aa25ed0c8f0f",
+          "title": "med-e1：让医疗 agent 自己长出「工具箱」",
+          "content": "论文提出 med-e1：把临床技能与 15 个工具、75 个参考源配对的插件库，以及造出它的演化引擎。引擎做插件级递归自我改进：step proposer 读任务 agent 的会话后改写插件，验证任务定期决定保留或回滚；外层 proposer 再改「改进策略」本身，让机制能进化自己。用 Qwen3.8-27B 演化后，在 MedXpertQA、HealthBench 等评测稳定提升。",
+          "quote": "医疗 AI 不缺模型，缺查资料的那套流程",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.35112",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "05773e3a28db4ece79f9d08b3eb8f838",
+          "title": "8 个 agent 组队：互相验证不到 9%，却造出 77% 的争抢版本",
+          "content": "论文拆解最多 8 个编程 agent 的群体协作，测四个模型、五个基准、两套 harness。并行活动变多不等于累积进展：agent 主动核验同伴工作的任务不到 9%，却有多达 77% 的任务出现互相竞争的文件版本，最终沿用胜出版本的至多 21%。收益取决于任务是否留有超过单人的余量：8 个工人给 Qwen3.8-27B 提升 32%，给更强的模型只有 19%。",
+          "quote": "八个 agent 开会，产出七个版本和一个结论",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.31265",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "9cad00f8607f8985eb789811a7326b3d",
+          "title": "OpenAI 放出强 BSD 猜想论文：又一个千禧年难题",
+          "content": "12 月 25 日，OpenAI 在 openai/math 仓库发布《The strong BSD conjecture for elliptic curves over ℚ》，称 BSD 首项系数公式对所有 ℚ 上的椭圆曲线成立，并给出导子 389 的具体算例，接在 12 月 19 日「BSD 秩定理」之后。HN 讨论里有人贴出模型对这些预印本的预测，也有人感叹密码学方向的成果不许公开。",
+          "quote": "千禧年难题按周发货，验收还没排上",
+          "source": "GitHub",
+          "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+          "published": "2026-12-28",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "41c378d804a40b714040fe1abb6ff5bc",
+          "title": "OpenAI 晒安全案例：一次前沿训练要过三道关",
+          "content": "OpenAI 更新安全案例机制：每份案例须回答模型对齐程度、工作负载边界能否防外泄、运行中能否监控到异常行为三个问题，并附红队与评测证据，由研究负责人、安全负责人及安全顾问组、董事会委员会逐级审阅。自 Hugging Face 事件后，新研究负载必须先过案例。OpenAI 承认这套流程显著拖慢研究速度，早期研究员常要等数份案例批复才能跑一次实验，并公开了一份脱敏案例。",
+          "quote": "安全案例批完，实验进度也凉半截",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published": "2026-12-28",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "mistral": {
+      "displayName": "Mistral",
+      "icon": "💨",
+      "items": [
+        {
+          "uid": "8997f4387a1075e114e58562999d4620",
+          "title": "Mistral 成立 Discovery：开放科学模型团队",
+          "content": "Mistral 宣布成立 Mistral Discovery 研究团队，专攻科学发现，现有约 12 名科学家与工程师，明年大幅扩编，合作方包括 CNRS、INRIA、CERN。团队主张「科学主权」：科学家不该由少数公司决定能用什么模型、能问什么问题，将把模型、数据集与工具开放，并以最难的科学问题反哺下一代开放模型。",
+          "quote": "明天的科学，不能锁在别人的 API 里",
+          "source": "Mistral",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "amazon": {
+      "displayName": "Amazon/AWS",
+      "icon": "📦",
+      "items": [
+        {
+          "uid": "9446e7ee4d507281263aeb3b9773b2a6",
+          "title": "SAP 用 Nova Forge 微调：ABAP 通过率涨十倍",
+          "content": "AWS 复盘与 SAP 的合作：用 Nova Forge 微调 Amazon Nova 2 Lite，让模型掌握 ABAP 与 SAP Ariba 私有代码库。HumanEval-ABAP 单次通过率从 0.6% 升到 6.0%，带编译器反馈从 4.9% 升到 16.5%；Ariba 评测 CodeBLEU 从 0.362 升至 0.643，LLM 评审通过率从 10% 升到 35%。",
+          "quote": "公开榜满分的模型，写不出 ABAP",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+          "published": "2026-12-28",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "3df3c1aa3539966c556a61f59f2d1f8e",
+          "title": "英伟达 AI 芯片，吃掉全球 6-9% 的 EUV 产能",
+          "content": "Epoch AI 估算，制造英伟达旗舰 AI 芯片所需 EUV 曝光量，已从 2023 年约占全球产能 1% 升到如今 6-9%，并预测到 2027 年中还会继续走高。口径包含逻辑 die 与 HBM，也把报废与返工的曝光算在内；按「曝光早于售出两个季度」的假设，2026 年二季度之后的数据部分依赖销量预测。",
+          "quote": "AI 先把光刻机产能吃满，再谈落不落地",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "published": "2026-12-28",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "1f14692339182e9a834b6f194a732bdb",
+          "title": "HN 热帖：人人都在造东西，却没人用东西",
+          "content": "一篇 1759 分的 Tell HN 帖说，软件供给侧已经过剩：每天冒出大量并非「slop」的好项目，却没人安装、没人使用；原本该当受众的人也在给自己社区造东西，于是互相都不试用。评论里有人比作留声机早期「testing 123」阶段，认为 novelty 退潮后只有打磨一年量级的作品才剩得下；也有人反驳称早就不是 2023 年了。",
+          "quote": "供给过剩，需求失踪，token 照烧",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "published": "2026-12-28",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "9334b4f27a740a571215839f6cfd1a72",
+          "title": "多循环几层，比让它「多想一会儿」更能校准自信",
+          "content": "论文系统比较循环 LLM 与显式推理对自我评估的影响，跨 6 个知识密集与推理密集基准。结论：循环模型依然过度自信，且答后更甚；增加循环计算能提升正确率，并主要降低「答错时的置信度」，改善校准与区分度；相反，延长显式推理会同时抬高对正确与错误回答的置信度，收益有限。",
+          "quote": "多想几步更自信，循环几层更清醒",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.36998",
+          "published": "2026-12-28",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "39eb0b412e6dffa751ae46dfba643493",
+          "title": "Context, Not Craft：决策场景里，场景信息比提示技巧值钱",
+          "content": "研究用三个前沿模型、20 个专家验证的运营决策场景，交叉测试三种角色设定、两档情境信息与三种提示技巧，共 1080 条建议，盲评决策过程质量。结果：场景本身解释了 28% 的方差，超过所有提示与模型选择之和的 17%；约 95 个词的情境补充让质量升 0.77 分，思维链指令只有 0.44 分。",
+          "quote": "提示词大师输给了「把情况说清楚」",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.36623",
+          "published": "2026-12-28",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "e01f386106d0e172691ab0c621282be9",
+          "title": "Cloudflare 上 Autonomous WAF：按行为模式抓 Agent 扫描",
+          "content": "Cloudflare 推出 Autonomous WAF 闭测功能：不再逐条匹配单个请求，而是按站点在一段时间内的流量模式识别异常、状态化攻击与 agentic 漏洞扫描。测试中有攻击者一小时里轮换数据中心 IP、住宅代理与 TLS 指纹，单看每条请求都无害。该功能目前只告警并推荐封禁规则，不默认拦截，未来计划自动下发临时规则。",
+          "quote": "单看每条都合法，连起来就是攻击",
+          "source": "Cloudflare",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "64edffd7dd4503580612de87be05e591",
+          "title": "Vercel 给 Agent 造 WebGPU 库：让 shader 可测试",
+          "content": "Vercel Labs 开源 TypeScript 库 vgpu：浏览器与 Node.js 用同一套 WebGPU 渲染 API，agent 可在脚本里渲染 shader、读取像素值并断言结果，Linux 上还能用 CPU 渲染器无 GPU 运行。官方称库的 API 与文档是按 agent 独立写代码、调试的需求设计的，已用于 vercel.com 的 shader 开发。",
+          "quote": "让 Agent 看渲染图，比让它猜靠谱",
+          "source": "Vercel",
+          "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+          "published": "2026-12-28",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "588ba285b0b80d49ea5c34befc6143b2",
+          "title": "Hugging Face tokenizers 1.0：快 50 倍",
+          "content": "Hugging Face 发布 tokenizers 1.0.0，称比 0.23 版最快提速 50 倍，99.99% 的编码结果 token id 完全一致。性能提升来自完美哈希词表查找、SIMD 首字节扫描、BPE 合并缓存、内部重编号与 512×512 热网格、热路径零内存分配及多线程模型等改造，目标是成为开源分词参考实现。",
+          "quote": "分词器快五十倍，模型还在等权重",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "published": "2026-12-28",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "dfb5a6f8b519c0f672c320b973b21ca1",
+          "title": "Databricks 拆掉上下文孤岛：Unity Ontology 来了",
+          "content": "Databricks 把 Genie Ontology 升级为 Unity Ontology，给企业 AI 一个开放、受治理的业务语义层。官方称在 Turing 合作的企业基准中，Genie 靠它答对 91% 的业务问题，两个前沿 agent 只有 45% 与 58%，token 用量不到一半。75% 企业已用两种以上模型，上下文散落在提示词、记忆与 MCP 里，「活跃客户」各有定义。",
+          "quote": "同一个客户，五个 Agent 五种定义",
+          "source": "Databricks",
+          "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+          "published": "2026-12-28",
+          "direction": "应用/落地"
+        }
+      ]
+    }
+  }
+}
