@@ -1,0 +1,167 @@
+[
+  {
+    "title": "SHA-512 的 37/38 步碰撞成了",
+    "content": "清华团队把 37、38 步 SHA-512 的标准 IV 碰撞从理论推进到实际可行，39 步攻击复杂度降到约 2^101 次压缩。做法是新的消息差分结构，加上 SAT 驱动的特征搜索、早期中止过滤和缓存分组匹配。完整 80 步 SHA-512 暂无实质威胁，但安全余量正被一格格啃掉。",
+    "quote": "哈希还没破，只是门锁松了两圈而已",
+    "source": "HN Front Page",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "d1a53e2c-8d70-5e08-ba4e-7b903dc41588"
+  },
+  {
+    "title": "Asahi Linux 7.4：M5 能点亮了",
+    "content": "Asahi Linux 发布对齐 Linux 7.4 的进度报告：M5 设备树已提交、能启动到 framebuffer，M3 的 CPU 频率与能耗模型进入上游；音频侧解除 48kHz 限制，扬声器支持到 96kHz、耳机口 192kHz，减少重采样延迟和 CPU 占用。AVD 显示、macaudio 和 M3 USB 支持仍在推进。",
+    "quote": "M5 刚发布就被开源补丁盯上了",
+    "source": "HN Front Page",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "0ab123c0-e52c-5b90-bf45-4655b3fac733"
+  },
+  {
+    "title": "伪造人类鼠标花了四天",
+    "content": "作者自动化一个网站时被反爬拦住，花四天研究「像人一样移动鼠标」。他发现站点不只看轨迹形状，还看 pointermove 频率、每次事件的位置数、点击时长与压力值：无头浏览器点击耗时 0ms、pressure 固定 0.5，曲线再完美也露馅。修好这些浏览器层信号后，问题才真正解决。",
+    "quote": "曲线仿得再像，点击 0 毫秒就露馅",
+    "source": "HN Front Page",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "6f3b89a0-322d-55cc-a830-dd8360ab50c4"
+  },
+  {
+    "title": "Rust 的 LLM 政策为何失效",
+    "content": "作者认为 Rust 的 LLM 政策基本是象征性的：它只是把「不请自来的 AI 补丁会被忽略」写成条文，既没让反对者满意，也没让支持者拿到明确路径，AI 代码照样走熟人评审混进来。根源在于政策靠维护者的判断与精力执行，评审者成了事实上的法官，写多少条款都替代不了人要不要看。",
+    "quote": "政策写得再好，评审不想看就是废纸",
+    "source": "HN Front Page",
+    "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "3641f97c-1731-59b3-bee5-7f0d4377bb90"
+  },
+  {
+    "title": "日本年度词：被 AI ギュられ",
+    "content": "日本三省堂把「ギュられる」选为 2026 年度词：由 singularity 的头音节加被动后缀构成，意为「被 AI 碾压、淘汰」。词典编辑给的例句直白得扎心：再怎么学编程，最后也会被 AI ギュられ。连选词的编辑都承认，AI 吞掉海量用例，这份工作本身也受威胁。",
+    "quote": "年度词不是热梗，是一份裁员预告",
+    "source": "HN Front Page",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "c774987a-97f1-5108-8e18-a59592fb3570"
+  },
+  {
+    "title": "Agent-Reach：给 Agent 配眼睛",
+    "content": "Agent-Reach 给 AI agent 装上「看全网」的能力：一个 CLI、零 API 费用，就能读和搜 Twitter/X、Reddit、YouTube、GitHub、B 站、小红书，输出结构化文本。支持接入 Claude Code、Cursor 等工具，也可当 MCP 或爬虫用，GitHub 已获 12.6 万星，适合做情报搜集和内容调研。",
+    "quote": "给 Agent 配了双不花钱的眼睛",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "c916a5a1-b95f-536d-95e4-a71eb8b5ba77"
+  },
+  {
+    "title": "lusor：云端真机跑手机 Agent",
+    "content": "lusor 想把 agent 带到手机上：云端批量部署真机 iPhone 和安卓设备，让模型直接操作手机完成流程。TypeScript 实现，主打 phone-use / mobile-automation 方向，支持 iOS 与 Android 自动化，提供设备编排与远程控制。适合做 App 自动化测试、手机端 Agent 实验。",
+    "quote": "Agent 终于不用困在命令行里了",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/lusor-ai/lusor",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "b6f0d5de-99e7-5a88-bfef-7eeace8bbafb"
+  },
+  {
+    "title": "everything：开源重写全世界软件",
+    "content": "HeyPuter 发起「everything」项目，要用开源方式从零重写全世界的软件：Photoshop、CAD、Office、电子表格等 SaaS 都在清单上。JavaScript 实现，已获 1.3 万星，社区按模块认领重写。野心极大，但目前更像一份路线图和早期原型集合，成色如何得逐个看。",
+    "quote": "开源重写全世界，先从 README 开始",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/HeyPuter/everything",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "fc925c03-d5af-5d7c-a016-26ab6445339e"
+  },
+  {
+    "title": "给微信补一套个人开发者 API",
+    "content": "开发者做了 chatvault-mcp：不改微信客户端、不碰协议逆向，把聊天记录、撤回消息、引用、合并转发、朋友圈、收藏、联系人等统一成结构化数据，支持 OCR 与语音转文字索引，240 万条消息联合搜索 0.2–1.6 秒。提供 MCP/REST/CLI 和事件驱动，还能接实时通话让 agent 旁听并对话。",
+    "quote": "微信终于有了一扇给 Agent 开的门",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1267998",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "01cff2ec-6d38-5a05-9ba3-798eeda3ce4d"
+  },
+  {
+    "title": "Rust OCI Runtime 让 AMD 跑 CUDA",
+    "content": "作者用 Rust 写了个 OCI runtime，把 CUDA 兼容放到容器边界：启动容器前挂载兼容库、暴露 AMD GPU，运行时用 ZLUDA 和 hook 接管调用，还做了部分 SM80 SASS 到 PTX 的恢复。已有 golden tests 和真机测试，R9700 上跑通了几个端到端 AI 负载，MPL-2.0 开源。",
+    "quote": "不换显卡，先换掉容器的臭脾气吧",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1267949",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "7be14c71-ddb5-5751-9c99-dfb806ce1765"
+  },
+  {
+    "title": "16GB 手机跑 31GB 的 35B 模型",
+    "content": "作者在 16GB 内存的安卓手机上跑起 31GB 的 Qwen4-35B-A3B：MoE 每次只激活 8 个专家，专家压到 2bit 存外存，常驻的放缓存；自写 C++/Vulkan 引擎让密集层跑 GPU、专家从存储流式读入，还做投机解码。Snapdragon 8 Gen 3 上读取峰值约 83 token/s、生成 9–13 token/s，离线就能自己写并装一个安卓小应用。",
+    "quote": "16G 内存跑 31G 模型，手机没炸",
+    "source": "Dev.to",
+    "url": "https://dev.to/ghorbelhamdi/how-i-fit-a-31-gb-model-on-my-android-phone-for-an-offline-ai-agent-2gn8",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "5ddf6209-7f7e-55c6-86a3-72fa9fc38a68"
+  },
+  {
+    "title": "11 次调用全 ok，Agent 却放弃了",
+    "content": "作者问自家 agent「为什么面包变硬、饼干变软」，35 秒后它放弃了，但 Sentry 里 7 次模型调用、4 次工具调用全标 ok。于是他重做追踪，让 Director 调度 7 个各司其职的 agent，模型只说要什么、由代码决定调哪个工具，并把失败原因写进 trace，同样的问题现在能生成一段带配音的纸片剧解答。",
+    "quote": "链路全绿，问题没答上来，太经典",
+    "source": "Dev.to",
+    "url": "https://dev.to/hamdanesmail/why-does-bread-go-hard-but-biscuits-go-soft-11-calls-said-ok-and-my-agents-gave-up-43ll",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "6da73580-58ef-5b27-a4d6-8760f6dd3917"
+  },
+  {
+    "title": "568 篇论文的 ADE 全景合集",
+    "content": "有人整理了 Awesome ADE：智能体开发环境全景合集，截至 12 月 26 日收录 568 篇论文、347 个开源项目，每条都读过原文再写中英双语摘要。数据挺有意思：论文最热的是评测（133 篇）和 agent 回路；项目最大品类是编排器与交互界面，192 个项目围绕 Claude Code；94% 的项目没有配套论文。",
+    "quote": "论文和项目各玩各的，94% 互不相认",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/skyseraph/p/24091539",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "facf3963-cb08-5b9c-9ba6-df2defd6ca76"
+  },
+  {
+    "title": "人人都在造软件，却没人用",
+    "content": "HN 帖「人人都在造东西，没人在用东西」拿到 1588 分。文章用数据串起来：2026 上半年 App Store 新上架约 56 万个翻倍，下载量只涨 2%；今年 Steam 新游戏 3.5 万款，六成评测不足 10 条；习惯打卡仓库两年涨 6 倍，九成以上 0 星。造一个比挑一个便宜，于是到处都是没人用的成品。",
+    "quote": "造的成本归零，用的理由也一起归零",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/leikooo/p/24091319",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "c684afb3-a2cf-5253-863d-9b9e976bed71"
+  },
+  {
+    "title": "28 年前烂尾的坦克游戏在终端复活",
+    "content": "1998 年 Crack dot Com 倒闭前把未完成的坦克 RTS《Golgotha》源码放了出来，28 年后有人把它在终端里复活成《Calvary》：完整战役、过场、地图编辑器，还带 MOD 工具，能自己堆山放火山再按 F5 从驾驶位看效果。Rust 写的 ASCII 游戏，支持 Linux/macOS/Windows，MIT 开源。",
+    "quote": "28 年前的烂尾游戏，在终端里结案",
+    "source": "HN Show HN",
+    "url": "https://theasciiverse.github.io/calvary/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-28",
+    "uid": "0601cbf2-ac19-5120-8e1d-aca83c1789ed"
+  }
+]
