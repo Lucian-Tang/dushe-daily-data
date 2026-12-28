@@ -1,0 +1,167 @@
+[
+  {
+    "title": "M4 Max 跑 Linux 续航翻 2.8 倍",
+    "content": "有人拿 16 寸 M4 Max MacBook Pro 实测：打了 18 个 Linux 续航补丁，加上图形驱动和桌面优化后，功耗降了 32%–64%，折合续航最多 2.8 倍。文章还拆了收益来自哪里，并附公开 Linux、Mesa、Omarchy 改动的实时更新。",
+    "quote": "苹果不修的续航，开源社区给补上了",
+    "source": "HN Front Page",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "76e076ae-0b31-5583-a6b2-123d59e8a498"
+  },
+  {
+    "title": "GPU 上解析 JSON 的算法",
+    "content": "作者连载如何在通用 GPU 上解析 JSON：第一部分把解析拆成 map、monoid 与前缀扫描，用并行原语替代 CPU 上的分支逻辑。目标是在吞吐和能效上超过 simdjson，目前仍在本地调优，用 profile 指导优化。",
+    "quote": "CPU 还在抠字符，GPU 已经扫完了",
+    "source": "HN Front Page",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "a4e64143-5122-5b23-8397-e9c6a049de4e"
+  },
+  {
+    "title": "OpenSSH 10.7 发布：未来弃用压缩",
+    "content": "OpenSSH 10.7 于 12 月 28 日发布。团队称收到大量 AI 生成的安全报告，决定改为更频繁地发版，让修复更快到手；同时预告未来将移除 SSH 压缩支持，并收紧 ssh-agent、sftp-server 等默认行为。",
+    "quote": "AI 报 bug 比人勤，发版也得跟上",
+    "source": "HN Front Page",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "aa4cdd9e-a37b-5c87-8006-0288e60c48ff"
+  },
+  {
+    "title": "Ansible Galaxy 宕机超 24 小时",
+    "content": "Ansible Galaxy 社区服务已中断超过一天，状态页仍无恢复时间。社区讨论称这是一个月内第二次类似事件，官方沟通极少，有人怀疑与安全事件有关；也有人批评选在圣诞假期宕机、缺少值班和说明。",
+    "quote": "没有 ETA 的宕机，最会讲鬼故事",
+    "source": "HN Front Page",
+    "url": "https://status.ansible.community",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "9de5349a-b849-543b-a5e0-f105895501dc"
+  },
+  {
+    "title": "仅靠局域网攻破星链终端",
+    "content": "CCC 40C3 演讲披露对 Starlink 用户终端的全链路攻击：不需要物理接触，只要能访问终端局域网。研究者提取并分析固件，找到远程代码执行漏洞，针对 musl mallocng 写了利用技巧，再通过内核漏洞逃出应用沙箱，最后走完披露流程。",
+    "quote": "不用拆机，连上你家 Wi-Fi 就能动手",
+    "source": "HN Front Page",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "997f36a4-1dd9-55b6-b8c1-c81a28c406ac"
+  },
+  {
+    "title": "微信开源客户端，专给 Agent 用",
+    "content": "Agent WeChat 用 Rust 直接对接微信协议，不跑官方客户端、不做 GUI 点击或内存 Hook，提供桌面端、CLI、HTTP/WebSocket API 和 OpenClaw 插件。支持私聊、群聊、朋友圈、音视频通话等，还能读写官方 Linux 版配置，已获 3.2k 星。",
+    "quote": "微信不给的 API，开源自己长出来",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "9c486d03-5b5a-5e15-9d0e-6874c5668052"
+  },
+  {
+    "title": "NVIDIA Warp：Python 写 GPU 内核",
+    "content": "NVIDIA 开源的 Warp 把普通 Python 函数 JIT 编译成 CPU/GPU 内核，内置物理仿真、机器人、几何处理原语，内核可微分，能接 PyTorch、JAX、Paddle。示例里 20 行代码就能模拟一百万个引力粒子，GitHub 8.5k 星。",
+    "quote": "写 Python 的人，终于不用碰 CUDA 了",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/NVIDIA/warp",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "49b590dc-0937-5bd3-9c5b-e50bc6515c17"
+  },
+  {
+    "title": "MinerU：把 PDF 变成 LLM 口粮",
+    "content": "OpenDataLab 的 MinerU 把 PDF、Office 文档、扫描件转成 LLM 可读的 Markdown/JSON，能提取文字、表格、公式和图片，支持 OCR 和长文档分节阅读，并保留页码/块引用。GitHub 约 8.8 万星，主打 Agentic 工作流里的文档解析。",
+    "quote": "PDF 进，Markdown 出，中间不再靠人抄",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/opendatalab/MinerU",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "b857b8db-884b-51f1-b8e5-3fcccadeb7c3"
+  },
+  {
+    "title": "Squoosh 接成 MCP，按 KB 压图",
+    "content": "SquooshFit 把 Google 开源的 Squoosh 编码器包成 MCP：给 Agent 一张本地图片路径和目标体积，它在本机反复试画质，按实际字节数选结果。实测 1.62MB 的 PNG 压成 99.5KB 的 WebP，尺寸不变、小了 93.9%，不上传图片。",
+    "quote": "别问质量 75 是多少 KB，让机器试",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1268321",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "f54a535a-5d89-5d90-89cc-d1f5ba770c19"
+  },
+  {
+    "title": "V8 JIT 性能诊断开源 Skill",
+    "content": "作者做 Three.js WASM 渲染时踩到 V8 deopt：一个共享读取循环让 964 个 Matrix4.elements 从 PACKED_DOUBLE_ELEMENTS 退化成 PACKED_ELEMENTS，纯数学逻辑慢一倍。他把排查流程整理成 Agent Skill，支持 Codex、Claude Code、Cursor、OpenCode。",
+    "quote": "算法没慢，是 V8 偷偷改了主意",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1268290",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "347c95af-fd57-5352-babd-1ad4dda23dc9"
+  },
+  {
+    "title": "TickSim：A 股模拟券商开源",
+    "content": "TickSim 是面向量化策略的 A 股模拟券商：用实时行情，按整手、涨跌停、T+1、盘口逐档成交等交易所规则撮合、结算、记账，不碰真钱。Python 程序照常下单，接口全开放，支持多账户并行和定时运行，可注册云版或自部署。",
+    "quote": "把实盘的学费，先在模拟盘交一遍",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1268271",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "0d8786fa-cc7e-5507-a43d-585bdefa06b5"
+  },
+  {
+    "title": "RelayDeck：13 个 Coding CLI 并行",
+    "content": "RelayDeck 是 Antigravity 插件兼本地 MCP 服务，把 DeepSeek Harness、Claude Code、Codex、Gemini CLI 等 13 种编码 CLI 放进一个面板调度。支持独立 Git worktree 并行、运行中改指令、Advisor 只读复核、token 与 TTFT 统计，MIT 开源、零云依赖。",
+    "quote": "开五个终端不叫并行，叫手忙脚乱",
+    "source": "Dev.to",
+    "url": "https://dev.to/pouyazx_04/i-built-relaydeck-run-13-coding-clis-in-parallel-inside-antigravity-10pg",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "f0202199-b184-59aa-a671-e483b41b5d29"
+  },
+  {
+    "title": "Outbox 模式踩到第二层才叫坑",
+    "content": "文章从双写问题讲起：改库和发消息无法同事务提交。做法是把事件写进同库 outbox 表，和业务变更同事务提交，再由 relay 转发。难点在 relay 与消费端：用 FOR UPDATE SKIP LOCKED 抢行、event_id 做幂等、按 aggregate 保序，并处理重试与失败。",
+    "quote": "写 outbox 只是热身，relay 才要命",
+    "source": "Dev.to",
+    "url": "https://dev.to/ahsanfarooq210/the-transactional-outbox-in-nodejs-and-postgres-what-breaks-after-the-happy-path-1em1",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "bacbc1c7-6a35-58fe-bf5f-740519a1af8a"
+  },
+  {
+    "title": "JDK 28 结构化并发转正实测",
+    "content": "JDK 28 的 JEP 543 把 StructuredTaskScope 转为正式 API。作者把 3 个串行下游接口改成虚拟线程并行，耗时从 905ms 降到 300ms，并演示失败短路、取消传播、超时控制，以及父子任务在取消时的常见误区。",
+    "quote": "三个接口串着等，工资也该串着发",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/bolingcavalry/p/24101976",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "8b7193ee-bd51-5593-bcbf-be38b35cc92b"
+  },
+  {
+    "title": "SGLang v1.0：宁可报错别静默",
+    "content": "SGLang 发布 v1.0，重点不是新特性而是规则：明确哪些配置会被拒绝、哪些接口保留、哪些实验。过去自动回退只打 warning 的参数，现在直接报错；已移除参数会提示替代项。作者认为这在几十万张 GPU 的运维里反而省排查成本。",
+    "quote": "最贵的不是报错，是帮你猜默认值",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/Qiniu-developer/p/24102435",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2026-12-29",
+    "uid": "7784ca43-1973-5692-8c57-e0bd48f56b38"
+  }
+]
