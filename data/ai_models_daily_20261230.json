@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-30",
+  "total": 22,
+  "vendors": [
+    "google",
+    "anthropic",
+    "openai",
+    "amazon",
+    "deepseek",
+    "alibaba",
+    "other"
+  ],
+  "models": {
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "b7ffc1750c0242a5f36c3c1e9e60e7db",
+          "title": "Google 承认 Gemini 4 代码被窃：员工凭证被利用",
+          "content": "Google 安全团队披露，12 月 24 至 25 日有攻击者利用员工凭证漏洞入侵独立云测试环境，复制了 Gemini 4 Hydrogen 与 Carbon 两个已公开模型的代码。Google 称已阻断访问，未发现模型被篡改、内部人员参与或客户、用户与训练数据泄露，也未触及未发布模型，正配合执法调查；官方同时警告针对 Google 等 AI 公司的窃取与蒸馏尝试正在增多。",
+          "quote": "盗的是已发布模型，没碰的是下一代——公关稿角度刁钻",
+          "source": "Google Security Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "a9378c2838e3a7a34138f64b92710695",
+          "title": "DeepMind 复盘：Gemini 怎么从「有差距」回到前沿",
+          "content": "DeepMind 后训练负责人 Melvin Johnson 复盘 Gemini 回到前沿的路径：agentic coding 爆发时 Gemini 3 短板明显，团队重写编码与 agent 数据、后训练配方和评测流水线，小模型快跑迭代后再迁到新基座。Neon 比 Carbon 把「服务不足」降 43%、「越界」降 13%，超 10 万谷歌工程师已转 agent-first 工作流。",
+          "quote": "十万工程师当测试集，口气真不小",
+          "source": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "d221548275313a0e1cc852da3502c14d",
+          "title": "WEX 把 Jira、GitHub、Google Workspace 收进一个 AgentCore MCP 网关",
+          "content": "支付公司 WEX 在 Bedrock AgentCore 上建了统一 MCP 网关：6500 名员工和越来越多的 AI agent 都走同一个入口访问企业系统。请求必须携带 Okta 身份，替人办事就带那个人的权限，agent 自触发则用自己的身份。团队不必再各自写 Jira、GitHub、Google Workspace 连接器，治理集中在一个控制点。",
+          "quote": "六千人一个网关，审计终于只看一处",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "fa1b79744a932ffa9d14d70274ae5a27",
+          "title": "Gemini Helium 发布：输出 token 省四成，写码成本降三成",
+          "content": "Google 发布 Gemini Helium，主打高并发、并行子 agent 与日常任务：默认档分数与 Hydrogen 持平，输出 token 少用超 40%；内部实测编码成本降 20%–30%，xhigh 档写码回合快至 2 倍。现上线 Gemini API、AI Studio、Gemini app 与 Search，23 日向 Fairwind 客户开放 Helium for cyber。",
+          "quote": "省 token 的模型，比榜一更好卖",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "3e7fe3994f51b64b912761d9e956c8be",
+          "title": "Verge：Anthropic 撤下静默扫描设备的 Claude 模块",
+          "content": "The Verge 报道，Anthropic 在争议声中移除了 Claude Desktop 中隐蔽的 Umber Finch 模块。中国开发者 WildVariable 发现它对本机执行 153 项系统查询、生成含 136 个字段的报告，涉及硬件规格、安全软件与用户活动，被批为「间谍软件」。Anthropic 称这是 12 月 15 至 27 日针对少数账号的防滥用测试，现已终止并删除数据。",
+          "quote": "136 个字段的「防欺诈」，比杀毒软件还勤快",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "published": "2026-12-30",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "d27c57135b6ba81651c0a990aaea60b3",
+          "title": "bcrypt 作者被自家 27 年前的 commit 找上门",
+          "content": "GitHub 采访 bcrypt 共同作者、Safe Browsing 参与者、前 Stripe 安全负责人 Niels Provos。聊到 Anthropic 的 Mythos 在 OpenBSD 挖出漏洞时，他翻历史发现那是自己 1998 年 11 月的 commit；这个洞躺了 27 年，一个包就能打瘫机器。他也谈 honeypot、用 AI agent 猎漏洞，与假设一切都会出错。",
+          "quote": "二十七年没人发现，不等于没人打",
+          "source": "GitHub",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "5851ebd792af7b838f0796436a6edfd6",
+          "title": "Anthropic 晒内部账本：研究员买 agent 算力一年涨 100 倍",
+          "content": "Anthropic 公布内部研究自动化数据：中位数研究员 2026 年在 agent 上的花销涨约 100 倍；定义清晰的工作有 78% 达到 AL4 及以上，目标模糊的只有 14%。人类越来越多扮演 agent 的管理者，卡住时才介入。模型开发工时增 37%，风险缓解工时近乎三倍，公司还把 100 多人转去安全与安保，并推迟了下次大预训练。",
+          "quote": "研究自己写研究，人类改行当监理",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "published": "2026-12-30",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "938af9866a0e01740627b5373cde1bff",
+          "title": "Show HN：给无审查模型做个 OpenRouter",
+          "content": "OpenUncensored 打出「无审查模型的 OpenRouter」：提供统一 OpenAI 兼容 API，接入 83 个 abliterated 与 uncensored 模型，按拒答倾向、破坏性与速度做路由；还配桌面客户端与本地 Coding Agent，无需注册即可拿 API key。站点同时挂着 abliterated 模型排行榜与聊天入口，把「去审查」做成了一门基础设施生意。",
+          "quote": "把拒答当性能指标来卖，合规部门看了血压拉满",
+          "source": "OpenUncensored",
+          "url": "https://openuncensored.com",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "0a6e347abc264bff53db6bea8d2434ed",
+          "title": "LLaDA3.0-Live：开源全双工语音，会停顿也会抢话",
+          "content": "LLaDA3.0-Live 是开源实时全双工语音模型，由流式音频编码器、7.9B 混合专家 Thinker（激活 1.3B）与流式情感解码器 Talker 组成，用统一因果时间线对齐感知、生成与委派，可处理停顿、附和与打断；搜索、电脑操作等任务与对话解耦，Thinker 联合自回归与块扩散做自投机解码。官方称对话动力学基准 94.3 分，合成语音质量超过 GPT-Realtime-2。",
+          "quote": "会抢话会停顿，AI 终于学会基本社交礼仪",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "dd3ed843f2799c9fbf8d67715802f426",
+          "title": "OpenAI 开 Daybreak 伙伴计划：把攻防模型塞进乙方流程",
+          "content": "OpenAI 推出 Daybreak Cyber Partner Program，让认证伙伴把前沿网络安全模型带进自家产品、托管服务与客户项目：Blue 负责防御工作流，Red 用于红队与渗透，均经 Daybreak Access 提供。首批站台的有 Accenture、IBM、Palo Alto、CrowdStrike、Cisco，官方强调发现漏洞要落到修复，而非只出报告。",
+          "quote": "模型负责找洞，修洞还是要人类签字",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands/",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "amazon": {
+      "displayName": "Amazon/AWS",
+      "icon": "📦",
+      "items": [
+        {
+          "uid": "f74f2d03bacee77808877f64992491e4",
+          "title": "ElevenAgents 加了转人工：先把人该知道的都告诉人",
+          "content": "ElevenLabs 讲清 ElevenAgents 的转人工机制：用 Transfer to number 工具配自写转移规则决定何时升级；暖转移会先向接手的坐席简报上下文。通话中可在专家 agent 间切换，也能把实时通话或 WhatsApp 会话转给人工，并把来电人信息一起送进 Genesys、Five9、Amazon Connect。文章还给了上线前的测试方法与转接质量指标。",
+          "quote": "AI 撑不住时，交接写得比人还全",
+          "source": "ElevenLabs",
+          "url": "https://elevenlabs.io/blog/ai-human-handoff",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "5a19a1d2f8f6c18aa71283d20bfa6780",
+          "title": "AWS 给无人值守的编码 agent 发工牌：OAuth 机器身份",
+          "content": "AWS 说明 Bedrock AgentCore 网关的 inference target 用法：跑在 CI 或软件工厂里的编码 agent 不该靠人登录，应该用 OAuth 2.0 client credentials 换短期 JWT 调模型。Bedrock 权限只给网关的 IAM 角色，agent 没有任何模型权限；出事只需在 IdP 停掉一个 client，已签发 token 到期即失效。",
+          "quote": "给 agent 单独发工牌，比发 key 讲究",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "2b1e99359b83d0d46cc8200e5faf7d58",
+          "title": "AWS 搭 Reuse Layer：AI 工程师一走，经验别一起走",
+          "content": "AWS 公开其内部 Reuse Layer：一个受治理的 AI 资产目录，收录 23 个开源构建块、管理上百个资产，给每个资产打上安全评审状态、摘要、使用历史等信任元数据，让人和编码 agent 都能按「意图」而非关键词发现与复用。官方称 DoorDash、Ricoh 等客户把交付周期从数月压到数周，还能把资产带来的收入回溯到具体项目。",
+          "quote": "人走了经验还在，这才叫交接文档",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "deepseek": {
+      "displayName": "DeepSeek",
+      "icon": "🔍",
+      "items": [
+        {
+          "uid": "532417b02dc5c4c93de6ccabc1f46101",
+          "title": "DeepSeek 内核工程师年末长文：我不得不把才华埋葬在昨天",
+          "content": "Fred Gao 推介 DeepSeek 内核工程师刘胜与的年末随笔：他是北大未名超算队前队长，2025 年 4 月加入 DeepSeek，负责交付 DeepSeek V4.1 的注意力内核。文章谈中美 AI 竞赛、开源与闭源之争，以及技术垄断可能带来的隐忧，并回顾今夏「已经像失落黄金时代」的时光；他 9 月那篇《我不得不把才华埋葬在昨天》曾引发广泛共鸣。",
+          "quote": "写内核的人开始写散文，说明算力真的卷到头了",
+          "source": "Fred Gao / Inside China",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "6fd7d68b957706abacdd5c3eeab37c14",
+          "title": "Marlin-4B：2.6GB 小模型，跑赢 24B",
+          "content": "Marlin-4B 是 Simeron 开源的循环 KV 记忆模型，仅 2.6GB，在 M4 Max 上约 115 tok/s，六项考试平均 66%，据称超过 Mistral Small 3.2 24B、Gemma 3 12B、Qwen3-8B 等 11 个 3B 至 24B 开源模型，且不增加参数。同系列还有 9B 版本，论文为 arXiv:2612.39723。",
+          "quote": "小模型靠循环记忆超车，参数竞赛先歇口气",
+          "source": "GitHub / Simeron",
+          "url": "https://github.com/simeronAI/marlin",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "d9d89a00c725b0459937f5c920b6d993",
+          "title": "索尼改 PlayStation 隐私政策：默认拿玩家数据训 AI，无法退出",
+          "content": "Notebookcheck 报道，索尼更新 PlayStation 全球隐私政策，称可能利用玩家个人信息训练 AI 与机器学习模型。新条款 9 月底已生效，但许多用户直到近三个月后才收到邮件通知，且没有专门的退出选项。报道发于 12 月 27 日，玩家不满的核心是个人数据被默认用于模型训练，而通知与选择权都迟到或缺失。",
+          "quote": "条款九月生效，邮件十二月才到，退出按钮照旧没有",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "ccaf457a90374d9e15267fadf57ea684",
+          "title": "3DGameAgentBench：需求会变，只测最后一轮等于放水",
+          "content": "这个基准跟踪 65 个浏览器 3D 游戏、529 条用户需求，记录需求何时生效、变更或过期，并按每个存档点仍有效的规则测试。25 种 agent 配置中，加入旧需求测试后前两名互换；1525 个构建里，53 个通过最终轮测试的构建有 25 个至少挂了一条更早的测试，追踪 18 个发现 17 个缺陷从首个检查点一直带到交付，并非回归。",
+          "quote": "只测最后一轮需求，等于给漏功能发合格证",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.41291",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "44aec27625ae8e4e0f94483d012c4dc5",
+          "title": "一起前瞻、各自行动：多机器人共享预测大脑",
+          "content": "论文提出「一起前瞻、各自行动」的多机器人操作框架：共享预测 Brain 根据全体机器人观测与语言指令，对齐未来多视角 3D 特征，学到协作未来的预测，再给各自的 Action Expert 下指导。冻结的 Brain 可驱动独立微调的单机策略，保留模块化接口，换专家无需重训 Brain。RoboFactory 平均成功率 86.8%，RoboTwin 2.0 双臂任务 73.5%。",
+          "quote": "一个大脑指挥多只手，分工终于不用靠吼",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.45387",
+          "published": "2026-12-30",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "dda0df3f9b012b5fed7feeebd9c7995f",
+          "title": "Codar-DNA-Bench：DNA 模型认不出基因组的双胞胎",
+          "content": "Codar-DNA-Bench 用 555 个受控样本评测 DNA 语言模型在旁系同源基因、拷贝定位、重排与串联重复上的表现。六个固定解码器的 DNA 模型总分仅 9.41 至 42.42，任务专用算法为 82.52；表现最好的预训练模型 GENERator-3B 区分同源序列 AUROC 0.853，而 Evo 2 模型平均召回率仅 0.129 与 0.102，100 个窗口无一能还原拷贝边界。",
+          "quote": "基因组里认不出双胞胎，基准直接打回原形",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.44391",
+          "published": "2026-12-30",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "66fe99df19647a23c4f71d1559f78920",
+          "title": "Cloudflare 半个月接到 3000% 的求救：AI 炮台开工了",
+          "content": "Cloudflare 回溯近一个月：多个威胁组织开始用 agentic offensive frameworks 推进攻击，国家级行为体用它打政府目标，旗下 REACT 事件响应团队的求助自 12 月 1 日起涨了 3000%。火力集中在测试、预发布等非生产环境——那里缺边缘防护却常有生产代码与凭证；进攻方还把常规报错喂给模型，转成一步步的攻击指南。",
+          "quote": "你们的测试环境，比生产环境好打",
+          "source": "Cloudflare",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "d767456896207b45ca8e790fce276ebf",
+          "title": "Kimi K3.2 Flash 上网关：1M 上下文，比 Pro 便宜八成",
+          "content": "Vercel AI Gateway 上线 Moonshot 的 Kimi K3.2 Flash，Kimi 家族首个 Flash 型号：面向速度与成本，支持 100 万 token 上下文，编码、推理与 agentic 任务表现不弱，价格比 K3.1 Pro 低 85% 以上。官方定位高并发、延迟敏感场景——文档处理、信息抽取、分类、实时助理与浏览器操作；仍建议最硬的任务用 K3.1 Pro。",
+          "quote": "便宜八成五，官方还劝你上 Pro",
+          "source": "Vercel",
+          "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+          "published": "2026-12-30",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "6d5cd61009b442a188817bc370ab50b4",
+          "title": "Databricks 年度复盘：agent 进 ML 团队，无服务器 GPU 转正",
+          "content": "Databricks 回顾 2026 年 ML 主线：Genie Code 帮写 ML 工作流，AI Runtime 的 serverless GPU 转正，Feature Views 让特征定义一次就复用于训练、批量推理与实时预测，Model Serving 承接预测模型、深度学习模型和自研 LLM。官方判断，前沿模型越强，企业持久的优势越来自自己的数据与专业知识。",
+          "quote": "模型可以外包，特征数据得留在家",
+          "source": "Databricks",
+          "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+          "published": "2026-12-30",
+          "direction": "研究/论文"
+        }
+      ]
+    }
+  }
+}
