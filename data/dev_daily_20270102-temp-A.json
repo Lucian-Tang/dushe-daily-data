@@ -1,0 +1,167 @@
+[
+  {
+    "title": "*.localhost 一直能解析，别再改 hosts 了",
+    "content": "Michal Charemza 提醒：localhost 自带子域名，anything.localhost、many.nested.subdomains.localhost 都解析到 127.0.0.1，不必再动 /etc/hosts。做多域名本地开发很省事；更关键的是浏览器把它们当安全上下文，没有 HTTPS 也能用 Service Worker、Cookie 和 CORS。",
+    "quote": "改了十年 hosts，人家一直免费送",
+    "source": "HN Front Page",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "c4339864-981c-5f15-8905-bc708482d395"
+  },
+  {
+    "title": "SSH 密钥搬出笔记本，签名靠 Face ID",
+    "content": "美国多家安全机构 12 月 30 日发布后量子迁移后续声明，把 P-256、Ed25519 列入加速淘汰名单。Gavin Carothers 盘点后发现，自己 MacBook 上的 SSH 密钥和本地签名原语全是 P-256、Ed25519 或 RSA，于是写了开源 Pocket Signer：长期密钥留在 iPhone，签名走 Face ID，默认签发 12 小时短期证书。",
+    "quote": "钥匙不在电脑上，才不怕电脑被翻",
+    "source": "HN Front Page",
+    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "e9650cdd-0d42-5672-8841-aa0bca51d06f"
+  },
+  {
+    "title": "亚马逊买的玩具手机，固件里藏着回传程序",
+    "content": "Aaddrick Williams 和 Claude 拆了儿子那台 Kids Toys Smartphone（型号 PH05）：从一款打地鼠小游戏进入，发现固件里藏着一段会定时向服务器报到、并能接收指令发短信的程序；同样代码还出现在另外五款手机固件里。设备上找不到联网元件，相关服务器域名也已过期，却仍有设备在反复解析。",
+    "quote": "玩具没联网，却惦记着远程发短信",
+    "source": "HN Front Page",
+    "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "b1ed1d87-9626-51c4-ab26-73e2ea12767c"
+  },
+  {
+    "title": "37signals：内网密钥被自己传上了公网",
+    "content": "37signals 发布事故复盘：12 月 30 日外部人员用一把内部密钥读走 75,868 个客户账户信息，含姓名、邮箱、套餐、开通日期，部分含发票金额、账单地址与卡号后四位。这把密钥是他们一年多前自己发到公开代码里的；有人发现过它可疑，却没去验证。官方称密码与完整卡号未泄露，也未发现账户被改动。",
+    "quote": "密钥在公开仓库躺了一年，才想起测",
+    "source": "HN Front Page",
+    "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "bbbd5837-4689-5241-bd0c-1d38b5ee8fcf"
+  },
+  {
+    "title": "1.1 万个汉字拆出 13 万笔，全开源",
+    "content": "Make Me a Songti 把 11,062 个宋体字拆成 133,685 笔，覆盖《通用规范汉字表》8105 字与 hanzidb 高频 9933 字；每笔都有独立 SVG 轮廓和贝塞尔运笔轨迹，按笔顺排列。难点不在笔顺而在计算几何：笔画交叠处墨迹归谁、宋体三角衬线怎么分、如何还原运笔轨迹。数据集、切分引擎、TypeScript 类型与 npm 包均已开源。",
+    "quote": "把字体拆成 13 万笔，闲得很有文化",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269307",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "02a79e42-63e6-54f9-babe-27f012780fc7"
+  },
+  {
+    "title": "MCP、Skills、AGENTS.md、ACP 该怎么切",
+    "content": "a13n 维护者总结四层职责：缺工具和数据权限接 MCP；常设家规放 AGENTS.md；低频多步流程写进 SKILL.md 按需注入正文，别把十几份手册塞进系统提示词；已有完整循环、要把整段循环外包给外部运行时才用 ACP。他强调 Skill 只是提示词规程，不授予也不收回权限，越权兜底必须靠 MCP 的细粒度凭据与运行时工具策略。",
+    "quote": "写在 Skill 里「请勿推送」，等于没写",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269267",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "f010a025-95e6-5a70-a731-0c6263881525"
+  },
+  {
+    "title": "浏览器里洗 PNG：块白名单 + 画质护栏",
+    "content": "ComfyUI、Flux 出的图常夹带 workflow、prompt、GPS EXIF 甚至 C2PA 凭证。PurePixel 在 Web Worker 里解码、逐块扫描，重建只含 IHDR/IDAT/IEND 的 PNG，再做 CRC32 与逐像素回读。去隐形水印时强制 PSNR ≥42.5dB、亮度 SSIM ≥0.995、单通道变化 ≤5/255，并声明 SynthID 未验证。",
+    "quote": "发出去的是张图，还是你的工作流",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269322",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "3c6e221b-fe63-5410-8086-ef0f980418e9"
+  },
+  {
+    "title": "Win11 虚拟串口，驱动跑用户态不蓝屏",
+    "content": "com0com 停更、VSPD Pro 收费，于是有人用 UMDF 2.0 加 .NET 8 写了 MIT 开源的 VSerial：支持虚拟串口对、自环、多口总线；一对多分流让一个硬件串口同时给 VOFA+ 和上位机，多对一汇聚把 COM8 加 COM9 并进一个虚拟口。桥接跑在独立后台服务，关窗口不断流，USB 拔插自动重连，还能无侵入看收发速率与 RTS/CTS/DTR 状态灯。",
+    "quote": "串口驱动跑用户态，终于不赌蓝屏",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269277",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "995d9e7e-103e-50fa-976a-508dceb9bab5"
+  },
+  {
+    "title": "不刷 VBIOS，把 GTX 1650 开成 RTX",
+    "content": "nv-uefi-unlocker 在驱动加载前从 U 盘引导改写 GPU 配置：12 月 31 日把 TU106 版 GTX 1650 从 14 SM 开到 36 SM，CUDA 核心多 157%，Tensor 与 RT 阵列复活，HMMA 从 0.79 升到 45 至 61 TFLOPS。用 Rust 写；不刷 VBIOS，断电即复原，覆盖 GTX 16 与 RTX 20/30/40。",
+    "quote": "老黄刀法再准，也怕有人从 U 盘改",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "c46682be-ea97-5afc-929f-d3c903bfffa3"
+  },
+  {
+    "title": "一条命令算清：这台机器能跑哪个模型",
+    "content": "llmfit 读 CPU 核数、内存、独显或核显与 VRAM，按参数量、上下文长度和 GGUF/AWQ/GPTQ/EXL2 量化估算占用与 tok/s，列出本机能跑的模型；有 TUI、Web 面板和 REST 接口。新增集群模式能读 Kubernetes、Ray 或 cluster.toml，把 vLLM 可服务的变体排进空闲 GPU；还能上传本机实测 tok/s 反哺估算。",
+    "quote": "别急着选模型，先问机器跑不跑得动",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "6ed92e21-6499-50d5-b6f7-c9ef5c7ffbad"
+  },
+  {
+    "title": "Go 写的 SSH 客户端，没有 WebView",
+    "content": "Motty 把终端、SFTP 面板、端口转发、VNC/RDP 和 AI 助手塞进一个窗口，用 Go 跑在 Viva 上，不用 WebView；也能用 Docker 起浏览器版，丢到 NAS 或无头机上。主机可分组建标签，能从 OpenSSH、PuTTY、MobaXterm 导入；密码进 AES-256-GCM 保险库，密钥存系统密钥链；VNC/RDP 可骑 SSH 去连只监听回环的屏幕。",
+    "quote": "桌面客户端不用 WebView，稀有物种",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/t8y2/motty",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "105d87a8-28f9-5a2a-be57-e83c33c67e46"
+  },
+  {
+    "title": "血、Rattle、Go、Rust：给 AI 语言打分",
+    "content": "一位 2008 年入行的工程师用 Blood 0.0.30 重跑基准并公开脚本：他移植了七个工具，对 134 个社区项目做了类型检查。结论是 Blood 的代码生成和 checker 速度确实出色，但 12 天发了 12 个版本、明说 1.0 前不保证兼容，加密模块自标「未经审计，勿用于生产」，8 天里有 44 条安全公告；Rattle 想法更重要，两者都不该在 2027 年上生产。",
+    "quote": "快是真的，12 天 12 个版本也是真的",
+    "source": "Dev.to",
+    "url": "https://dev.to/yuseferi/would-i-bet-a-production-team-on-an-ai-era-language-blood-rattle-go-and-rust-measured-47bo",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "37544b62-5400-5ddf-98ea-b2f1f4448969"
+  },
+  {
+    "title": "ChatGPT 乱报价，先看它到底抓到了啥",
+    "content": "Googlebot 会进无头 Chrome 渲染，GPTBot、OAI-SearchBot、PerplexityBot、ClaudeBot 多半只取原始 HTTP 响应，不执行重 JS。作者的排查顺序：先看 robots.txt 是否被默认 WAF 规则误拦，再关 JS 对比 SSR 输出，检查参数、FAQ、JSON-LD 是否水合后才出现，最后核对抓到的实体与价格。",
+    "quote": "页面渲染再漂亮，爬虫也只认源码",
+    "source": "Dev.to",
+    "url": "https://dev.to/evancole_dev/how-to-audit-ssr-html-and-entity-schema-for-ai-search-crawlers-gptbot-perplexitybot-13ak",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "7ce4dd55-8e0a-5e4a-bec9-ed8cc1f9d903"
+  },
+  {
+    "title": "MQTT 窗口从 16 调到 256，P99 反而更差",
+    "content": "一篇实测复盘：客户端 CONNECT 声明 Receive Maximum=100、订阅 QoS1 却不回 PUBACK，Broker 投递精确停在 32 条，这是 broker 侧 max_inflight 默认值；CONNACK 授予值约束的则是客户端上行，QoS2 未完成到 100 条后第 101 条被 0x93 断开。结论：慢消费者调大窗口只是把积压换队列，队尾延迟约等于窗口乘单条耗时。",
+    "quote": "窗口调大，积压只是换个地方排队",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/hugogoos/p/24059889",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "87b55421-5004-5ef3-bb97-937d4b45a4ea"
+  },
+  {
+    "title": "请求正文明明有值，RPC 却说为空",
+    "content": "联调时那句「参数 ids 为 [FromBody]，但请求正文为空」卡了两小时，可请求体里明明有值。作者把 Vane.Rpc 1.1.0 的 19 次调用摊开，每次只改一处形状：顶层简单参数按名字从整段正文取值，集合与 DTO 参数独占整段正文，把 ids 传成单值 3 时它要把 3 读成 long[]，读不动却报「正文为空」；还跑出 DTO 缺省与枚举只认数字。",
+    "quote": "「正文为空」四个字，骗走两小时",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/netcasewqs/p/24138672",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-02",
+    "uid": "36853f0a-8406-5150-a7a9-2eefa07b1f0c"
+  }
+]
