@@ -1,0 +1,167 @@
+[
+  {
+    "title": "55 欧的老戴尔，跑 27B 模型 24 tok/s",
+    "content": "55 欧的 Dell Optiplex 9010（奔腾 G870、8GB DDR3）加 550W 电源和两张 25 欧的 P106-100 6GB 矿卡。CPU 无 AVX2，只能上 ollama-legacy-gpu 或自改 llama.cpp。用 Kindi 载入 27B 的 Ternary Bonsai 2.5 跑满 128K：生成 24 tok/s，131K 位掉到 14.8。",
+    "quote": "一百欧的矿卡，专治 AI 焦虑",
+    "source": "HN Front Page",
+    "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "ac5726d2-04f5-580c-ba1a-bcec3107947e"
+  },
+  {
+    "title": "权重空间编程？提示词里早给了提示",
+    "content": "MIT CSAIL 的「Sparks of Weight-Space Programming」被到处转：GPT-6 Astra 把 Qwen3.5-0.8B 的 MATH-500 从 7.9% 改到 48.1%。作者翻出提示词，里面明写「模型常因自我重复停不下来，找出并修掉它」；换成不卡循环的 Gemma 3 270M，权重编辑「加不出模型本来没有的能力」。他判定这是消融加算术推理，不是新范式。",
+    "quote": "把消融实验叫新范式，论文标题真敢写",
+    "source": "HN Front Page",
+    "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "55947fb4-2212-50c0-b19f-b03d89999066"
+  },
+  {
+    "title": "9B 小模型加个壳，GAIA 从 26% 到 54.7%",
+    "content": "PewDiePie 放出 Ajax：Qwen 3.5 9B 微调版加 Odysseus 执行框架，专攻搜网页、读页面、调工具。GAIA 从原版 OpenClaw 的 26.2% 先靠换壳涨到 39.7%（+13.5），再靠训练到 54.7%（+15.0）；4-bit 版 52.2%，BrowseComp 35.3%、WideSearch 49.3%。主页给了怎么造、怎么下两份说明，跑在本地硬件上。",
+    "quote": "换个框架涨一半，训练才是另一半",
+    "source": "HN Front Page",
+    "url": "https://data.pewdiepie.com/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "8f6b5d63-11ab-5bb7-82c7-19789e358646"
+  },
+  {
+    "title": "2026 年 LLM 复盘：工具循环是主线",
+    "content": "Simon Willison 年度长文：2026 是「tools in a loop」的一年。他分三代——2025 年 11 月的 agent-class（GPT-5.1、Opus 4.5）、2026 年 6 月的 goal-class、年底的 imagination-class（Opus 5.6、GPT-6.3 Astra、Gemini 4 Neon），标准是「能想到且造得出来，它就能造」。",
+    "quote": "95% 代码是 AI 写的，已不算新闻",
+    "source": "HN Front Page",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "08883992-aa2e-503e-8874-bbd735dbb4c4"
+  },
+  {
+    "title": "真 Z80 上跑 CP/M 2.2，顺手玩 Zork",
+    "content": "上一版还在软件模拟器里跑 CP/M，这次上真芯片：RetroShield Z80 插在 Arduino Mega 2560 上，地址总线占 22-37 脚、数据总线 42-49 脚，控制信号吃掉 50-53 脚。内存用 KDRAM2560 的 1MB DRAM，SD 卡因硬件 SPI 引脚被占改用 4-7 脚软件 SPI，只有 20-50 KB/s。整套 CP/M 2.2 能跑 Zork。",
+    "quote": "引脚不够就位操作，这才叫硬件开发",
+    "source": "HN Front Page",
+    "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "1af545de-a085-5d9a-8161-09ef99459198"
+  },
+  {
+    "title": "7-Zip 加 BLAKE3，20GB 校验 39→5 秒",
+    "content": "作者天天算 GGUF 的 SHA-256，嫌 7-Zip 慢，于是基于 7-Zip 26.07 做了 8-Zip：集成 quichash 的 BLAKE3 引擎，64 MiB 分块并行、SSD 上 mmap 直读。同一份 20 GB 文件算 SHA-256，7-Zip 39 秒、8-Zip 5 秒。BLAKE3Q 快速模式只取首中尾各 100 MiB，约 1 秒出结果，但明说不是完整校验。",
+    "quote": "哈希也算性能瓶颈，冷门但很真实",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269404",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "c5a26c7a-6ab2-548e-b839-be61e8db7286"
+  },
+  {
+    "title": "13200 次真实调用：前缀缓存命中 98.9%",
+    "content": "把生产环境 13,200+ 次多轮编程调用、累计 35 亿多 Token 的日志复盘：前缀缓存命中率 98.9%，输出 Token 只占总量的 0.32%，杭州直连生成吞吐中位数约 269 tok/s；叠加闲时 5 折，DeepSeek V4.1 Flash 每元基准点数实测均值可用 1,454 万 Token。另有「高效模式」降 45% 消耗。",
+    "quote": "别算上下文多贵，先算算缓存命中",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269354",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "b8a0bb37-8f80-54f3-b34f-e4666f34b307"
+  },
+  {
+    "title": "十年前的 PWA，被 AI 拆成双端 App",
+    "content": "作者把将近 10 年前的 PWA V2EX 客户端重构成 iOS/Android：先和 Gemini Neon 定 design system 再做原型，视觉全用 Gemini，中途换 Codex，最后主打 Claude Code。体感是 Codex 最不经用、审美最差，Claude 最慢；时间分配 20% 设计、35% 功能、25% 性能、20% 修 bug。最大坑是 SwiftUI 维持 120fps。",
+    "quote": "十年烂尾项目，被一个假期收了尸",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269371",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "17b4d8a3-b301-52ef-9b74-4ac143ec0eee"
+  },
+  {
+    "title": "3.35MB 图网络，浏览器里切双栏试卷",
+    "content": "ExamSlice 全在浏览器 Web Worker 跑：PP-DocLayout-Plus-L 加 PP-OCRv5（FP16 ONNX），再加递归 XY-Cut 和 3.35 MB 的 2D 图网络，输出「大题→材料→小问→附图」嵌套树。坑：全图 FP16 双线性插值溢出漏检，改 weight-only FP16 后 IoU 0.9997。",
+    "quote": "不吹 AGI，先吹 F1 88.2%，诚实",
+    "source": "V2EX Share",
+    "url": "https://www.v2ex.com/t/1269368",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "7a2eda42-e6a1-54a5-a005-50dd6b3fcdfa"
+  },
+  {
+    "title": "登录成功，不等于权限测过了",
+    "content": "给人开远程数据库时，作者强调 SSH 隧道只是通道、不是测试：一验隧道绑 127.0.0.1 并核对 SSH 主机身份；二在会话里查 Ssl_version 与 Ssl_cipher，有加密不等于客户端校对了正确证书；三用一次性临时表探针跑建表、写、改、查、删，再核对 grants，确认无关库仍进不去，且不要拿真实客户数据做实验。登录成功只是验证访问权限的开始。",
+    "quote": "能登进去，只证明这扇门上有锁孔",
+    "source": "Dev.to",
+    "url": "https://dev.to/devmedic23/the-database-login-worked-that-wasnt-the-permission-test-34d4",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "3f8d3e6e-27a6-5cc4-85b8-c27d3e30570e"
+  },
+  {
+    "title": "月预算 150 美元，被重试循环吃穿",
+    "content": "算一笔账：100 人每天用 3 次、每次动作 2 次模型调用，单次 2,000 输入加 500 输出，按每百万 2 与 8 美元计，单次 0.008 美元，30 天正好 144 美元，看着还有余量。每 10 次调用多 1 次重试，调用数变 19,800，账单涨到 158.40 美元——单价一点没变。建议先数清一次被接受的动作实际发了几次请求。",
+    "quote": "token 单价没涨，账单却多出 10%",
+    "source": "Dev.to",
+    "url": "https://dev.to/kalpak_kale/a-150-monthly-ai-budget-can-disappear-in-the-retry-loop-3l8e",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "c857e8b9-5f25-5a6a-aa24-532829cda5bd"
+  },
+  {
+    "title": "换掉 OpenFeign：少 14 个 jar，超时静默失效",
+    "content": "Boot 4.2.1 加 Cloud 2026.0.1，用 @HttpExchange 替掉 OpenFeign，classpath 从 46 个 jar、22.71 MiB 降到 32 个、13.65 MiB。两个坑：group 名与配置前缀不一致时启动照过、首次调用才抛 URI with undefined scheme；旧 Feign 超时前缀静默失效，6 秒慢请求跑满 6137ms。",
+    "quote": "省 9 MiB 很快乐，超时不生效很难受",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/bolingcavalry/p/24127049",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "878894a5-eb28-5113-a1b9-bf96812edd20"
+  },
+  {
+    "title": "C# 里跑 Lua：四种引擎差 500 倍",
+    "content": "AScript 发布 AScript.Lang.Lua 后，作者用 BenchmarkDotNet 对比四引擎（.NET 10、i5-11300H）：常量表达式 LuaCSharp 1,642ns、AScript 解释 3,153ns、NLua 96,572ns、MoonSharp 1,833,701ns；AScript 编译 49,047ns、缓存 35ns。",
+    "quote": "MoonSharp 慢得像在模拟月亮绕地球",
+    "source": "博客园 Cnblogs",
+    "url": "https://www.cnblogs.com/rockey627/p/24143237",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "2e160b9c-be10-5ad5-81c7-19eb83c27007"
+  },
+  {
+    "title": "NVIDIA 给 Agent Skill 做了个体检科",
+    "content": "NVIDIA 开源 SkillEvaluator，按 Agent Skills 规范体检 skill 包：Tier 1 免 API key 跑 500+ 静态规则，并查 harness 兼容——6 个执行器里 codex 描述被截断、claude-code 不扫 .agents/skills、copilot-cli 超 1,024 UTF-16 单位；Tier 3 跑 live 评测量 lift。",
+    "quote": "你的 skill 到底有没有用，先体检",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "d6053f62-c36c-57ea-a466-9c4f386ad41d"
+  },
+  {
+    "title": "纯 Rust 从零写的下载管理器，对标 IDM",
+    "content": "misterdownloadmanager：clean-room、纯 Rust 从零写，Windows/macOS/Linux/Android 全覆盖，GPL，无广告无注册，87 种语言，带浏览器扩展和完整 BT（磁力、.torrent、做种）。作者在本机回环测试：1 GB 文件 1 秒对 IDM 6.42 的 5.5 秒，弱网 1.6 秒对 5.4 秒。他坦承只测程序不测带宽。",
+    "quote": "测速在本机回环，赢了也照样敢写",
+    "source": "GitHub Trending Daily",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager",
+    "category": "dev",
+    "lang": "zh",
+    "published": "2027-01-03",
+    "uid": "57de4329-6733-5971-9864-19b671eba6b3"
+  }
+]

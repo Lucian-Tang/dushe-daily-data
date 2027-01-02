@@ -1,0 +1,267 @@
+{
+  "date": "2027-01-03",
+  "total": 21,
+  "vendors": [
+    "anthropic",
+    "openai",
+    "google",
+    "xai",
+    "alibaba",
+    "mistral",
+    "other"
+  ],
+  "models": {
+    "anthropic": {
+      "displayName": "Anthropic/Claude",
+      "icon": "🧬",
+      "items": [
+        {
+          "uid": "0459a34573ae0071af1ef0258aeb0081",
+          "title": "Claude Opus 5.6 与 Sonnet 5.6",
+          "content": "Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6。Opus 5.6 与 5.5 同价，视觉和空间理解更强，更擅长仿真、可视化、3D 建模及图像视频生成；Sonnet 5.6 同样不加价，成为 claude.ai 免费版默认模型。两款已接入 Claude Duet。Opus 5.6 因能力过强一度推迟发布，生物、网络安全等敏感请求会被转给旧模型。",
+          "quote": "同价加量还送保险柜，这波卷得挺体面。",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "2a5f7e9909c80c5f8dcd7e39ddc96daa",
+          "title": "Claude 猜想：Anthropic 悬赏 1 亿美元验题",
+          "content": "Anthropic 让 Claude 智能体检索公开基因组数据，两个月产出数万条候选发现，精选数百条做成开放目录 Claude Conjectures。每条都写明具体主张、证据与验证方向，涵盖八字母遗传密码、人脑中被忽视的基因、天然基因编辑器、RNA 剪接及鲨鱼嗅觉受体。公司另设最高 1 亿美元基金，资助科学家做实验验证。",
+          "quote": "AI 先把论文目录写了，人类负责熬夜做实验。",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "published": "2027-01-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "5a7dfd93e3800ab9932daef3211c2aef",
+          "title": "Anthropic 与 OpenAI 联名：加速后量子迁移",
+          "content": "Anthropic 与 OpenAI 联合披露，双方测试未发布模型时各自发现现有互联网密码学的数学弱点，已上报美国政府并配合披露节奏。两家强调这不影响 NIST 后量子标准，也非迫在眉睫的公开威胁，但正把系统迁移从数年后提前到 2027 年上半年，关键系统更早完成，同时收紧对最强模型的访问与相关研究发表。",
+          "quote": "密码学还没破，先把自己的日程表勒紧了。",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "0fa60fcbc42e03709c6abe5e0518bd7b",
+          "title": "DIAL：几 MB 文件给大模型装旋钮",
+          "content": "Abacus.AI 在 Hugging Face 开源 DIAL（动态推理时激活水平）：每个模型只需一份几兆字节文件，为内部单元记录一个缩放系数，合并进权重后零运行时开销，强度可调、归零即还原。Llama 3.3 70B 加上忠实性 DIAL 后，Vectara 幻觉榜降到 1.7%，低于 OpenAI、Google、Anthropic 的模型；另有模型幻觉率从 49.2% 降至 7.7%。",
+          "quote": "不改权重只拧旋钮，修模型像调音量。",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "openai": {
+      "displayName": "OpenAI/GPT",
+      "icon": "🔬",
+      "items": [
+        {
+          "uid": "41c378d804a40b714040fe1abb6ff5bc",
+          "title": "OpenAI 复盘安全案例机制：研究速度让路",
+          "content": "OpenAI 复盘 Hugging Face 事件后全面推行的 safety cases：如今所有涉及推理的研究任务，必须先有获批的安全案例才能在 Control Room 里运行，评估模型对齐度、防外泄边界与运行期监控，并由研究负责人、安全负责人及董事会安全委员会层层审。公司承认这让早期实验排队等审批、明显拖慢研究，只能靠积累证据来细化分级。",
+          "quote": "为了不被自家模型吓到，先给实验建个安检门。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published": "2027-01-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "b8db9f7af6da9bd5cddd509f7a0cf7fa",
+          "title": "OpenAI 展示 GPT-Ada 全流程动画制作",
+          "content": "OpenAI 进一步预览 Voyager 计划里的动画能力：艺术家用 GPT-Ada 写代码并操作专业 3D 工具，先生成角色、场景与镜头，再逐项独立修改；灯光、材质、角色微笑的时机都能回退重调，不必推倒重来。模型靠代码模拟物体运动、光线与材质互动，把整部短片的制作拆成可编辑工程。",
+          "quote": "动画师没失业，只是从画师变成了甲方。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds",
+          "published": "2027-01-03",
+          "direction": "应用/落地"
+        },
+        {
+          "uid": "89ab7d957235d662079efa5248db9428",
+          "title": "AWS 托管 OpenAI Agent 预览",
+          "content": "AWS 推出 Amazon Bedrock Managed Agents for OpenAI 预览版：把 OpenAI Codex 的 agent loop 作为托管能力跑在 Bedrock 上，推理与会话状态留在 AWS，工具执行仍在客户自己的计算环境，并沿用现有 IAM 权限。BMA 自动处理循环编排、会话存储、上下文裁剪、中断恢复与审计，适合查代码库、审合同、处理单据等小时级多步任务。",
+          "quote": "模型是 OpenAI 的，账单一律走 AWS。",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+          "published": "2027-01-03",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "google": {
+      "displayName": "Google/Gemini",
+      "icon": "🌐",
+      "items": [
+        {
+          "uid": "2d90dab1f5b96d178e2c176af2a01579",
+          "title": "谷歌 12 月 AI 更新：Helium 领衔",
+          "content": "Google 盘点 12 月 AI 更新：Gemini Helium 推理成绩持平，输出 token 减少逾 40%，在线编程成本降 20%–30%；Gemini Titanium 与 Chrome 的 CodeMender 配合，已验证漏洞发现量是同级模型 5 倍；另有 Nano Banana 3 对象级修图、Lyria 4 多轨配乐、Gemini Live Duplex 1 音视频同步对话。",
+          "quote": "月底冲 KPI：一口气发五个，总有个适合你。",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "published": "2027-01-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "d221548275313a0e1cc852da3502c14d",
+          "title": "WEX 在 AgentCore 上建统一 MCP 网关",
+          "content": "支付公司 WEX 与 AWS 用 Bedrock AgentCore 搭共享 MCP 网关，服务近 6500 名员工及 AI 智能体。每个请求都携带 Okta 签发的身份，替人执行的调用沿用该用户权限，不再共享服务账号；AgentCore identity 负责认证与令牌，网关统一接入 Jira、GitHub、Google Workspace，解决了重复集成、调用者混杂与影子智能体难管三件事。",
+          "quote": "智能体上岗第一课：先证明你是替谁干活。",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+          "published": "2027-01-03",
+          "direction": "工具/平台"
+        }
+      ]
+    },
+    "xai": {
+      "displayName": "xAI/Grok",
+      "icon": "🚀",
+      "items": [
+        {
+          "uid": "dd6a626d59bb5585f03af49b959c8373",
+          "title": "Grok 新条款：你的输入，不可撤销地归它",
+          "content": "SpaceXSI 更新服务条款，HN 热帖（448 分）贴出原文：用户提交、生成或展示的 Inputs，即授予其「不可撤销、永久、可转让、可再许可、免版税、全球范围」的使用、复制、修改、处理、分发、公开发布与再分发权利。评论区共识偏悲观：要么用前沿模型接受被蒸馏，要么退回本地模型。也有人认为写进 TOU 至少比暗地收集坦白，同站旧条款对比帖另开一楼。",
+          "quote": "条款写得清清楚楚，只是没人真的读",
+          "source": "SpaceXSI / Hacker News",
+          "url": "https://spacexsi.com/legal/terms-of-service",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "alibaba": {
+      "displayName": "阿里巴巴/Qwen",
+      "icon": "☁️",
+      "items": [
+        {
+          "uid": "eb5b8fbe09c9b4a3470dfc78228d8c2e",
+          "title": "ABForge：让 8B 模型学会设计消融实验",
+          "content": "ABForge 把消融实验设计拆成两步：确定该测哪个组件、设计只改单一变量的对照。框架从论文重建消融规格，用「生成者只看输入、审计者看全文」的双角色审计回路合成推理轨迹，再对 Qwen-3-8B 做 SFT 与 GRPO。自建 Ablation-Eval 含 1000 条专家标注样本，200 条子集上目标识别 45.8→59.2、实验合成 51.8→67.8，去掉审计回路掉 10.3 分。",
+          "quote": "让模型替你设计消融，审稿人省了一半口水",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.49973",
+          "published": "2027-01-03",
+          "direction": "研究/论文"
+        }
+      ]
+    },
+    "mistral": {
+      "displayName": "Mistral",
+      "icon": "💨",
+      "items": [
+        {
+          "uid": "ca0621bd7f3d673ee7245f2546a1d94b",
+          "title": "Mistral 发布撞车物理模型 Crashtral",
+          "content": "Mistral 推出物理基础模型 Mistral Crash Dynamics（Crashtral），可在数秒内预测正面碰撞中整车结构的变形轨迹，并以毫米级精度跨车型泛化。团队试图把 LLM 的 scaling law 搬到整车碰撞仿真，用单一预训练模型替代每次从零跑高保真模拟。该模型属 Forged 系列，目前早期预览，2027 年 1 月将在 Hugging Face 开放权重。",
+          "quote": "先撞一万次虚拟车，再让你真车上路。",
+          "source": "Mistral",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        }
+      ]
+    },
+    "other": {
+      "displayName": "其他",
+      "icon": "📰",
+      "items": [
+        {
+          "uid": "f66f5f8f256f085d540328e3467c2f71",
+          "title": "微软 TRELLIS.3：免 VAE 的 3D 流匹配，把「改哪儿」交给自己",
+          "content": "微软发布 TRELLIS.3：不依赖 VAE 的统一 3D 流匹配模型，直接在显式几何上建模，把整物体生成、局部编辑、细节细化、拆零件统一成「在指定 3D 区域按条件生成几何」一件事。网格按 16³ 体素分块，模型只写目标域，其余区域原样保留；推理时创作者或智能体可逐步检查当前几何，再决定下一块改哪里。官方给出统一模型 + 智能体的资产管理流程，开放论文、代码与 Demo，HN 870 分。",
+          "quote": "3D 生成本身不难，难的是把改哪儿说清楚",
+          "source": "Microsoft / Hacker News",
+          "url": "https://microsoft.github.io/TRELLIS.3",
+          "published": "2027-01-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "3621f94be5bf2a7854e50baa2bc56132",
+          "title": "Friend 吊坠转型智能体：软件 199，硬件 999 美元/月",
+          "content": "Friend 的 AI 吊坠转型智能体：创始人 Avi Schiffmann 宣布设备将能浏览网页并代替用户下单，订阅价大幅上调——纯软件 199 美元/月且只给 50 条免费消息，吊坠加软件 999 美元/月，一年近 1.2 万美元。此前 7 月加装扬声器仍未让产品进入主流。他把涨价归因于推理成本，并用「等明年有 UHI 就买得起」回应质疑。",
+          "quote": "先卖朋友，再卖月供，最后卖乌托邦",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+          "published": "2027-01-03",
+          "direction": "工具/平台"
+        },
+        {
+          "uid": "e017fce6a5f7b4c935dae8574ce8c308",
+          "title": "V2EX：别信「国内大厂蒸馏」收号，压价的都是骗子",
+          "content": "V2EX 帖（3600+ 浏览、33 回复）提醒别信打着「国内大厂蒸馏」名义收号的人：楼主称骗子连国内模型厂名字都报不全，真大厂要几十个海外账号根本不必找民间中间人；真需求是溢价收号，装大厂的骗子一律压价收号。跟帖自称业内人士称国内基模厂普遍拿蒸馏造数据。高赞观点：顶级模型都反蒸馏，账号会被风控秒封，中转号去蒸既赔钱又容易被白手套吞掉。",
+          "quote": "打着大厂旗号收号，连大厂名字都念不全",
+          "source": "V2EX",
+          "url": "https://www.v2ex.com/t/1269386",
+          "published": "2027-01-03",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "7e7a2c64d8c90434e5095c2380cf62ec",
+          "title": "Blood 语言被指基准造假：数字很快，机器不明",
+          "content": "开发者 fschutt（azul.rs 作者）逐条核对新语言 Blood 的宣传数据：视频称终端引擎比 libghostty 快 60%、压缩快 40%、grep 平均快 50%，但未说明硬件与测试口径。他以 8 年 GUI 维护经验反驳「AI 造语言、迭代快 100 倍」，指出其 150ms 增量「检查」并非真编译，增量编译仍慢于 Rust。Gist 获 58 星、HN 650 分。",
+          "quote": "数字都很快，就是不告诉你跑在哪台机器",
+          "source": "GitHub Gist / Hacker News",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "published": "2027-01-03",
+          "direction": "行业动态"
+        },
+        {
+          "uid": "18982f915c6e9a3be0dcf31e8a09050c",
+          "title": "RoboITT：失败轨迹不产数据，两次「接管」产数据",
+          "content": "RoboITT 用两次接管重放机器人失败轨迹：首个可见错误前做主动接管教预防，错误发生时做反应式接管教恢复，之后重置重放到该状态续跑，训练时屏蔽重放段与缺陷段，用剩余片段连同示范与早期纠错一起学。50 个 RoboTwin 2.0 任务两轮后 π0.5 成功率 Clean 70.68%→83.28%、Random 43.74%→57.14%；5 个真机任务由 14% 升到 67%、再升 84%。",
+          "quote": "失败不会自己教人，得先学会被接管",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.51119",
+          "published": "2027-01-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "492185a8b4fa72be772e6e0daa81ef96",
+          "title": "ARM-FAT：联邦学习防对抗攻击，mixup 系数自适应",
+          "content": "ARM-FAT 针对联邦学习易受对抗攻击：在 AVmixup 基础上加入干净表征损失与鲁棒表征损失，用余弦相似度算自适应系数动态缩放 mixup 项，让异构客户端兼顾精度与鲁棒。作者在 MNIST、Fashion-MNIST、CIFAR-10/100 上跨多种网络结构、FedAvg/FedProx 聚合、IID 与非 IID 客户端密度，与多种对抗训练基线对比，结果系统性优于或持平，代码开源。",
+          "quote": "隐私一分没丢，鲁棒性先折了一半",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.51060",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "84e635d1ffe4d834f670b340d59164d8",
+          "title": "ReClassic：LLM 帮经典算子翻案，单线程 15ms 胜过七个网络",
+          "content": "ReClassic 主张医学图像分割从「学参数」改回「学公式」：用 LLM 迭代搜索经典算子组合，分证据提取、区域生成、边界调整三段，先定位失败阶段再让模型改算子与公式，系数由数值优化拟合，并按系数幅度做复杂度正则、砍掉性价比低的项。推理时不调神经网络也不调 LLM。超声、显微与腹腔镜上 Dice 追平或超过 7 个深度网络，单 CPU 线程 15–32ms/张；仅用 1–5 张标注图即全面反超。",
+          "quote": "绕回公式，结果比一亿参数更可信",
+          "source": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.50249",
+          "published": "2027-01-03",
+          "direction": "研究/论文"
+        },
+        {
+          "uid": "04e2fa5d921bec2bc2babac3563ba498",
+          "title": "Inkling-2-Mini 用 RL 学写着色器动画",
+          "content": "Hugging Face 的 harness-hub 给开源编码模型 Inkling-2-Mini 训练着色器适配器：输入一句场景描述，模型在 pi agent 里写 GLSL 片段着色器，逐像素算出四秒动画。经强化学习后，能产出可运行动画的比例从 54% 升到 96%，细节全过的比例从 34% 升到 62%。训练分两阶段，先用 200 条自然场景数据，再用可逐项检查的 Hard 集补反馈。",
+          "quote": "一句描述变四秒动画，前端美工先别慌。",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+          "published": "2027-01-03",
+          "direction": "模型发布"
+        },
+        {
+          "uid": "17e29a0e5dbbf242e4906b2805c24124",
+          "title": "Databricks 高管：AI 落地卡在信任",
+          "content": "Databricks 首席客户官 Mina Alaghband 认为，企业 AI 落地的缺口不在模型智商，而在信任：Apollo 研究显示除 Mag 7 外，标普 500 其余 493 家公司的人均营收与利润率基本持平，美国全要素生产率一年仅增 0.05%。她主张信任要靠上下文、可验证性、合适工具和对业务知识的归属来设计，并预测 2027 年「VIP 级服务」成本会大幅下降。",
+          "quote": "模型会做题了，企业还在查它有没有工牌。",
+          "source": "Databricks",
+          "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+          "published": "2027-01-03",
+          "direction": "应用/落地"
+        }
+      ]
+    }
+  }
+}
